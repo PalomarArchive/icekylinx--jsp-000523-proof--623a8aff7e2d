@@ -35,4 +35,4 @@ jobs:
           sudo apt-get install -y -qq bubblewrap
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
       - name: Compare declarations and replay proofs
-        run: lake comparator
+        run: PATH="$(lean --print-prefix)/bin:$PATH" lake comparator

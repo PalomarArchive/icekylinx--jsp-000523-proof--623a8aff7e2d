@@ -26,7 +26,7 @@ bash scripts/check_no_sorry.sh
 lake env lean verification/Submission.lean
 lake env lean --run verification/CompareInterfaces.lean \
   .lake/build/lib/lean/Challenge.olean .lake/build/lib/lean/Solution.olean
-lake comparator
+PATH="$(lean --print-prefix)/bin:$PATH" lake comparator
 ```
 
 The port uses Lean `v4.35.0-rc2` and Mathlib `065356127b1dc0016f66b7283ce0ce2c4055aa55`. The manifest also records the transitive Git dependencies. Building the Challenge produces one expected warning for each of its three theorem statements. `JSP523.lean` builds the full development and the Solution build reports the axioms of the six compared declarations. The bundled Comparator also runs Lean's kernel and NanoDa.

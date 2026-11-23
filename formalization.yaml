@@ -98,7 +98,13 @@ fidelity:
 review:
   status: "self-assessed"
   reviewers: []
-  notes: "Liu reviewed the original mathematical arguments. The September GitHub Actions run passed at the pinned revision. The correspondence is documented in docs/PROVENANCE.md."
+  notes: >-
+    Liu reviewed the original mathematical arguments. The September GitHub
+    Actions run passed at the pinned revision. The module port passed a clean
+    build, the separate comparison of definition bodies and theorem types,
+    and the bundled Comparator with Lean's kernel and NanoDa on Lean
+    v4.35.0-rc2. A separate verified-mode con-ron replay also passed.
+    The correspondence is documented in docs/PROVENANCE.md.
 
 alignment:
   namespace: "JSP523Palomar"
@@ -112,7 +118,7 @@ alignment:
       lean: "JSP523Palomar.coefficient_one"
       module: "Solution"
       status: "proved"
-      note: "Fixed rank r at least three. The asymptotic variable is n; the function is the least forcing threshold."
+      note: "Fixed rank r at least three. The function is the least forcing threshold as n tends to infinity."
     - source: "Liu, Theorem 1 and Formal Conjectures #643 exact higher-rank variant"
       lean: "JSP523Palomar.exact_rank_at_least_four"
       module: "Solution"
