@@ -10,7 +10,7 @@ project:
     contains the substantive Lean development ported from Liu's September
     2026 submission.
   authors: ["Yilin Liu"]
-  # Add project.license and the matching root file after the owner's choice.
+  license: "Apache-2.0"
   responsible_maintainers: ["Yilin Liu"]
 
 classification:

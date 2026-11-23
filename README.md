@@ -32,3 +32,7 @@ PATH="$(lean --print-prefix)/bin:$PATH" lake comparator
 The port uses Lean `v4.35.0-rc2` and Mathlib `065356127b1dc0016f66b7283ce0ce2c4055aa55`. The manifest also records the transitive Git dependencies. Building the Challenge produces one expected warning for each of its three theorem statements. `JSP523.lean` builds the full development and the Solution build reports the axioms of the six compared declarations. The bundled Comparator also runs Lean's kernel and NanoDa.
 
 The registry submission form is at [submit.palomar-registry.org](https://submit.palomar-registry.org/).
+
+## License
+
+Copyright 2026 Yilin Liu. This submission snapshot, including the original manuscript PDF, is released under the Apache License 2.0. [Full license](LICENSE)
