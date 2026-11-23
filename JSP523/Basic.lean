@@ -1,4 +1,8 @@
-import Mathlib.Data.Finset.Card
+module
+
+public import Mathlib.Data.Finset.Card
+
+@[expose] public section
 
 /-!
 # JSP-000523: basic finite hypergraph language

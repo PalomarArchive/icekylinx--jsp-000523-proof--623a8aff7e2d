@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessCellMoment
-import JSP523.Rank4.GlobalDegreeTail
+module
+
+public import JSP523.Rank4.PreprocessCellMoment
+public import JSP523.Rank4.GlobalDegreeTail
+
+@[expose] public section
 
 /-! # The improved cross moment for geometric regularization -/
 

@@ -1,11 +1,15 @@
-import JSP523.Rank5.ShadowAllocationDiscrete
-import JSP523.Rank5.StarLayerAllocation
-import JSP523.Rank5.StarLayerLoss
-import JSP523.Rank5.RegularizationFinite
-import JSP523.Rank5.RegularizationNatural
-import JSP523.Counting.PrefixCollisionCount
-import JSP523.Counting.PrefixAssignment
-import JSP523.Counting.AssignedPrefixGeometry
+module
+
+public import JSP523.Rank5.ShadowAllocationDiscrete
+public import JSP523.Rank5.StarLayerAllocation
+public import JSP523.Rank5.StarLayerLoss
+public import JSP523.Rank5.RegularizationFinite
+public import JSP523.Rank5.RegularizationNatural
+public import JSP523.Counting.PrefixCollisionCount
+public import JSP523.Counting.PrefixAssignment
+public import JSP523.Counting.AssignedPrefixGeometry
+
+@[expose] public section
 
 /-!
 # Finite continuation modules

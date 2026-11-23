@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessCrossMoment
+module
+
+public import JSP523.Rank4.PreprocessCrossMoment
+
+@[expose] public section
 
 /-!
 # Fixed core and star decomposition for PART III

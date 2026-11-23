@@ -1,5 +1,9 @@
-import JSP523.Rank5.HeavyRootActual
-import Mathlib.Order.Interval.Finset.Nat
+module
+
+public import JSP523.Rank5.HeavyRootActual
+public import Mathlib.Order.Interval.Finset.Nat
+
+@[expose] public section
 
 /-!
 # All-ranks heavy-root cover for IV.4

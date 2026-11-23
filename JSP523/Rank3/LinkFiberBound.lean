@@ -1,5 +1,9 @@
-import JSP523.Rank3.PairGraphClassification
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank3.PairGraphClassification
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # A two-vertex bound on fibers of an actual common link

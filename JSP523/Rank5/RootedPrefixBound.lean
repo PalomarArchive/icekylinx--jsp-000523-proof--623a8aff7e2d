@@ -1,6 +1,10 @@
-import JSP523.Rank5.UpperFacetPairLabel
-import JSP523.Rank5.LowerPartnerRetention
-import JSP523.Counting.AssignedPrefixGeometry
+module
+
+public import JSP523.Rank5.UpperFacetPairLabel
+public import JSP523.Rank5.LowerPartnerRetention
+public import JSP523.Counting.AssignedPrefixGeometry
+
+@[expose] public section
 
 /-!
 # The actual rank-five rooted prefix inequality

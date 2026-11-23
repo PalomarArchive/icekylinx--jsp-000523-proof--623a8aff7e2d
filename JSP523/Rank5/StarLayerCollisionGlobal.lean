@@ -1,6 +1,10 @@
-import JSP523.Rank5.StarLayerCollisionReindex
-import JSP523.Rank5.ShadowAllocation
-import JSP523.Rank5.ActualStarOwnership
+module
+
+public import JSP523.Rank5.StarLayerCollisionReindex
+public import JSP523.Rank5.ShadowAllocation
+public import JSP523.Rank5.ActualStarOwnership
+
+@[expose] public section
 
 /-!
 # Global ordered-pair collision budget for actual star layers

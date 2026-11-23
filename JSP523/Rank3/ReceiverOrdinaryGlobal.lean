@@ -1,5 +1,9 @@
-import JSP523.Rank3.ReceiverGlobalCapacity
-import JSP523.Rank3.ReceiverOrdinaryCapacity
+module
+
+public import JSP523.Rank3.ReceiverGlobalCapacity
+public import JSP523.Rank3.ReceiverOrdinaryCapacity
+
+@[expose] public section
 
 /-!
 # Large reciprocal targets have ordinary capacity

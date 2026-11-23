@@ -1,5 +1,9 @@
-import JSP523.Rank5.CleanupFiniteCost
-import JSP523.Rank5.RootedPrefixEndpoint
+module
+
+public import JSP523.Rank5.CleanupFiniteCost
+public import JSP523.Rank5.RootedPrefixEndpoint
+
+@[expose] public section
 
 /-! # Rank-five finite structural theorem from an actual parent family
 

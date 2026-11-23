@@ -1,4 +1,8 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteBudget
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteBudget
+
+@[expose] public section
 
 /-! # Real error envelope for the higher-rank majority cleanups
 

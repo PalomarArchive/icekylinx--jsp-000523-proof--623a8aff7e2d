@@ -1,7 +1,11 @@
-import JSP523.Rank4.PreprocessInitialOuterCoverTriples
-import JSP523.Rank4.PreprocessTouchingLoss
-import JSP523.Rank5.InitialCodegreeCleanup
-import JSP523.Coarse.AllRank
+module
+
+public import JSP523.Rank4.PreprocessInitialOuterCoverTriples
+public import JSP523.Rank4.PreprocessTouchingLoss
+public import JSP523.Rank5.InitialCodegreeCleanup
+public import JSP523.Coarse.AllRank
+
+@[expose] public section
 
 /-! # Actual initial outer cover and induced rank-four core
 

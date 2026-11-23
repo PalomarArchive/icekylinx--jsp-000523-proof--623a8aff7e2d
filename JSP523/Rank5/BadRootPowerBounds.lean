@@ -1,5 +1,9 @@
-import JSP523.Counting.BinomialThresholdBounds
-import JSP523.Counting.BadSetIncidence
+module
+
+public import JSP523.Counting.BinomialThresholdBounds
+public import JSP523.Counting.BadSetIncidence
+
+@[expose] public section
 
 /-!
 # Polynomial-scale bounds for actual bad roots

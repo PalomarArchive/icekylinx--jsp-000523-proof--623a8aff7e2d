@@ -1,6 +1,10 @@
-import JSP523.Basic
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import JSP523.Basic
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 /-!
 # Finite disjoint-prefix collision counting

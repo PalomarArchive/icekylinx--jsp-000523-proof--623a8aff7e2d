@@ -1,4 +1,8 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteCore
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteCore
+
+@[expose] public section
 
 /-! # Pinned actual lower bicolored-triangle budget
 

@@ -1,4 +1,8 @@
-import JSP523.Rank3.ReceiverGlobalCapacity
+module
+
+public import JSP523.Rank3.ReceiverGlobalCapacity
+
+@[expose] public section
 
 namespace JSP523.Rank3
 

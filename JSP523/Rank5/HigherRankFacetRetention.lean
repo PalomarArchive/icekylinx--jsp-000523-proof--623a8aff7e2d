@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankFacetActual
+module
+
+public import JSP523.Rank5.HigherRankFacetActual
+
+@[expose] public section
 
 /-! # Low-retention shared-facet incidences at arbitrary rank -/
 namespace JSP523.Rank5.HigherRankUpper
@@ -93,7 +97,8 @@ noncomputable def lowFacetCores
 
 noncomputable def lowFacetBadIncidences
     (K H : Family α) (V : Edge α) (P Q : ℕ)
-    (facetCenter tripleLabel : Edge α → α) := by
+    (facetCenter tripleLabel : Edge α → α) :
+    Finset ((Edge α × Edge α) × α) := by
   classical
   exact (facetBadIncidences K V (n + 1) facetCenter tripleLabel).filter fun i =>
     Q * (facetParents K i.1.2).card <
@@ -163,7 +168,8 @@ noncomputable def lowTripleCores
 
 noncomputable def lowTripleBadIncidences
     (K H : Family α) (V : Edge α) (P Q : ℕ)
-    (facetCenter tripleLabel : Edge α → α) := by
+    (facetCenter tripleLabel : Edge α → α) :
+    Finset ((Edge α × Edge α) × α) := by
   classical
   exact (facetBadIncidences K V (n + 1) facetCenter tripleLabel).filter fun i =>
     Q * (K.filter fun E => facetWitnessCore i ⊆ E).card <
@@ -280,14 +286,16 @@ theorem low_triple_bad_incidence_card_le_parent_degree_sum
 
 noncomputable def lowEitherBadIncidences
     (K H : Family α) (V : Edge α) (P Q : ℕ)
-    (facetCenter tripleLabel : Edge α → α) := by
+    (facetCenter tripleLabel : Edge α → α) :
+    Finset ((Edge α × Edge α) × α) := by
   classical
   exact lowFacetBadIncidences n K H V P Q facetCenter tripleLabel ∪
     lowTripleBadIncidences n K H V P Q facetCenter tripleLabel
 
 noncomputable def highRetentionBadIncidences
     (K H : Family α) (V : Edge α) (P Q : ℕ)
-    (facetCenter tripleLabel : Edge α → α) := by
+    (facetCenter tripleLabel : Edge α → α) :
+    Finset ((Edge α × Edge α) × α) := by
   classical
   exact facetBadIncidences K V (n + 1) facetCenter tripleLabel \
     lowEitherBadIncidences n K H V P Q facetCenter tripleLabel

@@ -1,4 +1,8 @@
-import JSP523.Rank5.ShadowPower
+module
+
+public import JSP523.Rank5.ShadowPower
+
+@[expose] public section
 
 /-!
 # Exact rank-two shadow-power case

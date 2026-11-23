@@ -1,7 +1,11 @@
-import JSP523.Counting.IntersectingCovers
-import JSP523.Counting.CommonPrefixTails
-import JSP523.Counting.StarDecomposition
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import JSP523.Counting.IntersectingCovers
+public import JSP523.Counting.CommonPrefixTails
+public import JSP523.Counting.StarDecomposition
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 /-!
 # Finite shadow allocation for Part IV

@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphActualFullPayment
-import JSP523.Rank4.PreprocessReciprocalAssembly
+module
+
+public import JSP523.Rank4.GraphActualFullPayment
+public import JSP523.Rank4.PreprocessReciprocalAssembly
+
+@[expose] public section
 
 /-! # The actual rank-four master estimate after proved preprocessing
 

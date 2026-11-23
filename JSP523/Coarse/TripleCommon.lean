@@ -1,4 +1,8 @@
-import JSP523.Coarse.TripleLinks
+module
+
+public import JSP523.Coarse.TripleLinks
+
+@[expose] public section
 
 /-!
 # Common-link cells after removing link four-cycles

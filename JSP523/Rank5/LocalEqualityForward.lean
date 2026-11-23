@@ -1,7 +1,11 @@
-import JSP523.Counting.LinearNearStar
-import JSP523.Counting.PrefixCommonSystem
-import JSP523.Matching
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+
+public import JSP523.Counting.LinearNearStar
+public import JSP523.Counting.PrefixCommonSystem
+public import JSP523.Matching
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+
+@[expose] public section
 
 /-!
 # Forward equality consequences for one missing star facet

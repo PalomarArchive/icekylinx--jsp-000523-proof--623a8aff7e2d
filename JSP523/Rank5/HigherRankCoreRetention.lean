@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankPartnerRetention
+module
+
+public import JSP523.Rank5.HigherRankPartnerRetention
+
+@[expose] public section
 
 /-! # Actual core cleanup retention for arbitrary root size -/
 namespace JSP523.Rank5

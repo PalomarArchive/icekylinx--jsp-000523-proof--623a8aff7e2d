@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphEdgeAccounting
-import Mathlib.Data.Finset.Powerset
+module
+
+public import JSP523.Rank4.GraphEdgeAccounting
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 
 /-!
 # Finite vertex sampling for the rank-four star budget

@@ -1,5 +1,9 @@
-import JSP523.Rank5.HeavyRootAllRanks
-import JSP523.Rank5.RegularizationAssembly
+module
+
+public import JSP523.Rank5.HeavyRootAllRanks
+public import JSP523.Rank5.RegularizationAssembly
+
+@[expose] public section
 
 /-!
 # Heavy-root cover assembled with facet regularization

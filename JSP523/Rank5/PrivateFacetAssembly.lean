@@ -1,6 +1,10 @@
-import JSP523.Rank5.PrivateFacetExistence
-import JSP523.Rank5.PrivateFacetInjection
-import Mathlib.Data.Finset.Powerset
+module
+
+public import JSP523.Rank5.PrivateFacetExistence
+public import JSP523.Rank5.PrivateFacetInjection
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 
 /-!
 # Assemble private four-faces into the actual shadow bound

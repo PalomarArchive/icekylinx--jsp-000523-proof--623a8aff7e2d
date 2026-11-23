@@ -1,5 +1,9 @@
-import JSP523.Rank3.ReceiverExclusion
-import JSP523.Rank3.LargeLinkCenters
+module
+
+public import JSP523.Rank3.ReceiverExclusion
+public import JSP523.Rank3.LargeLinkCenters
+
+@[expose] public section
 
 /-!
 # Common-neighbor fibers and large common-link centers

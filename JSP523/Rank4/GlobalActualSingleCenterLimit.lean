@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualSingleCenterFinite
+module
+
+public import JSP523.Rank4.GlobalActualSingleCenterFinite
+
+@[expose] public section
 
 /-! # One original center for the entire stability parameter argument -/
 namespace JSP523.Rank4

@@ -1,5 +1,9 @@
-import JSP523.Rank3.PartIIAsymptotic
-import JSP523.Counting.BinomialThresholdBounds
+module
+
+public import JSP523.Rank3.PartIIAsymptotic
+public import JSP523.Counting.BinomialThresholdBounds
+
+@[expose] public section
 
 /-! # Coefficient-one density for every fixed rank at least three
 

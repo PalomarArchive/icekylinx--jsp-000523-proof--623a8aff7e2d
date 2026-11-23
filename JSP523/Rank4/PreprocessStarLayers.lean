@@ -1,7 +1,11 @@
-import JSP523.Rank4.CommonTripleCells
-import JSP523.Rank4.PreprocessSmallCells
-import Mathlib.Data.Finset.Max
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+module
+
+public import JSP523.Rank4.CommonTripleCells
+public import JSP523.Rank4.PreprocessSmallCells
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # Pair-owner cleaning for finitely many rank-four star links

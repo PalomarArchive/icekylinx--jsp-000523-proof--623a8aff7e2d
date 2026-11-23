@@ -1,4 +1,8 @@
-import JSP523.Rank3.ReceiverCapacityExtended
+module
+
+public import JSP523.Rank3.ReceiverCapacityExtended
+
+@[expose] public section
 
 /-!
 # Ordinary double receivers with a large reciprocal cell

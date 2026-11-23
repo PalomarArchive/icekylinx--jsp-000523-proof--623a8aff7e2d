@@ -1,7 +1,11 @@
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Data.Rat.Lemmas
-import Mathlib.Algebra.Order.Field.Rat
-import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
+module
+
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Data.Rat.Lemmas
+public import Mathlib.Algebra.Order.Field.Rat
+public import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
+
+@[expose] public section
 
 /-!
 # Explicit fixed-rank binomial threshold estimates

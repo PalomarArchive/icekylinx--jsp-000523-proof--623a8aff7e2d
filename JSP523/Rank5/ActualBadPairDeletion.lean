@@ -1,6 +1,10 @@
-import JSP523.Rank5.ActualHigherBadRoot
-import JSP523.Rank5.UniqueBadPairDeletionBudget
-import JSP523.Rank5.BadPairTailPackingActual
+module
+
+public import JSP523.Rank5.ActualHigherBadRoot
+public import JSP523.Rank5.UniqueBadPairDeletionBudget
+public import JSP523.Rank5.BadPairTailPackingActual
+
+@[expose] public section
 
 /-!
 # Actual finite deletion bound for bad pairs in the ordinary outside family

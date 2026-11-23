@@ -1,5 +1,9 @@
-import JSP523.Matching
-import Mathlib.Data.Finset.Powerset
+module
+
+public import JSP523.Matching
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

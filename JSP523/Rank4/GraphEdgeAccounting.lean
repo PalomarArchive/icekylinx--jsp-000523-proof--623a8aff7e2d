@@ -1,7 +1,11 @@
-import JSP523.Rank4.GraphPairAccounting
-import JSP523.Rank4.GraphPaymentScalar
-import Mathlib.Combinatorics.SimpleGraph.DegreeSum
-import Mathlib.Algebra.BigOperators.Field
+module
+
+public import JSP523.Rank4.GraphPairAccounting
+public import JSP523.Rank4.GraphPaymentScalar
+public import Mathlib.Combinatorics.SimpleGraph.DegreeSum
+public import Mathlib.Algebra.BigOperators.Field
+
+@[expose] public section
 
 /-!
 # Directed edge accounting for the graph deficit

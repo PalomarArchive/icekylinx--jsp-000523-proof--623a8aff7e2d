@@ -1,6 +1,10 @@
-import JSP523.Rank4.PreprocessReciprocalDeletion
-import JSP523.Rank4.PreprocessCellMoment
-import JSP523.Rank4.PreprocessParentTails
+module
+
+public import JSP523.Rank4.PreprocessReciprocalDeletion
+public import JSP523.Rank4.PreprocessCellMoment
+public import JSP523.Rank4.PreprocessParentTails
+
+@[expose] public section
 
 /-!
 # Center-graph degree from actual common cells

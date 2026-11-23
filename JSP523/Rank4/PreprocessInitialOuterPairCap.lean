@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessCellMoment
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import JSP523.Rank4.PreprocessCellMoment
+public import Mathlib.Data.Nat.Choose.Bounds
+
+@[expose] public section
 
 /-! # Trivial actual pair-degree cap for the first outer decomposition -/
 

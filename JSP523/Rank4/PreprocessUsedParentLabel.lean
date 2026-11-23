@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessReciprocalWrongWitness
+module
+
+public import JSP523.Rank4.PreprocessReciprocalWrongWitness
+
+@[expose] public section
 
 /-!
 # Parent label triples from actual used completion pairs

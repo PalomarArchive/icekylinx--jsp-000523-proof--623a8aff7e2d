@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessCellMoment
-import JSP523.Rank4.NativeFacetDoubleCount
+module
+
+public import JSP523.Rank4.PreprocessCellMoment
+public import JSP523.Rank4.NativeFacetDoubleCount
+
+@[expose] public section
 
 /-!
 # Actual pair-collision moment and high-codegree regularization

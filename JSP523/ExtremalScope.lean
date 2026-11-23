@@ -1,6 +1,10 @@
-import JSP523.Basic
-import Mathlib.Data.Finset.Lattice.Fold
-import Mathlib.Data.Finset.Powerset
+module
+
+public import JSP523.Basic
+public import Mathlib.Data.Finset.Lattice.Fold
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 
 /-!
 # The original forcing threshold and the maximum avoiding size

@@ -1,5 +1,9 @@
-import JSP523.Counting.LinearTriple
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import JSP523.Counting.LinearTriple
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 /-!
 # Finite covers of intersecting uniform families

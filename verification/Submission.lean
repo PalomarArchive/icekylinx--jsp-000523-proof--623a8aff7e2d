@@ -1,4 +1,6 @@
-import JSP523.MainTheorem
+module
+
+public import JSP523.MainTheorem
 
 /-!
 # JSP-000523 submission verification

@@ -1,8 +1,12 @@
-import JSP523.Rank4.LocalC4Bound
-import JSP523.Rank4.LocalExceptionalSets
-import JSP523.Counting.LinearTriple
-import JSP523.Counting.BadSetIncidence
-import JSP523.Rank4.LocalExactLinear
+module
+
+public import JSP523.Rank4.LocalC4Bound
+public import JSP523.Rank4.LocalExceptionalSets
+public import JSP523.Counting.LinearTriple
+public import JSP523.Counting.BadSetIncidence
+public import JSP523.Rank4.LocalExactLinear
+
+@[expose] public section
 
 /-!
 # The dirty-pair graph from the rank-four near-star argument

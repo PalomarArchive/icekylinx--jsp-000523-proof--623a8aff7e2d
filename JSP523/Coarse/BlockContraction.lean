@@ -1,5 +1,9 @@
-import JSP523.Basic
-import Mathlib.Data.Finset.Union
+module
+
+public import JSP523.Basic
+public import Mathlib.Data.Finset.Union
+
+@[expose] public section
 
 /-!
 # Expanding disjoint prefix blocks

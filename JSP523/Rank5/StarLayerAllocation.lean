@@ -1,5 +1,9 @@
-import JSP523.Rank5.ShadowAllocationDiscrete
-import JSP523.Rank5.StarLayerCollisionGlobal
+module
+
+public import JSP523.Rank5.ShadowAllocationDiscrete
+public import JSP523.Rank5.StarLayerCollisionGlobal
+
+@[expose] public section
 
 /-!
 # Actual surviving star layers and their allocation

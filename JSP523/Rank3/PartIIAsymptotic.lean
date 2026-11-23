@@ -1,5 +1,9 @@
-import JSP523.Rank3.PartIICorollary
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import JSP523.Rank3.PartIICorollary
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-!
 # Corollary II.2: asymptotic formulation

@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessActualCompletionAssembly
-import JSP523.Rank4.PreprocessActualDegreeTailChoice
+module
+
+public import JSP523.Rank4.PreprocessActualCompletionAssembly
+public import JSP523.Rank4.PreprocessActualDegreeTailChoice
+
+@[expose] public section
 
 /-! # Feeding actual regularization into the original-family master -/
 

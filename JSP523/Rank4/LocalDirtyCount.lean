@@ -1,5 +1,9 @@
-import JSP523.Rank4.LocalDirtyPairGraph
-import JSP523.Rank4.LocalDirtyRoot
+module
+
+public import JSP523.Rank4.LocalDirtyPairGraph
+public import JSP523.Rank4.LocalDirtyRoot
+
+@[expose] public section
 
 /-!
 # Finite dirty-edge charging for the near-star pair graph

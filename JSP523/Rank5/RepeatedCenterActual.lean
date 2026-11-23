@@ -1,4 +1,8 @@
-import JSP523.Rank5.RepeatedCenterDegree
+module
+
+public import JSP523.Rank5.RepeatedCenterDegree
+
+@[expose] public section
 
 /-!
 # Actual repeated-center codegree count (IV.7.1)--(IV.7.2)

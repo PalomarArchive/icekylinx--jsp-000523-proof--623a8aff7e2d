@@ -1,6 +1,10 @@
-import JSP523.Rank4.PreprocessEndToEndMaster
-import JSP523.Rank4.PreprocessInitialOuterCoverRegularization
-import JSP523.Rank4.GlobalActualEndToEndLimits
+module
+
+public import JSP523.Rank4.PreprocessEndToEndMaster
+public import JSP523.Rank4.PreprocessInitialOuterCoverRegularization
+public import JSP523.Rank4.GlobalActualEndToEndLimits
+
+@[expose] public section
 
 /-! # Actual eventual preprocessing data for the original finite master -/
 

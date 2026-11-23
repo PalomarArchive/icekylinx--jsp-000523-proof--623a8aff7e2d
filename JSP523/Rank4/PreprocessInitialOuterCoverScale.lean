@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessInitialOuterCover
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import JSP523.Rank4.PreprocessInitialOuterCover
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-! # The manuscript's fractional thresholds for the initial outer cover -/
 

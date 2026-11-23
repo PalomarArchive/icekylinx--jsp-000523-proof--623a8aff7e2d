@@ -1,8 +1,12 @@
-import JSP523.Rank3.ExactSupportLedger
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank3.ExactSupportLedger
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Scalar algebra for rank-three signed weights

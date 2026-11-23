@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankPartnerRetention
-import JSP523.Rank5.HigherRankFacetPrefix
+module
+
+public import JSP523.Rank5.HigherRankPartnerRetention
+public import JSP523.Rank5.HigherRankFacetPrefix
+
+@[expose] public section
 
 /-! # Assigned-prefix bound from higher-rank inheritance and actual cleanup -/
 namespace JSP523.Rank5

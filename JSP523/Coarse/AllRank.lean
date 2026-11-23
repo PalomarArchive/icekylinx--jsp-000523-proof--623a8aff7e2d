@@ -1,6 +1,10 @@
-import JSP523.Coarse.AlignmentTriples
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import JSP523.Coarse.AlignmentTriples
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 /-!
 # Theorem I.1: finite coarse bound in every rank

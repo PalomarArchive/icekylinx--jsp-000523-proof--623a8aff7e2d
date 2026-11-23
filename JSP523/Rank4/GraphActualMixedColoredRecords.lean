@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualColoredMarks
+module
+
+public import JSP523.Rank4.GraphActualColoredMarks
+
+@[expose] public section
 
 /-!
 # Mixed colored-facet records in one actual pair-link ledger

@@ -1,5 +1,9 @@
-import JSP523.Rank5.StarLayerLoss
-import JSP523.Rank5.RegularizationRound
+module
+
+public import JSP523.Rank5.StarLayerLoss
+public import JSP523.Rank5.RegularizationRound
+
+@[expose] public section
 
 /-!
 # Finite regularization with the removed-layer estimate discharged

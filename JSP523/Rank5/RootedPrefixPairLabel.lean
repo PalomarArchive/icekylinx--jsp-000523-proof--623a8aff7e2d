@@ -1,6 +1,10 @@
-import JSP523.Rank5.RootedPrefixSelection
-import JSP523.Rank5.RootedFacetCenters
-import JSP523.Rank5.UpperFacetEndpoint
+module
+
+public import JSP523.Rank5.RootedPrefixSelection
+public import JSP523.Rank5.RootedFacetCenters
+public import JSP523.Rank5.UpperFacetEndpoint
+
+@[expose] public section
 
 /-! # Pair labels in actual rooted prefix fibers -/
 

@@ -1,6 +1,10 @@
-import JSP523.Rank4.GraphActualEdgeOccurrence
-import JSP523.Rank4.GraphActualFacetSlotReindex
-import JSP523.Rank3.RootedWeightSum
+module
+
+public import JSP523.Rank4.GraphActualEdgeOccurrence
+public import JSP523.Rank4.GraphActualFacetSlotReindex
+public import JSP523.Rank3.RootedWeightSum
+
+@[expose] public section
 
 /-! # Actual four-edge slack and opposite-facet classification -/
 

@@ -1,7 +1,11 @@
-import JSP523.Rank4.PreprocessUsedParentCleanup
-import JSP523.Rank4.GraphReciprocalDegreeTwo
-import JSP523.Rank4.PreprocessUsedParentWedgeBudget
-import JSP523.Rank4.PreprocessParentTails
+module
+
+public import JSP523.Rank4.PreprocessUsedParentCleanup
+public import JSP523.Rank4.GraphReciprocalDegreeTwo
+public import JSP523.Rank4.PreprocessUsedParentWedgeBudget
+public import JSP523.Rank4.PreprocessParentTails
+
+@[expose] public section
 
 /-!
 # Actual rank-four reciprocal preprocessing assembly

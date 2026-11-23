@@ -1,6 +1,10 @@
-import JSP523.Rank5.HigherRankRepairedLoss
-import JSP523.Rank5.FinalParameterRoot
-import JSP523.Rank5.HigherRankParameterFeasibility
+module
+
+public import JSP523.Rank5.HigherRankRepairedLoss
+public import JSP523.Rank5.FinalParameterRoot
+public import JSP523.Rank5.HigherRankParameterFeasibility
+
+@[expose] public section
 
 /-! # Higher-rank inheritance errors at the common integer-root scale
 

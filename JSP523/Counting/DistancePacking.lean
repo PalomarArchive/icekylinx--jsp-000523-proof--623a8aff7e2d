@@ -1,8 +1,12 @@
-import JSP523.Basic
-import Mathlib.Data.Finset.Sigma
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Finset.Sum
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import JSP523.Basic
+public import Mathlib.Data.Finset.Sigma
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Finset.Sum
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+
+@[expose] public section
 
 /-!
 # Distance packing for uniform finite families

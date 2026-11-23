@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankFacetWitness
+module
+
+public import JSP523.Rank5.HigherRankFacetWitness
+
+@[expose] public section
 
 /-! # Lower-deletion witnesses with three-element roots
 
@@ -335,7 +339,8 @@ noncomputable def lowerInheritanceWitnesses
 noncomputable def lowerUpperStrongWitnesses
     (I : Finset ((Edge α × Edge α) × α))
     (K H : Family α) (V : Edge α) (tLower tUpper : ℕ)
-    (facetCenter : Edge α → α) (tripleLabel : Edge α → α) := by
+    (facetCenter : Edge α → α) (tripleLabel : Edge α → α) :
+    Finset ((_i : (Edge α × Edge α) × α) × ((_R₁ : Edge α) × Edge α)) := by
   classical
   exact (lowerInheritanceWitnesses n I K H V tLower tripleLabel).filter fun w =>
     ActualStrongPartner H V

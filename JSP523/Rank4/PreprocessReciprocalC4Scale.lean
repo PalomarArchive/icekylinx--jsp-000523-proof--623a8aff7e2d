@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessReciprocalGraphBudget
+module
+
+public import JSP523.Rank4.PreprocessReciprocalGraphBudget
+
+@[expose] public section
 
 /-! # Size of actual fixed-center parent-label pair-node graphs -/
 

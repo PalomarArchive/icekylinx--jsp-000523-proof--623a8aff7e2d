@@ -1,6 +1,10 @@
-import JSP523.Rank5.OutsideLayerPartition
-import JSP523.Rank5.ExceptionalOneVertexBudget
-import JSP523.Counting.LocalExactGap
+module
+
+public import JSP523.Rank5.OutsideLayerPartition
+public import JSP523.Rank5.ExceptionalOneVertexBudget
+public import JSP523.Counting.LocalExactGap
+
+@[expose] public section
 
 /-!
 # Finite outside-edge contraction before asymptotic estimates

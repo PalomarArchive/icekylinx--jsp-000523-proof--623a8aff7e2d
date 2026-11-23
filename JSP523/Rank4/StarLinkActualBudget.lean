@@ -1,6 +1,10 @@
-import JSP523.Rank4.StarLinkScale
-import JSP523.Rank4.SharedBudget
-import JSP523.Rank4.NativeLabelSelection
+module
+
+public import JSP523.Rank4.StarLinkScale
+public import JSP523.Rank4.SharedBudget
+public import JSP523.Rank4.NativeLabelSelection
+
+@[expose] public section
 
 /-!
 # The actual cleaned star layers in the shared budget

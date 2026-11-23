@@ -1,5 +1,9 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteTriangles
-import JSP523.Rank5.BicoloredOrientation
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteTriangles
+public import JSP523.Rank5.BicoloredOrientation
+
+@[expose] public section
 
 /-! # Actual lower bicolored supports charged to pinned orientations -/
 

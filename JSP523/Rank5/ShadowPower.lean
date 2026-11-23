@@ -1,6 +1,10 @@
-import JSP523.Basic
-import Mathlib.Combinatorics.SetFamily.KruskalKatona
-import Mathlib.Combinatorics.SetFamily.LYM
+module
+
+public import JSP523.Basic
+public import Mathlib.Combinatorics.SetFamily.KruskalKatona
+public import Mathlib.Combinatorics.SetFamily.LYM
+
+@[expose] public section
 
 /-!
 # Finite shadow lower bounds

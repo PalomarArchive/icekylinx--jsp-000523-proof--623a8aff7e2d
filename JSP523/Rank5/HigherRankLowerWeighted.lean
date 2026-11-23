@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankLowerFirstWitness
+module
+
+public import JSP523.Rank5.HigherRankLowerFirstWitness
+
+@[expose] public section
 
 /-! # The weighted s=3 inheritance witness bound -/
 namespace JSP523.Rank5.HigherRankLower

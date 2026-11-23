@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessUsedParentSeparation
+module
+
+public import JSP523.Rank4.PreprocessUsedParentSeparation
+
+@[expose] public section
 
 /-!
 # Degree-two facets of isolated reciprocal triangles

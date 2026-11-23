@@ -1,5 +1,9 @@
-import JSP523.Coarse.TripleCommon
-import Mathlib.Tactic.FinCases
+module
+
+public import JSP523.Coarse.TripleCommon
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # Color facts for the three-partite step of Part I
@@ -508,13 +512,13 @@ theorem same_color_set_pairs_card_le_three_choose_two
       exact Nat.choose_le_choose 2 (hclass i)
     _ = 3 * n.choose 2 := by simp
 
-private def orderedColorPairs : Finset (Fin 3 × Fin 3) :=
+def orderedColorPairs : Finset (Fin 3 × Fin 3) :=
   Finset.univ.filter fun ij => ij.1 < ij.2
 
 private theorem ordered_color_pairs_card : orderedColorPairs.card = 3 := by
   decide
 
-private def crossPairFamily (color : α → Fin 3)
+def crossPairFamily (color : α → Fin 3)
     (i j : Fin 3) : Family α :=
   ((colorClass color i).product (colorClass color j)).image
     (fun xy => ({xy.1, xy.2} : Edge α))

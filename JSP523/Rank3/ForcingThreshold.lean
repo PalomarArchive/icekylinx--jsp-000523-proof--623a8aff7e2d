@@ -1,6 +1,10 @@
-import JSP523.ExtremalBounds
-import JSP523.Rank3.PartIICorollary
-import JSP523.Rank3.PartIIAsymptotic
+module
+
+public import JSP523.ExtremalBounds
+public import JSP523.Rank3.PartIICorollary
+public import JSP523.Rank3.PartIIAsymptotic
+
+@[expose] public section
 
 /-!
 # The finite rank-three forcing threshold

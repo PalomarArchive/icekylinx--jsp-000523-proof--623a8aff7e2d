@@ -1,6 +1,10 @@
-import JSP523.Rank3.ReceiverOrdinaryGlobal
-import JSP523.Rank3.ReciprocalUsedCell
-import JSP523.Rank3.GlobalSourceLedger
+module
+
+public import JSP523.Rank3.ReceiverOrdinaryGlobal
+public import JSP523.Rank3.ReciprocalUsedCell
+public import JSP523.Rank3.GlobalSourceLedger
+
+@[expose] public section
 
 /-!
 # Final finite receiver-capacity sum

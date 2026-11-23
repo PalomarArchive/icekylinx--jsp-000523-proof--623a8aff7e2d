@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankUpperRepair
-import JSP523.Rank5.HigherRankPrefixBound
+module
+
+public import JSP523.Rank5.HigherRankUpperRepair
+public import JSP523.Rank5.HigherRankPrefixBound
+
+@[expose] public section
 
 /-! # Higher-rank prefix inequality after actual shared-facet repair
 

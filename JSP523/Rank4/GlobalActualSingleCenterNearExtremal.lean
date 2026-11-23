@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualSingleCenterEndpoint
+module
+
+public import JSP523.Rank4.GlobalActualSingleCenterEndpoint
+
+@[expose] public section
 
 /-! # Near-extremal original families have one original main center -/
 namespace JSP523.Rank4

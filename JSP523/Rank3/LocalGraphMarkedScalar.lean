@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalTripartiteComplete
+module
+
+public import JSP523.Rank3.LocalTripartiteComplete
+
+@[expose] public section
 
 /-!
 # Numerical surplus for a marked mixed node

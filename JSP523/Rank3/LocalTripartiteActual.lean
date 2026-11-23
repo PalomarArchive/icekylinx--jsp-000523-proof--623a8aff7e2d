@@ -1,5 +1,9 @@
-import JSP523.Rank3.LocalTripartiteComplete
-import JSP523.Rank3.CommonLinkIntersecting
+module
+
+public import JSP523.Rank3.LocalTripartiteComplete
+public import JSP523.Rank3.CommonLinkIntersecting
+
+@[expose] public section
 
 /-!
 # The actual local tripartite graph around a triple

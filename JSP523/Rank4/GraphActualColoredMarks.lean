@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualColoredFamilyPayment
+module
+
+public import JSP523.Rank4.GraphActualColoredFamilyPayment
+
+@[expose] public section
 
 /-!
 # Selected facet degrees and marked colored slots

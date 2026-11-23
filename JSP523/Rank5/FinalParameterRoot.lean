@@ -1,4 +1,8 @@
-import JSP523.Rank5.InitialPolynomialScale
+module
+
+public import JSP523.Rank5.InitialPolynomialScale
+
+@[expose] public section
 
 /-!
 # Integer parameter root after nine regularization rounds

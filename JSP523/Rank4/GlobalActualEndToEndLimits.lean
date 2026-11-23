@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualErrorLimits
+module
+
+public import JSP523.Rank4.GlobalActualErrorLimits
+
+@[expose] public section
 
 /-! # Actual cleanup limits with eventual, rather than all-size, caps -/
 

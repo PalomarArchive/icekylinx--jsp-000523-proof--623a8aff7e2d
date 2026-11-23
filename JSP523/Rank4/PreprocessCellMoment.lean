@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessHighCodegree
+module
+
+public import JSP523.Rank4.PreprocessHighCodegree
+
+@[expose] public section
 
 /-!
 # Actual common-cell caps from local degree bounds

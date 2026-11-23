@@ -1,5 +1,9 @@
-import JSP523.Rank5.ShadowPower
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank5.ShadowPower
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Binomial bracket for a finite uniform family

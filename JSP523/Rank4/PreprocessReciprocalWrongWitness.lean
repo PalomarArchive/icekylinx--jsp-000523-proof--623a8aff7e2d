@@ -1,6 +1,10 @@
-import JSP523.Rank4.PreprocessReciprocalDeletion
-import JSP523.Rank4.PreprocessReciprocalTriangle
-import JSP523.Rank4.GraphReciprocalAccounting
+module
+
+public import JSP523.Rank4.PreprocessReciprocalDeletion
+public import JSP523.Rank4.PreprocessReciprocalTriangle
+public import JSP523.Rank4.GraphReciprocalAccounting
+
+@[expose] public section
 
 /-!
 # Removing reciprocal triangles with the wrong common witness

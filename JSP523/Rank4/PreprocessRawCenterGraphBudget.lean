@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessBicoloredWedgeBudget
-import JSP523.Rank4.PreprocessCenterGraphDegree
+module
+
+public import JSP523.Rank4.PreprocessBicoloredWedgeBudget
+public import JSP523.Rank4.PreprocessCenterGraphDegree
+
+@[expose] public section
 
 /-! # Center-graph bounds before the bicolored deletion -/
 

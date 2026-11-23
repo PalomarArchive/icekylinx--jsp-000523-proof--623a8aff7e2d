@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankFacetWitness
-import JSP523.Rank5.HigherRankPartnerRetention
+module
+
+public import JSP523.Rank5.HigherRankFacetWitness
+public import JSP523.Rank5.HigherRankPartnerRetention
+
+@[expose] public section
 
 /-! # Actual cleanup interfaces for arbitrary-rank facet witnesses -/
 namespace JSP523.Rank5.HigherRankUpper

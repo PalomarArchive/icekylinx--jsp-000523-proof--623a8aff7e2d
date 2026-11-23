@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualNearExtremalLimit
+module
+
+public import JSP523.Rank4.GlobalActualNearExtremalLimit
+
+@[expose] public section
 
 /-! # Actual-master stability in the order τ, then M, then ν -/
 namespace JSP523.Rank4

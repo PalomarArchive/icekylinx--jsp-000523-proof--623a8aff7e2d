@@ -1,7 +1,11 @@
-import JSP523.Rank4.GraphActualFacetBracket
-import JSP523.Rank4.GraphActualColoredSlackBridge
-import JSP523.Rank4.GraphActualPaymentBridge
-import JSP523.Rank4.GraphReciprocalAccounting
+module
+
+public import JSP523.Rank4.GraphActualFacetBracket
+public import JSP523.Rank4.GraphActualColoredSlackBridge
+public import JSP523.Rank4.GraphActualPaymentBridge
+public import JSP523.Rank4.GraphReciprocalAccounting
+
+@[expose] public section
 
 /-!
 # Assembling the signed payment in (III.B.9)

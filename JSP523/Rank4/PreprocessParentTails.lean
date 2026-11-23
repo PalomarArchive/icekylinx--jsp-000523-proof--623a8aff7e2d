@@ -1,5 +1,9 @@
-import JSP523.Rank4.StarLinkActualBudget
-import JSP523.Rank4.PreprocessFixedDecomposition
+module
+
+public import JSP523.Rank4.StarLinkActualBudget
+public import JSP523.Rank4.PreprocessFixedDecomposition
+
+@[expose] public section
 
 /-!
 # Parent matching tails from a large centered common cell

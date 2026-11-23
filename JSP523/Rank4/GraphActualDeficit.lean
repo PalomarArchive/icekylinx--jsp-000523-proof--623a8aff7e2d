@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphActualAlgebra
-import JSP523.Rank4.GlobalActualMaster
+module
+
+public import JSP523.Rank4.GraphActualAlgebra
+public import JSP523.Rank4.GlobalActualMaster
+
+@[expose] public section
 
 /-!
 # The remaining actual graph payment for the finite rank-four deficit

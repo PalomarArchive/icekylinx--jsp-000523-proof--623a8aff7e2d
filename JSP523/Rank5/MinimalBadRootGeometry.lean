@@ -1,4 +1,8 @@
-import JSP523.Counting.BadSetIncidence
+module
+
+public import JSP523.Counting.BadSetIncidence
+
+@[expose] public section
 
 /-!
 # Minimal bad roots force distant outside edges

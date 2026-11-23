@@ -1,4 +1,8 @@
-import JSP523.Rank5.RealShadowSurplus
+module
+
+public import JSP523.Rank5.RealShadowSurplus
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

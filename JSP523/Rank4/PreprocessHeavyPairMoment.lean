@@ -1,6 +1,10 @@
-import JSP523.Rank4.PreprocessHeavyPairCover
-import JSP523.Rank3.PairGraphClassification
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank4.PreprocessHeavyPairCover
+public import JSP523.Rank3.PairGraphClassification
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Finite heavy-pair tail multiplicity bounds

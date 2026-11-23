@@ -1,5 +1,9 @@
-import JSP523.Basic
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Basic
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Finite partial-center compatibility

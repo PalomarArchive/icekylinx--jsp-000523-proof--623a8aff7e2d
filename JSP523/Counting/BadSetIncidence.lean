@@ -1,6 +1,10 @@
-import JSP523.Counting.OverlapTrade
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import JSP523.Counting.OverlapTrade
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # Incidence bound for high-multiplicity missing sets

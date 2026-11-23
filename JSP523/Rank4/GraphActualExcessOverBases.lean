@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualPairExcess
+module
+
+public import JSP523.Rank4.GraphActualPairExcess
+
+@[expose] public section
 
 /-!
 # Actual selected excess over every base pair

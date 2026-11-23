@@ -1,5 +1,9 @@
-import JSP523.Rank5.StructuralFinite
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import JSP523.Rank5.StructuralFinite
+public import Mathlib.Data.Nat.Choose.Bounds
+
+@[expose] public section
 
 namespace JSP523.Rank5
 

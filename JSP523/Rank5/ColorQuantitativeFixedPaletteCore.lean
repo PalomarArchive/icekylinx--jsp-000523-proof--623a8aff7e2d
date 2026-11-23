@@ -1,5 +1,9 @@
-import JSP523.Rank5.InheritanceWitness
-import JSP523.Rank5.ColorQuantitativeFixedPalette
+module
+
+public import JSP523.Rank5.InheritanceWitness
+public import JSP523.Rank5.ColorQuantitativeFixedPalette
+
+@[expose] public section
 
 /-! # Actual core colors for arbitrary root and core sizes -/
 

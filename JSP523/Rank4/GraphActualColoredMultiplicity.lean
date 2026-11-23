@@ -1,6 +1,10 @@
-import JSP523.Rank4.GraphColoredFacetClassification
-import JSP523.Rank4.GraphActualEligibleSlots
-import JSP523.Rank4.GraphMarkedCapacity
+module
+
+public import JSP523.Rank4.GraphColoredFacetClassification
+public import JSP523.Rank4.GraphActualEligibleSlots
+public import JSP523.Rank4.GraphMarkedCapacity
+
+@[expose] public section
 
 /-!
 # Two-color obstruction for a colored completion facet

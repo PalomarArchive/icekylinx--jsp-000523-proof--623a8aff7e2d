@@ -1,6 +1,10 @@
-import JSP523.Rank4.PreprocessCenterGraphDegree
-import JSP523.Rank4.PreprocessReciprocalC4Asymptotic
-import JSP523.Rank4.GlobalDegreeTail
+module
+
+public import JSP523.Rank4.PreprocessCenterGraphDegree
+public import JSP523.Rank4.PreprocessReciprocalC4Asymptotic
+public import JSP523.Rank4.GlobalDegreeTail
+
+@[expose] public section
 
 /-!
 # Reciprocal cleanup from the finite center-graph count

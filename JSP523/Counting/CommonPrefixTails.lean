@@ -1,6 +1,10 @@
-import JSP523.Counting.IntersectingCovers
-import JSP523.Counting.PrefixCommonSystem
-import Mathlib.Data.Finset.SDiff
+module
+
+public import JSP523.Counting.IntersectingCovers
+public import JSP523.Counting.PrefixCommonSystem
+public import Mathlib.Data.Finset.SDiff
+
+@[expose] public section
 
 /-!
 # Common tails of disjoint prefixes at arbitrary rank

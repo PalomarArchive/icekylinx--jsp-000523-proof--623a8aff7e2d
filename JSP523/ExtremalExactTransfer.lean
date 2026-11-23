@@ -1,5 +1,9 @@
-import JSP523.ExtremalScope
-import Mathlib.Data.Fintype.Card
+module
+
+public import JSP523.ExtremalScope
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-!
 # Transfer from an extremal family theorem to the forcing threshold

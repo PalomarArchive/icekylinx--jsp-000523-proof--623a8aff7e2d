@@ -1,5 +1,9 @@
-import JSP523.Rank4.LocalExactLinear
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+
+public import JSP523.Rank4.LocalExactLinear
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+
+@[expose] public section
 
 /-!
 # The forward one-missing-facet equality branch

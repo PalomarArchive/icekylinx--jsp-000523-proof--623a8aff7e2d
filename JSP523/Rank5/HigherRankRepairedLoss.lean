@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankRepairedPrefix
+module
+
+public import JSP523.Rank5.HigherRankRepairedPrefix
+
+@[expose] public section
 
 /-! # Combined finite loss for both higher-rank inheritance repairs -/
 namespace JSP523.Rank5

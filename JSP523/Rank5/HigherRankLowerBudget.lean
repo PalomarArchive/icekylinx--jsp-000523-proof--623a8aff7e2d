@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankLowerRetention
+module
+
+public import JSP523.Rank5.HigherRankLowerRetention
+
+@[expose] public section
 
 /-! # Full s=3 lower-inheritance deletion budget
 

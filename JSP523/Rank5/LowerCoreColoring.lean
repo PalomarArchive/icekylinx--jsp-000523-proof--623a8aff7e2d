@@ -1,5 +1,9 @@
-import JSP523.Rank5.LowerUncoloredBudget
-import JSP523.Rank5.ColorQuantitativeRankThree
+module
+
+public import JSP523.Rank5.LowerUncoloredBudget
+public import JSP523.Rank5.ColorQuantitativeRankThree
+
+@[expose] public section
 
 /-! # Actual three-color lower-core majority labels
 

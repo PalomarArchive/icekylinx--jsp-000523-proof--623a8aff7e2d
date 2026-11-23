@@ -1,5 +1,9 @@
-import JSP523.Rank5.RootedPartition
-import JSP523.Counting.PrefixAssignment
+module
+
+public import JSP523.Rank5.RootedPartition
+public import JSP523.Counting.PrefixAssignment
+
+@[expose] public section
 
 /-!
 # Actual prefixes of repaired rooted five-edges

@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessUsedParentLabel
+module
+
+public import JSP523.Rank4.PreprocessUsedParentLabel
+
+@[expose] public section
 
 /-!
 # Reciprocal rainbow attachments under used parent-label separation

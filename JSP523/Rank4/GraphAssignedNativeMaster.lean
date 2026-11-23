@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphAssignedNativePayment
+module
+
+public import JSP523.Rank4.GraphAssignedNativePayment
+
+@[expose] public section
 
 /-! # The actual master bound without unique survivor centers
 

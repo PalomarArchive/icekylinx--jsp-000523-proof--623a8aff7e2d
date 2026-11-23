@@ -1,6 +1,10 @@
-import JSP523.Counting.OverlapTrade
-import JSP523.Counting.StarDecomposition
-import JSP523.Matching
+module
+
+public import JSP523.Counting.OverlapTrade
+public import JSP523.Counting.StarDecomposition
+public import JSP523.Matching
+
+@[expose] public section
 
 /-!
 # Exact linearity criteria near a star

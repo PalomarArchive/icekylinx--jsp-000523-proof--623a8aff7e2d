@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessParentTails
+module
+
+public import JSP523.Rank4.PreprocessParentTails
+
+@[expose] public section
 
 /-!
 # Actual parent-label inheritance after weak-cell clearing

@@ -1,5 +1,9 @@
-import JSP523.Rank5.LocalExactTheorem
-import JSP523.Rank5.LocalEqualityForward
+module
+
+public import JSP523.Rank5.LocalExactTheorem
+public import JSP523.Rank5.LocalEqualityForward
+
+@[expose] public section
 
 /-!
 # Equality in the fixed-rank local theorem

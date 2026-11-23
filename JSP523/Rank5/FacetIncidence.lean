@@ -1,7 +1,11 @@
-import JSP523.Rank5.RootedFacetCenters
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank5.RootedFacetCenters
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Exact incidence count for the genuine four-shadow

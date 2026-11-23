@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankInheritance
+module
+
+public import JSP523.Rank5.HigherRankInheritance
+
+@[expose] public section
 
 /-! # Facet centers in assigned higher-rank prefixes -/
 namespace JSP523.Rank5

@@ -1,5 +1,9 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteScale
-import JSP523.Rank5.FinalParameterFeasibility
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteScale
+public import JSP523.Rank5.FinalParameterFeasibility
+
+@[expose] public section
 
 namespace JSP523.Rank5
 

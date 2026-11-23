@@ -1,6 +1,10 @@
-import JSP523.Rank4.GraphPotentialUnordered
-import JSP523.Rank4.GlobalDegreeTail
-import Mathlib.Data.Nat.Choose.Cast
+module
+
+public import JSP523.Rank4.GraphPotentialUnordered
+public import JSP523.Rank4.GlobalDegreeTail
+public import Mathlib.Data.Nat.Choose.Cast
+
+@[expose] public section
 
 /-!
 # The global algebra before facet-type accounting in (III.B.9)

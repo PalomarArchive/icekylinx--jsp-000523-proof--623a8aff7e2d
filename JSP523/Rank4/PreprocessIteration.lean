@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessHighCodegree
+module
+
+public import JSP523.Rank4.PreprocessHighCodegree
+
+@[expose] public section
 
 /-!
 # Finite iteration bookkeeping for regularization

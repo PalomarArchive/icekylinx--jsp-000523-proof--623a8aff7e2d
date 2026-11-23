@@ -1,5 +1,9 @@
-import JSP523.ExtremalScope
-import Mathlib.Data.Finset.Powerset
+module
+
+public import JSP523.ExtremalScope
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 
 /-!
 # Corollary II.2: the finite triple-star lower bound

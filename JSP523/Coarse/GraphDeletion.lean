@@ -1,6 +1,10 @@
-import JSP523.Basic
-import Mathlib.Combinatorics.SimpleGraph.DeleteEdges
-import Mathlib.Data.Finset.Powerset
+module
+
+public import JSP523.Basic
+public import Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 
 /-!
 # The finite graph deletion lemma from Part I

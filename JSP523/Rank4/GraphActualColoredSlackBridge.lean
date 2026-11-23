@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphActualFacetSlotReindex
-import JSP523.Rank4.GraphActualMixedColoredRecords
+module
+
+public import JSP523.Rank4.GraphActualFacetSlotReindex
+public import JSP523.Rank4.GraphActualMixedColoredRecords
+
+@[expose] public section
 
 /-!
 # Canonical colored slots and actual facet slack

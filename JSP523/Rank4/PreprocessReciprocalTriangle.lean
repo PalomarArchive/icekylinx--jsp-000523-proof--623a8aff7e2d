@@ -1,6 +1,10 @@
-import JSP523.Rank4.GraphCompletionData
-import JSP523.Rank3.IncidenceDoubleCount
-import JSP523.Rank4.PreprocessReciprocalDeletion
+module
+
+public import JSP523.Rank4.GraphCompletionData
+public import JSP523.Rank3.IncidenceDoubleCount
+public import JSP523.Rank4.PreprocessReciprocalDeletion
+
+@[expose] public section
 
 /-!
 # Local attachment analysis for reciprocal triangles

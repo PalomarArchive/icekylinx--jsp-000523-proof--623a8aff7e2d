@@ -1,4 +1,8 @@
-import JSP523.Rank5.RootedPrefixPairLabel
+module
+
+public import JSP523.Rank5.RootedPrefixPairLabel
+
+@[expose] public section
 
 /-! # Parent pair colors after rank-five inheritance repair -/
 

@@ -1,5 +1,9 @@
-import JSP523.Rank5.UniqueBadPairTailPacking
-import JSP523.Rank5.LocalExactDeletion
+module
+
+public import JSP523.Rank5.UniqueBadPairTailPacking
+public import JSP523.Rank5.LocalExactDeletion
+
+@[expose] public section
 
 /-!
 # Actual finite deletion budget for unique bad-pair edges

@@ -1,4 +1,8 @@
-import JSP523.Rank5.ShadowExtraction
+module
+
+public import JSP523.Rank5.ShadowExtraction
+
+@[expose] public section
 
 /-!
 # Coefficient preserving extraction with subsequent deletions

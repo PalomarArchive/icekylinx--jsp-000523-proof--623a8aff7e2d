@@ -1,6 +1,10 @@
-import JSP523.Rank4.PreprocessStarAllocation
-import JSP523.Rank4.GlobalNearStarThreshold
-import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
+module
+
+public import JSP523.Rank4.PreprocessStarAllocation
+public import JSP523.Rank4.GlobalNearStarThreshold
+public import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
+
+@[expose] public section
 
 /-! # Extracting one original center from the actual cleaned star mass
 

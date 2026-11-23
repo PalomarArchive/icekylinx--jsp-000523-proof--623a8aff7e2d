@@ -1,4 +1,8 @@
-import JSP523.Rank5.BadRootPowerBounds
+module
+
+public import JSP523.Rank5.BadRootPowerBounds
+
+@[expose] public section
 
 /-!
 # Explicit power bound for the singleton-threshold error term

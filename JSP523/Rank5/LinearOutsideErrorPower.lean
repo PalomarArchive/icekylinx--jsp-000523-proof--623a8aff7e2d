@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherBadRootErrorPower
-import JSP523.Rank5.DeltaErrorPower
+module
+
+public import JSP523.Rank5.HigherBadRootErrorPower
+public import JSP523.Rank5.DeltaErrorPower
+
+@[expose] public section
 
 /-!
 # Combined explicit power bound for the actual linear outside errors

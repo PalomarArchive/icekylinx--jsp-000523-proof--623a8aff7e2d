@@ -1,7 +1,11 @@
-import JSP523.Basic
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Basic
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Linear intersecting triple systems

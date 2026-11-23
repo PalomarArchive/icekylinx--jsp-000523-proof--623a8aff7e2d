@@ -1,6 +1,10 @@
-import JSP523.Rank4.PreprocessHeavyPairMoment
-import JSP523.Rank4.GlobalDegreeTail
-import JSP523.Counting.CommonPrefixTails
+module
+
+public import JSP523.Rank4.PreprocessHeavyPairMoment
+public import JSP523.Rank4.GlobalDegreeTail
+public import JSP523.Counting.CommonPrefixTails
+
+@[expose] public section
 
 /-! # Actual heavy-triple cover in the initial rank-four decomposition -/
 

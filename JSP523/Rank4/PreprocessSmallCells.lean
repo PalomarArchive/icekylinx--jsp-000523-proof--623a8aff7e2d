@@ -1,4 +1,8 @@
-import JSP523.Rank4.CommonTripleCells
+module
+
+public import JSP523.Rank4.CommonTripleCells
+
+@[expose] public section
 
 /-!
 # A finite small-cell deletion step for rank four

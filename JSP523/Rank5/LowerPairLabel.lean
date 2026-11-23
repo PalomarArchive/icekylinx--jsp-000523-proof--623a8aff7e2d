@@ -1,4 +1,8 @@
-import JSP523.Rank5.UpperFacetPairLabel
+module
+
+public import JSP523.Rank5.UpperFacetPairLabel
+
+@[expose] public section
 
 /-!
 # Actual lower-core labels for the rank-five prefix count

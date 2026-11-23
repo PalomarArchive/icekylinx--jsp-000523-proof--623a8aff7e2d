@@ -1,7 +1,11 @@
-import JSP523.Rank5.FarStarTail
-import JSP523.Rank5.FarStarConstants
-import Mathlib.Analysis.Asymptotics.Basic
-import Mathlib.Data.Nat.Log
+module
+
+public import JSP523.Rank5.FarStarTail
+public import JSP523.Rank5.FarStarConstants
+public import Mathlib.Analysis.Asymptotics.Basic
+public import Mathlib.Data.Nat.Log
+
+@[expose] public section
 
 set_option linter.style.haveILetI false
 

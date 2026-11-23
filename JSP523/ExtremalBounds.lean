@@ -1,7 +1,11 @@
-import JSP523.ExtremalScope
-import JSP523.LowerConstruction
-import JSP523.Coarse.AllRank
-import Mathlib.Data.Fintype.Card
+module
+
+public import JSP523.ExtremalScope
+public import JSP523.LowerConstruction
+public import JSP523.Coarse.AllRank
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-!
 # Finite extremal bounds in every rank

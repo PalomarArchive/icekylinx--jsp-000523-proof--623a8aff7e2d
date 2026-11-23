@@ -1,4 +1,8 @@
-import JSP523.Rank5.LowerCoreExceptionDegree
+module
+
+public import JSP523.Rank5.LowerCoreExceptionDegree
+
+@[expose] public section
 
 /-! # Actual rank-five multilevel deletion with majority labels
 

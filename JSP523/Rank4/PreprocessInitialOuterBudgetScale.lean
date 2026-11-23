@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualErrorLimits
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import JSP523.Rank4.GlobalActualErrorLimits
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-! # The explicit first outer decomposition loss is subcubic -/
 

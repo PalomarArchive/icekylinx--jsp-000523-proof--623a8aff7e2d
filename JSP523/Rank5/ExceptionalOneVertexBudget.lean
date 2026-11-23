@@ -1,5 +1,9 @@
-import JSP523.Rank5.ExceptionalOneVertex
-import JSP523.Rank5.ExceptionalVertexIncidence
+module
+
+public import JSP523.Rank5.ExceptionalOneVertex
+public import JSP523.Rank5.ExceptionalVertexIncidence
+
+@[expose] public section
 
 /-!
 # The second inequality in (IV.2.9)

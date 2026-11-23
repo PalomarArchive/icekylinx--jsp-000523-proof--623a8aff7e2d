@@ -1,6 +1,10 @@
-import JSP523.Rank4.GraphActualUniquePairLedger
-import JSP523.Rank4.GraphCanonicalTriangleFamily
-import JSP523.Rank4.GraphCanonicalK4Family
+module
+
+public import JSP523.Rank4.GraphActualUniquePairLedger
+public import JSP523.Rank4.GraphCanonicalTriangleFamily
+public import JSP523.Rank4.GraphCanonicalK4Family
+
+@[expose] public section
 
 /-!
 # Canonical colored-facet records in the actual unique-pair ledger

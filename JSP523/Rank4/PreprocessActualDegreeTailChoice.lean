@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessActualGeometricRegularization
+module
+
+public import JSP523.Rank4.PreprocessActualGeometricRegularization
+
+@[expose] public section
 
 /-! # Choosing the actual uniform degree tail after τ -/
 

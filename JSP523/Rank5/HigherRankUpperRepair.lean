@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankUpperLabel
-import JSP523.Rank5.HigherRankCleanup
+module
+
+public import JSP523.Rank5.HigherRankUpperLabel
+public import JSP523.Rank5.HigherRankCleanup
+
+@[expose] public section
 
 /-! # Actual shared-facet inheritance repair at arbitrary rank
 

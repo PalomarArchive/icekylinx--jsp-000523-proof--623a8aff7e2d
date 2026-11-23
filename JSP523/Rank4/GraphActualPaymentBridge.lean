@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualDeficit
+module
+
+public import JSP523.Rank4.GraphActualDeficit
+
+@[expose] public section
 
 /-!
 # Private-facet contribution to the actual graph payment

@@ -1,6 +1,10 @@
-import JSP523.Counting.ExceptionalEqualityConstruction
-import JSP523.LowerConstruction
-import JSP523.Rank4.LocalExactTrade
+module
+
+public import JSP523.Counting.ExceptionalEqualityConstruction
+public import JSP523.LowerConstruction
+public import JSP523.Rank4.LocalExactTrade
+
+@[expose] public section
 
 /-!
 # Admissibility of the rank-four equality constructions

@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphEdgeAccounting
+module
+
+public import JSP523.Rank4.GraphEdgeAccounting
+
+@[expose] public section
 
 /-!
 # Degree-excess ledger for native pair graphs

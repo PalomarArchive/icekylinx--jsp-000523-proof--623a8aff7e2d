@@ -1,4 +1,8 @@
-import JSP523.Rank4.LocalExactLinear
+module
+
+public import JSP523.Rank4.LocalExactLinear
+
+@[expose] public section
 
 /-!
 # Numerical close of the rank-four near-star argument

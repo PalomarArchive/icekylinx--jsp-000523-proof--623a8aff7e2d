@@ -1,5 +1,9 @@
-import JSP523.ExtremalExactTransfer
-import JSP523.Rank5.FinalAllRanksGlobal
+module
+
+public import JSP523.ExtremalExactTransfer
+public import JSP523.Rank5.FinalAllRanksGlobal
+
+@[expose] public section
 
 /-! # Exact extremal and forcing functions in every fixed rank at least five -/
 

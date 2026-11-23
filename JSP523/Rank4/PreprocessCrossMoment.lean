@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessStarLayers
-import JSP523.Rank3.PairGraphClassification
+module
+
+public import JSP523.Rank4.PreprocessStarLayers
+public import JSP523.Rank3.PairGraphClassification
+
+@[expose] public section
 
 /-!
 # Cross moments for rank-four star layers

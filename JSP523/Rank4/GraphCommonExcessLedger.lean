@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphEdgeAccounting
-import Mathlib.Data.Nat.Choose.Cast
+module
+
+public import JSP523.Rank4.GraphEdgeAccounting
+public import Mathlib.Data.Nat.Choose.Cast
+
+@[expose] public section
 
 /-!
 # Exact common-neighbor excess ledger

@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphVertexDeficit
+module
+
+public import JSP523.Rank4.GraphVertexDeficit
+
+@[expose] public section
 
 /-!
 # Ordered pair accounting for common neighbors

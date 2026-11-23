@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphUnorderedExcessLedger
+module
+
+public import JSP523.Rank4.GraphUnorderedExcessLedger
+
+@[expose] public section
 
 /-!
 # Unordered selected excess has only used completion-pair support

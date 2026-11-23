@@ -1,4 +1,8 @@
-import JSP523.Coarse.AllRank
+module
+
+public import JSP523.Coarse.AllRank
+
+@[expose] public section
 
 /-!
 # Coarse all-rank bound on a finite ground set

@@ -1,5 +1,9 @@
-import JSP523.Rank5.PartialRoots
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank5.PartialRoots
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Existence of a partial functional root

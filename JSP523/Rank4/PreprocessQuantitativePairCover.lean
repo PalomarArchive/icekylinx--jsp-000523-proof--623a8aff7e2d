@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessHeavyPairMoment
+module
+
+public import JSP523.Rank4.PreprocessHeavyPairMoment
+
+@[expose] public section
 
 /-! # Actual quantitative cover of heavy pairs -/
 

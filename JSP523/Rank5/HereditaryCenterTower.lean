@@ -1,4 +1,8 @@
-import JSP523.Rank5.HereditaryCenterExtension
+module
+
+public import JSP523.Rank5.HereditaryCenterExtension
+
+@[expose] public section
 
 /-!
 # One-rank and two-rank completion of hereditary centers

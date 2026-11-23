@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphCanonicalActualUniqueFamily
+module
+
+public import JSP523.Rank4.GraphCanonicalActualUniqueFamily
+
+@[expose] public section
 
 /-!
 # Actual colored-facet payment

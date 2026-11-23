@@ -1,7 +1,11 @@
-import JSP523.Rank5.CoherenceDefect
-import JSP523.Rank5.HereditaryCenterExtension
-import JSP523.Counting.PrefixCommonSystem
-import Mathlib.Data.Finset.Prod
+module
+
+public import JSP523.Rank5.CoherenceDefect
+public import JSP523.Rank5.HereditaryCenterExtension
+public import JSP523.Counting.PrefixCommonSystem
+public import Mathlib.Data.Finset.Prod
+
+@[expose] public section
 
 /-!
 # Centers on shared four-faces from inherited triple centers

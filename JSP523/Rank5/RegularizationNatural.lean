@@ -1,6 +1,10 @@
-import JSP523.Rank5.RegularizationFinite
-import JSP523.Rank5.RegularizationNaturalScale
-import JSP523.Rank5.FarStarTail
+module
+
+public import JSP523.Rank5.RegularizationFinite
+public import JSP523.Rank5.RegularizationNaturalScale
+public import JSP523.Rank5.FarStarTail
+
+@[expose] public section
 
 set_option linter.style.haveILetI false
 

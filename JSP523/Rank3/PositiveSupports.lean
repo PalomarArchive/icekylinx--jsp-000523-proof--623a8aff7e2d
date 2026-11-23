@@ -1,5 +1,9 @@
-import JSP523.Rank3.IncidenceDoubleCount
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank3.IncidenceDoubleCount
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Identify the actual rank-three supports with positive local degrees

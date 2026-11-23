@@ -1,5 +1,9 @@
-import JSP523.Rank5.PrivateFacetAssembly
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank5.PrivateFacetAssembly
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Integral form of the actual four-shadow surplus deficit

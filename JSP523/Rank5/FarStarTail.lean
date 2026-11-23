@@ -1,6 +1,10 @@
-import JSP523.Rank5.StarLayerLoss
-import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import JSP523.Rank5.StarLayerLoss
+public import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
+public import Mathlib.Data.Nat.Choose.Bounds
+
+@[expose] public section
 
 /-!
 # Finite far-star tail from an actual vertex-degree bound

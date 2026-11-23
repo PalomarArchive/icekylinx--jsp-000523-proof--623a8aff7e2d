@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessCappedCrossMoment
-import JSP523.Rank4.PreprocessStarAllocation
+module
+
+public import JSP523.Rank4.PreprocessCappedCrossMoment
+public import JSP523.Rank4.PreprocessStarAllocation
+
+@[expose] public section
 
 /-! # Actual cost of edges meeting a vertex cover -/
 

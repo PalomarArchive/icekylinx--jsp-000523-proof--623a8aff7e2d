@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessReciprocalC4Asymptotic
-import JSP523.Rank4.GlobalAsymptotic
+module
+
+public import JSP523.Rank4.PreprocessReciprocalC4Asymptotic
+public import JSP523.Rank4.GlobalAsymptotic
+
+@[expose] public section
 
 /-! # Actual reciprocal cleanup in the rank-four limit interface -/
 

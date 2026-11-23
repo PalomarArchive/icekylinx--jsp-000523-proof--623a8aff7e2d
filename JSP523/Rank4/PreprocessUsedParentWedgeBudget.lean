@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessUsedParentCleanup
-import JSP523.Rank4.PreprocessLabelExceptions
+module
+
+public import JSP523.Rank4.PreprocessUsedParentCleanup
+public import JSP523.Rank4.PreprocessLabelExceptions
+
+@[expose] public section
 
 /-! # Overlapping used-parent roots charged to existing link wedges -/
 

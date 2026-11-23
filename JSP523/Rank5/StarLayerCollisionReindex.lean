@@ -1,4 +1,8 @@
-import JSP523.Rank5.StarLayerCollisionCount
+module
+
+public import JSP523.Rank5.StarLayerCollisionCount
+
+@[expose] public section
 
 /-!
 # Reindexing distinct star-layer collisions

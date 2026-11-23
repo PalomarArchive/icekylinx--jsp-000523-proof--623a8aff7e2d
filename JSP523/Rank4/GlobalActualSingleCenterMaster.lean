@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualSingleCenterEndpoint
-import JSP523.Rank4.GlobalActualParentStability
+module
+
+public import JSP523.Rank4.GlobalActualSingleCenterEndpoint
+public import JSP523.Rank4.GlobalActualParentStability
+
+@[expose] public section
 
 /-! # The actual master surplus pays for single-center stability -/
 namespace JSP523.Rank4

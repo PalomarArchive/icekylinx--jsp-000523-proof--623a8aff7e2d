@@ -1,7 +1,11 @@
-import JSP523.Rank5.LocalExactDeletion
-import JSP523.Rank5.MinimalBadRootGeometry
-import JSP523.Counting.StarDecomposition
-import Mathlib.Order.Interval.Finset.Nat
+module
+
+public import JSP523.Rank5.LocalExactDeletion
+public import JSP523.Rank5.MinimalBadRootGeometry
+public import JSP523.Counting.StarDecomposition
+public import Mathlib.Order.Interval.Finset.Nat
+
+@[expose] public section
 
 /-!
 # Actual higher bad-root strata in the local cleaning argument

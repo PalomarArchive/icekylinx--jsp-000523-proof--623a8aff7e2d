@@ -1,4 +1,8 @@
-import JSP523.Rank4.StarLinkActualBudget
+module
+
+public import JSP523.Rank4.StarLinkActualBudget
+
+@[expose] public section
 
 /-!
 # The finite rank-four master budget

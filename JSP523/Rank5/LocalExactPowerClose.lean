@@ -1,5 +1,9 @@
-import JSP523.Rank5.ExceptionalOutsideContraction
-import JSP523.Counting.LocalErrorAbsorption
+module
+
+public import JSP523.Rank5.ExceptionalOutsideContraction
+public import JSP523.Counting.LocalErrorAbsorption
+
+@[expose] public section
 
 /-!
 # Exact local close from an actual polynomial error budget

@@ -1,4 +1,8 @@
-import JSP523.Rank5.UpperFacetInheritance
+module
+
+public import JSP523.Rank5.UpperFacetInheritance
+
+@[expose] public section
 
 /-!
 # The rank-five shadow ledger after facet inheritance repair

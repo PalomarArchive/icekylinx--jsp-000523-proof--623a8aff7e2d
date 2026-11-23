@@ -1,4 +1,8 @@
-import JSP523.Rank5.InitialPolynomialScale
+module
+
+public import JSP523.Rank5.InitialPolynomialScale
+
+@[expose] public section
 
 /-!
 # Polynomial initial cleanup, natural rounds, and shadow extraction

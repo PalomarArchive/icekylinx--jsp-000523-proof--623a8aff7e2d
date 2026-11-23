@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualOuterLimits
-import JSP523.Rank4.PreprocessInitialOuterCoverScale
+module
+
+public import JSP523.Rank4.GlobalActualOuterLimits
+public import JSP523.Rank4.PreprocessInitialOuterCoverScale
+
+@[expose] public section
 
 /-! # The actual initial-cover overlap at exponents 3/10 and 3/5 -/
 namespace JSP523.Rank4

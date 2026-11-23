@@ -1,5 +1,9 @@
-import JSP523.Rank5.UniqueBadPairGeometry
-import JSP523.Counting.BadPairCleaning
+module
+
+public import JSP523.Rank5.UniqueBadPairGeometry
+public import JSP523.Counting.BadPairCleaning
+
+@[expose] public section
 
 /-!
 # Actual tail packing for a fixed unique bad pair

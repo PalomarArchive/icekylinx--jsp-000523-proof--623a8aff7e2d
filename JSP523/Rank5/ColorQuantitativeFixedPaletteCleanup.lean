@@ -1,4 +1,8 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteDegree
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteDegree
+
+@[expose] public section
 
 /-! # Actual fixed-rank multilevel deletion with majority labels
 

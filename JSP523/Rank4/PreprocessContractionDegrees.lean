@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessQuantitativePairCover
-import JSP523.Rank4.PreprocessCollisionMoment
+module
+
+public import JSP523.Rank4.PreprocessQuantitativePairCover
+public import JSP523.Rank4.PreprocessCollisionMoment
+
+@[expose] public section
 
 /-! # Degree inheritance for the actual contraction step -/
 

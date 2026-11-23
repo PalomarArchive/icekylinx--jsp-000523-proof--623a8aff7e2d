@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankLowerWeighted
+module
+
+public import JSP523.Rank5.HigherRankLowerWeighted
+
+@[expose] public section
 
 /-! # The s=3 weighted bound from both actual core cleanups -/
 namespace JSP523.Rank5.HigherRankLower

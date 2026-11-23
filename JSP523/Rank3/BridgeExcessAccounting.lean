@@ -1,5 +1,9 @@
-import JSP523.Rank3.BridgeDemandGlobal
-import JSP523.Rank3.ReciprocalCapacityScalar
+module
+
+public import JSP523.Rank3.BridgeDemandGlobal
+public import JSP523.Rank3.ReciprocalCapacityScalar
+
+@[expose] public section
 
 set_option maxHeartbeats 800000
 

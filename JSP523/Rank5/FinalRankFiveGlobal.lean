@@ -1,6 +1,10 @@
-import JSP523.Rank5.UniformDegreeGap
-import JSP523.Rank5.FinalNearStarBridge
-import JSP523.LowerConstruction
+module
+
+public import JSP523.Rank5.UniformDegreeGap
+public import JSP523.Rank5.FinalNearStarBridge
+public import JSP523.LowerConstruction
+
+@[expose] public section
 
 /-!
 # The rank-five global upper bound

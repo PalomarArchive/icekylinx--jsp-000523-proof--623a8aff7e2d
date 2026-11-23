@@ -1,7 +1,11 @@
-import JSP523.Basic
-import JSP523.Rank4.PreprocessCellMoment
-import Mathlib.Data.Finset.Max
-import Mathlib.Tactic
+module
+
+public import JSP523.Basic
+public import JSP523.Rank4.PreprocessCellMoment
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Finite maximal disjoint cover for heavy pair roots

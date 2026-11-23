@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankUpperColor
+module
+
+public import JSP523.Rank5.HigherRankUpperColor
+
+@[expose] public section
 
 /-! # Singleton colors and actual IV.8 cell budgets at arbitrary facet rank
 

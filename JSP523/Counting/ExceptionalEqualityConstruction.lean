@@ -1,6 +1,10 @@
-import JSP523.Counting.LinearAdmissible
-import JSP523.Counting.LinearNearStar
-import JSP523.LowerConstruction
+module
+
+public import JSP523.Counting.LinearAdmissible
+public import JSP523.Counting.LinearNearStar
+public import JSP523.LowerConstruction
+
+@[expose] public section
 
 /-!
 # Shared exceptional-pair equality construction

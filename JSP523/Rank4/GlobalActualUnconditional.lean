@@ -1,6 +1,10 @@
-import JSP523.Rank4.GlobalActualEndToEndSequence
-import JSP523.Rank4.GlobalActualSelectedStability
-import JSP523.Rank4.GlobalActualEqualityConverse
+module
+
+public import JSP523.Rank4.GlobalActualEndToEndSequence
+public import JSP523.Rank4.GlobalActualSelectedStability
+public import JSP523.Rank4.GlobalActualEqualityConverse
+
+@[expose] public section
 
 /-! # Unconditional rank-four stability, exactness, and equality
 

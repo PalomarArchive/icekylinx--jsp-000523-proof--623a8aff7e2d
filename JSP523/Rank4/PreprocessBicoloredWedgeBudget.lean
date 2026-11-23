@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessBicoloredCompletionData
+module
+
+public import JSP523.Rank4.PreprocessBicoloredCompletionData
+
+@[expose] public section
 
 /-! # The actual repeated-color wedge budget for bad triple facets -/
 

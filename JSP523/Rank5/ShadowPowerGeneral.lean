@@ -1,6 +1,10 @@
-import JSP523.Rank5.ShadowBinomialBracket
-import Mathlib.Combinatorics.SetFamily.KruskalKatona
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank5.ShadowBinomialBracket
+public import Mathlib.Combinatorics.SetFamily.KruskalKatona
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Binomial-threshold and finite-error shadow-power bounds

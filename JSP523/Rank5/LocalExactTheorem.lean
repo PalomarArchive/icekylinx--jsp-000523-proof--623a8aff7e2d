@@ -1,5 +1,9 @@
-import JSP523.Rank5.OutsideTotalErrorPower
-import JSP523.Rank5.LocalExactPowerClose
+module
+
+public import JSP523.Rank5.OutsideTotalErrorPower
+public import JSP523.Rank5.LocalExactPowerClose
+
+@[expose] public section
 
 /-!
 # Quantitative local theorem for a fixed rank

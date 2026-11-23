@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphFacetLabelUniformity
-import JSP523.Rank4.GraphCompletionData
+module
+
+public import JSP523.Rank4.GraphFacetLabelUniformity
+public import JSP523.Rank4.GraphCompletionData
+
+@[expose] public section
 
 /-!
 # Actual selected pair-link vertices
@@ -287,10 +291,10 @@ theorem actual_eligible_pair_common_excess_eq_native_excess
       nonemptyCommonRoots D.K D.ground)
     (hzw : chosenCommonRootLabel D.K D.ground fallback hCenters
       ({a, b} : Edge α) ≠ w)
-    (haQ : a ∉ ({chosenCommonRootLabel D.K D.ground fallback hCenters
-      ({a, b} : Edge α), w} : Edge α))
-    (hbQ : b ∉ ({chosenCommonRootLabel D.K D.ground fallback hCenters
-      ({a, b} : Edge α), w} : Edge α)) :
+    (haQ : a ∉ ({(chosenCommonRootLabel D.K D.ground fallback hCenters
+      ({a, b} : Edge α)), w} : Edge α))
+    (hbQ : b ∉ ({(chosenCommonRootLabel D.K D.ground fallback hCenters
+      ({a, b} : Edge α)), w} : Edge α)) :
     let z := chosenCommonRootLabel D.K D.ground fallback hCenters
       ({a, b} : Edge α)
     let Q : Edge α := {z, w}

@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphActualExcessSupport
-import JSP523.Rank4.NativeOnLabelSum
+module
+
+public import JSP523.Rank4.GraphActualExcessSupport
+public import JSP523.Rank4.NativeOnLabelSum
+
+@[expose] public section
 
 /-!
 # Reindexing actual on-label base pairs

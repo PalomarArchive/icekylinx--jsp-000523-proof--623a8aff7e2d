@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessActualCompletionAssembly
-import JSP523.Rank4.GlobalReciprocalAsymptotic
+module
+
+public import JSP523.Rank4.PreprocessActualCompletionAssembly
+public import JSP523.Rank4.GlobalReciprocalAsymptotic
+
+@[expose] public section
 
 /-! # Limits of the actual finite master error terms -/
 

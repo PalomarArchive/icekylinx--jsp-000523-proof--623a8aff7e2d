@@ -1,5 +1,9 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteCleanup
-import JSP523.Rank5.InheritanceLowRetention
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteCleanup
+public import JSP523.Rank5.InheritanceLowRetention
+
+@[expose] public section
 
 /-! # Actual fixed-rank lower uncolored-cell budget
 

@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessCollisionMoment
+module
+
+public import JSP523.Rank4.PreprocessCollisionMoment
+
+@[expose] public section
 
 /-!
 # Finite iteration of actual triple-codegree cleanup

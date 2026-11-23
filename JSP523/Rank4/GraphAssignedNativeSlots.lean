@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphAssignedNativeCenters
+module
+
+public import JSP523.Rank4.GraphAssignedNativeCenters
+
+@[expose] public section
 
 /-! # Actual slot eligibility with the given completion centers -/
 
@@ -183,10 +187,10 @@ theorem actual_eligible_pair_common_excess_eq_native_excess
       nonemptyCommonRoots D.K D.ground)
     (hzw : dataRootLabel D fallback
       ({a, b} : Edge α) ≠ w)
-    (haQ : a ∉ ({dataRootLabel D fallback
-      ({a, b} : Edge α), w} : Edge α))
-    (hbQ : b ∉ ({dataRootLabel D fallback
-      ({a, b} : Edge α), w} : Edge α)) :
+    (haQ : a ∉ ({(dataRootLabel D fallback
+      ({a, b} : Edge α)), w} : Edge α))
+    (hbQ : b ∉ ({(dataRootLabel D fallback
+      ({a, b} : Edge α)), w} : Edge α)) :
     let z := dataRootLabel D fallback
       ({a, b} : Edge α)
     let Q : Edge α := {z, w}

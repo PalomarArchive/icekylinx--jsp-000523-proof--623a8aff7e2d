@@ -1,6 +1,10 @@
-import JSP523.Rank3.ChargeTransfer
-import Mathlib.Tactic.IntervalCases
-import Mathlib.Tactic.Linarith
+module
+
+public import JSP523.Rank3.ChargeTransfer
+public import Mathlib.Tactic.IntervalCases
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Scalar receiver capacities in the rank-three charging proof

@@ -1,10 +1,14 @@
-import JSP523.Coarse.GraphDeletion
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Tactic
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Combinatorics.SimpleGraph.DegreeSum
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import JSP523.Coarse.GraphDeletion
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Tactic
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Combinatorics.SimpleGraph.DegreeSum
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 namespace JSP523.Rank4
 open Finset
@@ -33,7 +37,7 @@ private theorem local_count (G : SimpleGraph α) [DecidableRel G.Adj]
   · rw [ite_eq_right hx]
     simp [hx]
 
-private def wedgeSum (G : SimpleGraph α) [DecidableRel G.Adj] : ℕ :=
+def wedgeSum (G : SimpleGraph α) [DecidableRel G.Adj] : ℕ :=
   ∑ z : α, ∑ x : α, ∑ y : α,
     if x ≠ y ∧ G.Adj z x ∧ G.Adj z y then 1 else 0
 
@@ -60,7 +64,7 @@ theorem wedge_sum_degree_identity (G : SimpleGraph α) [DecidableRel G.Adj] :
       rw [Finset.sum_const, nsmul_eq_mul, ← G.card_neighborFinset_eq_degree]
       rfl
 
-private def codegreeIndicatorSum (G : SimpleGraph α) [DecidableRel G.Adj] : ℕ :=
+def codegreeIndicatorSum (G : SimpleGraph α) [DecidableRel G.Adj] : ℕ :=
   ∑ x : α, ∑ y : α, ∑ z : α,
     if x ≠ y ∧ G.Adj x z ∧ G.Adj y z then 1 else 0
 

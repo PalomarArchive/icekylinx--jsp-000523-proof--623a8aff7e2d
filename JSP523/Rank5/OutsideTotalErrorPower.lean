@@ -1,8 +1,12 @@
-import JSP523.Rank5.ExceptionalErrorPowerBounds
-import JSP523.Rank5.DeltaErrorPower
-import JSP523.Rank5.ExceptionalOutsideContraction
-import JSP523.Rank5.DirtyOutsideErrorPower
-import Mathlib.Tactic.Ring
+module
+
+public import JSP523.Rank5.ExceptionalErrorPowerBounds
+public import JSP523.Rank5.DeltaErrorPower
+public import JSP523.Rank5.ExceptionalOutsideContraction
+public import JSP523.Rank5.DirtyOutsideErrorPower
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Explicit power budget for the finite outside-contraction error

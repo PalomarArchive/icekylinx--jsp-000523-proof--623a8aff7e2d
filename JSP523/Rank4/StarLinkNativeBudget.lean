@@ -1,5 +1,9 @@
-import JSP523.Rank4.StarLinkPairRoots
-import JSP523.Rank3.RootedWeightSum
+module
+
+public import JSP523.Rank4.StarLinkPairRoots
+public import JSP523.Rank3.RootedWeightSum
+
+@[expose] public section
 
 /-!
 # Aggregating star-link pair payments

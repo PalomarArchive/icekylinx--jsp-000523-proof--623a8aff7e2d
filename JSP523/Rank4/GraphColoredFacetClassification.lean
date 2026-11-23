@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphFacetLabelUniformity
-import JSP523.Rank4.GraphCompletionData
+module
+
+public import JSP523.Rank4.GraphFacetLabelUniformity
+public import JSP523.Rank4.GraphCompletionData
+
+@[expose] public section
 
 /-!
 # Canonical completion-clique size and coloring

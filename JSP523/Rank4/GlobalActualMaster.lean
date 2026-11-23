@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalStabilityFinite
-import JSP523.Rank4.GraphCompletionData
+module
+
+public import JSP523.Rank4.GlobalStabilityFinite
+public import JSP523.Rank4.GraphCompletionData
+
+@[expose] public section
 
 set_option maxHeartbeats 1000000
 

@@ -1,4 +1,8 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteCleanup
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteCleanup
+
+@[expose] public section
 
 namespace JSP523.Rank5
 

@@ -1,6 +1,10 @@
-import JSP523.Basic
-import Mathlib.Data.Finset.Prod
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Basic
+public import Mathlib.Data.Finset.Prod
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,4 +1,8 @@
-import JSP523.Counting.LinearTriple
+module
+
+public import JSP523.Counting.LinearTriple
+
+@[expose] public section
 
 /-!
 # Linear uniform families are admissible above rank two

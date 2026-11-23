@@ -1,5 +1,9 @@
-import JSP523.Rank4.StarLinkNativeBudget
-import Mathlib.Data.Nat.Sqrt
+module
+
+public import JSP523.Rank4.StarLinkNativeBudget
+public import Mathlib.Data.Nat.Sqrt
+
+@[expose] public section
 
 /-!
 # Choosing the star-link sampling scale

@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualEndToEndData
+module
+
+public import JSP523.Rank4.GlobalActualEndToEndData
+
+@[expose] public section
 
 /-! # Fixed parameter choices and actual finite cleanup budgets -/
 

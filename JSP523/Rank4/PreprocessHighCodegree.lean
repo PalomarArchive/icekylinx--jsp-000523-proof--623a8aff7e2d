@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessFixedDecomposition
+module
+
+public import JSP523.Rank4.PreprocessFixedDecomposition
+
+@[expose] public section
 
 /-!
 # Finite high-codegree cleanup

@@ -1,5 +1,9 @@
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Tactic
+module
+
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Finite numerical gap for heavy-root packings

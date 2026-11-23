@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphUnorderedCommonLedger
+module
+
+public import JSP523.Rank4.GraphUnorderedCommonLedger
+
+@[expose] public section
 
 /-!
 # Unordered common-pair potential ledger

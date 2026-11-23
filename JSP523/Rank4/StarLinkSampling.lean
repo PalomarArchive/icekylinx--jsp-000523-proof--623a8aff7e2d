@@ -1,6 +1,10 @@
-import JSP523.Rank4.GraphSamplingBudget
-import JSP523.Coarse.TripleLinks
-import JSP523.Coarse.TripartiteColors
+module
+
+public import JSP523.Rank4.GraphSamplingBudget
+public import JSP523.Coarse.TripleLinks
+public import JSP523.Coarse.TripartiteColors
+
+@[expose] public section
 
 /-!
 # Actual star-triple link edges and finite sampling

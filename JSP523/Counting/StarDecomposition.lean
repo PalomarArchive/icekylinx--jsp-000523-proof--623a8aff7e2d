@@ -1,4 +1,8 @@
-import JSP523.Counting.LinearNearStar
+module
+
+public import JSP523.Counting.LinearNearStar
+
+@[expose] public section
 
 /-!
 # Exact star and outside decomposition at arbitrary rank

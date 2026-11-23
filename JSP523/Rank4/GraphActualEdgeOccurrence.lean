@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphActualAlgebra
-import JSP523.Rank4.GraphReciprocalAccounting
+module
+
+public import JSP523.Rank4.GraphActualAlgebra
+public import JSP523.Rank4.GraphReciprocalAccounting
+
+@[expose] public section
 
 /-!
 # Selected pair-link occurrences at a four-edge

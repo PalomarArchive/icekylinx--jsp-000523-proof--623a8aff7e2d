@@ -1,10 +1,14 @@
-import JSP523.Rank3.SignedWeightAlgebra
-import JSP523.Rank3.LinkFiberBound
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank3.SignedWeightAlgebra
+public import JSP523.Rank3.LinkFiberBound
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Actual signed weights on root links of a triple family

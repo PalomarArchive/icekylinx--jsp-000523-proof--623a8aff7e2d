@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalNearStarThreshold
-import JSP523.LowerConstruction
+module
+
+public import JSP523.Rank4.GlobalNearStarThreshold
+public import JSP523.LowerConstruction
+
+@[expose] public section
 
 /-! # Uniformizing rank-four assertions proved for every sequence -/
 

@@ -1,4 +1,8 @@
-import JSP523.Rank3.RootCommonLinkFibers
+module
+
+public import JSP523.Rank3.RootCommonLinkFibers
+
+@[expose] public section
 
 /-!
 # Actual charge sent from a rooted source edge

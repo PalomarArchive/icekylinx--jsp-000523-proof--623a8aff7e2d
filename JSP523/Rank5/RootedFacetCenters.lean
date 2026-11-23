@@ -1,6 +1,10 @@
-import JSP523.Rank5.RootedPartition
-import JSP523.Rank5.SharedFaceCenters
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank5.RootedPartition
+public import JSP523.Rank5.SharedFaceCenters
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Rooted five-edges and shared-facet centers

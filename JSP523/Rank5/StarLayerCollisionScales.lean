@@ -1,5 +1,9 @@
-import JSP523.Rank5.StarLayerCollisionGlobal
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank5.StarLayerCollisionGlobal
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Polynomial scales for the finite star-shadow deletion bound
@@ -12,7 +16,7 @@ namespace JSP523.Rank5
 
 variable {α : Type*} [DecidableEq α]
 
-private def starCollisionConstant (r : ℕ) : ℕ :=
+def starCollisionConstant (r : ℕ) : ℕ :=
   (r - 1) * (r - 1) + (r - 2)
 
 private theorem pow_rminus2_le_pow_rminus1

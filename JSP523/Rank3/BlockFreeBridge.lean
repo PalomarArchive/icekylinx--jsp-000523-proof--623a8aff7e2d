@@ -1,5 +1,9 @@
-import JSP523.Rank3.NearCompleteBlocks
-import JSP523.Rank3.BridgeNonduplication
+module
+
+public import JSP523.Rank3.NearCompleteBlocks
+public import JSP523.Rank3.BridgeNonduplication
+
+@[expose] public section
 
 /-!
 # Bridging the block-free reduction to bridge-book nonduplication

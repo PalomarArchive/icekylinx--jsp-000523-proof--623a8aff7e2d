@@ -1,7 +1,11 @@
-import JSP523.Rank4.GraphActualEdgeReindex
-import JSP523.Rank4.GraphActualFacetSlotReindex
-import JSP523.Rank4.GraphActualEdgeSlack
-import JSP523.Rank4.GraphActualReciprocalCharge
+module
+
+public import JSP523.Rank4.GraphActualEdgeReindex
+public import JSP523.Rank4.GraphActualFacetSlotReindex
+public import JSP523.Rank4.GraphActualEdgeSlack
+public import JSP523.Rank4.GraphActualReciprocalCharge
+
+@[expose] public section
 
 /-!
 # Global edge and facet incidence balance in (III.B.9)

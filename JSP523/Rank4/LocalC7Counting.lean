@@ -1,8 +1,12 @@
-import JSP523.Rank4.LocalDirtyCount
-import JSP523.Coarse.GroundBound
-import JSP523.Rank4.LocalExceptionalArithmetic
-import JSP523.Rank4.LocalC8Arithmetic
-import JSP523.Counting.BinomialThresholdBounds
+module
+
+public import JSP523.Rank4.LocalDirtyCount
+public import JSP523.Coarse.GroundBound
+public import JSP523.Rank4.LocalExceptionalArithmetic
+public import JSP523.Rank4.LocalC8Arithmetic
+public import JSP523.Counting.BinomialThresholdBounds
+
+@[expose] public section
 
 /-!
 # Exceptional-layer deletion in the near-star count

@@ -1,5 +1,9 @@
-import JSP523.Rank5.LowerCleanupBudget
-import JSP523.Rank5.UpperFacetSharp
+module
+
+public import JSP523.Rank5.LowerCleanupBudget
+public import JSP523.Rank5.UpperFacetSharp
+
+@[expose] public section
 
 /-! # Explicit numerical costs for the actual rank-five cleanups -/
 

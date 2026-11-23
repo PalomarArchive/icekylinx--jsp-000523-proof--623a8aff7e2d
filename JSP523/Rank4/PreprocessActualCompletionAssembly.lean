@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessCompletionDegreeCaps
+module
+
+public import JSP523.Rank4.PreprocessCompletionDegreeCaps
+
+@[expose] public section
 
 /-! # Actual weak-cell, coloring, and reciprocal preprocessing
 

@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessRegularizedCompletionAssembly
-import JSP523.Rank4.GlobalActualParameterChoice
+module
+
+public import JSP523.Rank4.PreprocessRegularizedCompletionAssembly
+public import JSP523.Rank4.GlobalActualParameterChoice
+
+@[expose] public section
 
 /-! # Actual regularization through the finite rank-four master -/
 

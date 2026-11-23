@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalGraphMixedStep
+module
+
+public import JSP523.Rank3.LocalGraphMixedStep
+
+@[expose] public section
 
 /-!
 # The complete signed local graph payment

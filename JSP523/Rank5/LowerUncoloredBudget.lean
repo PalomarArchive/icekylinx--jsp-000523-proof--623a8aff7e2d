@@ -1,4 +1,8 @@
-import JSP523.Rank5.InheritanceLowRetention
+module
+
+public import JSP523.Rank5.InheritanceLowRetention
+
+@[expose] public section
 
 /-! # Actual rank-five lower uncolored-cell budget
 

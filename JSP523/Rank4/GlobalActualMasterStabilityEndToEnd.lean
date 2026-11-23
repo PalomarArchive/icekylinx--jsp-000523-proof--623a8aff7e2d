@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualMasterStabilityLimit
-import JSP523.Rank4.GlobalActualEndToEndParameters
+module
+
+public import JSP523.Rank4.GlobalActualMasterStabilityLimit
+public import JSP523.Rank4.GlobalActualEndToEndParameters
+
+@[expose] public section
 
 /-! # Actual end-to-end data as master stability data -/
 

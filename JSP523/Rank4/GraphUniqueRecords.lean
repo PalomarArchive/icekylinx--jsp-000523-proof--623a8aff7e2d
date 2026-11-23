@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphPairAccounting
+module
+
+public import JSP523.Rank4.GraphPairAccounting
+
+@[expose] public section
 
 /-!
 # Unique-pair record interface

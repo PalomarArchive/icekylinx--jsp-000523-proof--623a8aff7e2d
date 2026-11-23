@@ -1,4 +1,8 @@
-import JSP523.Rank5.FourFaceCoherence
+module
+
+public import JSP523.Rank5.FourFaceCoherence
+
+@[expose] public section
 
 /-!
 # Two genuinely private four-faces of an unrooted five-edge

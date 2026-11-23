@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessActualContractionStep
+module
+
+public import JSP523.Rank4.PreprocessActualContractionStep
+
+@[expose] public section
 
 /-! # Integer-power certificates for geometric regularization -/
 

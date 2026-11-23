@@ -1,5 +1,9 @@
-import JSP523.Counting.LocalLinearity
-import Mathlib.Tactic.Ring
+module
+
+public import JSP523.Counting.LocalLinearity
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # From a small missing-star budget to exact local linearity

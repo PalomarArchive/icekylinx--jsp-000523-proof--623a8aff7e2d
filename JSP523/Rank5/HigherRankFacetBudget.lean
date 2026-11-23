@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankFacetRetention
+module
+
+public import JSP523.Rank5.HigherRankFacetRetention
+
+@[expose] public section
 
 /-! # Full arbitrary-rank shared-facet inheritance deletion budget
 

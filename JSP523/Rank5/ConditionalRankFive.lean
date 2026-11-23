@@ -1,5 +1,9 @@
-import JSP523.Rank5.ConditionalExtraction
-import JSP523.Rank5.FinalExtractionContradiction
+module
+
+public import JSP523.Rank5.ConditionalExtraction
+public import JSP523.Rank5.FinalExtractionContradiction
+
+@[expose] public section
 
 namespace JSP523.Rank5
 

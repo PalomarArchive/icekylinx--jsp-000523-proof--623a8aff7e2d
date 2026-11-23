@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualSingleCenterMaster
-import JSP523.Rank4.PreprocessActualDegreeTailChoice
+module
+
+public import JSP523.Rank4.GlobalActualSingleCenterMaster
+public import JSP523.Rank4.PreprocessActualDegreeTailChoice
+
+@[expose] public section
 
 /-! # Actual master data and the independently chosen degree tail
 

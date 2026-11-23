@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualMasterStabilityEndToEnd
+module
+
+public import JSP523.Rank4.GlobalActualMasterStabilityEndToEnd
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

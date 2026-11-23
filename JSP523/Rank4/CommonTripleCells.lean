@@ -1,6 +1,10 @@
-import JSP523.Counting.IntersectingTripleCenter
-import JSP523.Counting.PrefixCommonSystem
-import JSP523.Counting.ThreeDisjointTails
+module
+
+public import JSP523.Counting.IntersectingTripleCenter
+public import JSP523.Counting.PrefixCommonSystem
+public import JSP523.Counting.ThreeDisjointTails
+
+@[expose] public section
 
 /-!
 # Common triple cells at rank four

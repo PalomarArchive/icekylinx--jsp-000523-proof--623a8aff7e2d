@@ -1,6 +1,10 @@
-import JSP523.Rank5.OverlapPartnerBudget
-import JSP523.Rank5.RepeatedCenterActual
-import JSP523.Rank5.MultilevelCleanup
+module
+
+public import JSP523.Rank5.OverlapPartnerBudget
+public import JSP523.Rank5.RepeatedCenterActual
+public import JSP523.Rank5.MultilevelCleanup
+
+@[expose] public section
 
 /-!
 # Rank-five facet inheritance witnesses
@@ -442,7 +446,8 @@ noncomputable def facetInheritanceWitnesses
 noncomputable def facetUpperStrongWitnesses
     (I : Finset ((Edge α × Edge α) × α))
     (K H : Family α) (V : Edge α) (tLower tUpper : ℕ)
-    (facetCenter : Edge α → α) (tripleLabel : Edge α → α) := by
+    (facetCenter : Edge α → α) (tripleLabel : Edge α → α) :
+    Finset ((_i : (Edge α × Edge α) × α) × ((_R₁ : Edge α) × Edge α)) := by
   classical
   exact (facetInheritanceWitnesses I K H V tLower tripleLabel).filter fun w =>
     ActualStrongPartner H V

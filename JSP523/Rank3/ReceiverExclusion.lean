@@ -1,4 +1,8 @@
-import JSP523.Rank3.RootedSignedWeights
+module
+
+public import JSP523.Rank3.RootedSignedWeights
+
+@[expose] public section
 
 /-!
 # Exclusion of large receiving common links

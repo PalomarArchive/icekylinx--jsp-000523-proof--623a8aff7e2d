@@ -1,6 +1,10 @@
-import JSP523.Rank5.HigherRankActualPrefix
-import JSP523.Rank5.HigherRankLowerBudget
-import JSP523.Rank5.HigherRankFacetBudget
+module
+
+public import JSP523.Rank5.HigherRankActualPrefix
+public import JSP523.Rank5.HigherRankLowerBudget
+public import JSP523.Rank5.HigherRankFacetBudget
+
+@[expose] public section
 
 /-! # The actual two-stage higher-rank repaired family
 

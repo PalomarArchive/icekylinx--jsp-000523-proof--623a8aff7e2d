@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphCommonExcessLedger
-import JSP523.Rank4.GraphActualEligibleSlots
+module
+
+public import JSP523.Rank4.GraphCommonExcessLedger
+public import JSP523.Rank4.GraphActualEligibleSlots
+
+@[expose] public section
 
 /-!
 # Support of selected pair-link common-neighbor excess

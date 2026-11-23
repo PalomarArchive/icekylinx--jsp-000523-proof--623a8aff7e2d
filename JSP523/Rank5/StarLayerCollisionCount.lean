@@ -1,4 +1,8 @@
-import JSP523.Rank5.StarLayerCollision
+module
+
+public import JSP523.Rank5.StarLayerCollision
+
+@[expose] public section
 
 /-!
 # Global distinct-completion incidence for star layers

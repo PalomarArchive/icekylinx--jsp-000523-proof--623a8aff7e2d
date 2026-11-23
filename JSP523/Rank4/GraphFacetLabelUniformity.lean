@@ -1,4 +1,8 @@
-import JSP523.Rank4.NativeWitnessSlots
+module
+
+public import JSP523.Rank4.NativeWitnessSlots
+
+@[expose] public section
 
 /-!
 # Witness labels and monochromatic completion facets

@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphAssignedNativeMaster
-import JSP523.Rank4.PreprocessActualRootInheritance
+module
+
+public import JSP523.Rank4.GraphAssignedNativeMaster
+public import JSP523.Rank4.PreprocessActualRootInheritance
+
+@[expose] public section
 
 /-! # Parent-tail inheritance through actual completion cleanup
 

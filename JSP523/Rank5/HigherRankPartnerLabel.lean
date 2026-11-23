@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankCleanup
-import JSP523.Rank5.RepeatedCenterDegree
+module
+
+public import JSP523.Rank5.HigherRankCleanup
+public import JSP523.Rank5.RepeatedCenterDegree
+
+@[expose] public section
 
 /-!
 # Parent strong-pair labels at arbitrary rank

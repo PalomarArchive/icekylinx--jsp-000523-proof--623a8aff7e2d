@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankActualCleanup
-import JSP523.Rank5.HigherRankParameterError
+module
+
+public import JSP523.Rank5.HigherRankActualCleanup
+public import JSP523.Rank5.HigherRankParameterError
+
+@[expose] public section
 
 /-! # Numerical loss of both repairs on the actual cleaned family -/
 namespace JSP523.Rank5

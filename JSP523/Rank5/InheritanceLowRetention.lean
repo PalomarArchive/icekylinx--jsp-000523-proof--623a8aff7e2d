@@ -1,4 +1,8 @@
-import JSP523.Rank5.InheritanceWitness
+module
+
+public import JSP523.Rank5.InheritanceWitness
+
+@[expose] public section
 
 /-!
 # Low-retention facet inheritance incidences
@@ -219,7 +223,8 @@ noncomputable def lowFacetCores
 /-- Actual bad facet incidences whose upper four-face has low retention. -/
 noncomputable def lowFacetBadIncidences
     (K H : Family α) (V : Edge α) (P Q : ℕ)
-    (facetCenter tripleLabel : Edge α → α) := by
+    (facetCenter tripleLabel : Edge α → α) :
+    Finset ((Edge α × Edge α) × α) := by
   classical
   exact (facetBadIncidences K V facetCenter tripleLabel).filter fun i =>
     Q * (facetParents K i.1.2).card <
@@ -340,7 +345,8 @@ noncomputable def lowTripleCores
 /-- Actual bad facet incidences whose lower triple core has low retention. -/
 noncomputable def lowTripleBadIncidences
     (K H : Family α) (V : Edge α) (P Q : ℕ)
-    (facetCenter tripleLabel : Edge α → α) := by
+    (facetCenter tripleLabel : Edge α → α) :
+    Finset ((Edge α × Edge α) × α) := by
   classical
   exact (facetBadIncidences K V facetCenter tripleLabel).filter fun i =>
     Q * (K.filter fun E => facetWitnessCore i ⊆ E).card <
@@ -505,7 +511,8 @@ theorem low_triple_bad_incidence_budget
     underlying triple core. -/
 noncomputable def lowEitherBadIncidences
     (K H : Family α) (V : Edge α) (P Q : ℕ)
-    (facetCenter tripleLabel : Edge α → α) := by
+    (facetCenter tripleLabel : Edge α → α) :
+    Finset ((Edge α × Edge α) × α) := by
   classical
   exact lowFacetBadIncidences K H V P Q facetCenter tripleLabel ∪
     lowTripleBadIncidences K H V P Q facetCenter tripleLabel
@@ -535,7 +542,8 @@ theorem low_either_bad_incidence_budget
     retention threshold. -/
 noncomputable def highRetentionBadIncidences
     (K H : Family α) (V : Edge α) (P Q : ℕ)
-    (facetCenter tripleLabel : Edge α → α) := by
+    (facetCenter tripleLabel : Edge α → α) :
+    Finset ((Edge α × Edge α) × α) := by
   classical
   exact facetBadIncidences K V facetCenter tripleLabel \
     lowEitherBadIncidences K H V P Q facetCenter tripleLabel

@@ -1,6 +1,10 @@
-import JSP523.Counting.LinearTriple
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import JSP523.Counting.LinearTriple
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Common triple systems of disjoint prefixes

@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankRepairedPrefix
-import JSP523.Rank5.ColorQuantitativeFixedPaletteBudget
+module
+
+public import JSP523.Rank5.HigherRankRepairedPrefix
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteBudget
+
+@[expose] public section
 
 /-! # One actual center assignment for both higher-rank majority cleanups -/
 namespace JSP523.Rank5

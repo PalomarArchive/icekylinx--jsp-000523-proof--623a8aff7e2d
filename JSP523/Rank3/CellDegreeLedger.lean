@@ -1,5 +1,9 @@
-import JSP523.Rank3.FirstMoment
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank3.FirstMoment
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Exact multiplicity ledger for the actual rank-three cells

@@ -1,4 +1,8 @@
-import JSP523.Rank4.StarLinkSampling
+module
+
+public import JSP523.Rank4.StarLinkSampling
+
+@[expose] public section
 
 /-!
 # Root counts for a fixed pair in the star-triple links
@@ -13,7 +17,7 @@ namespace JSP523.Rank4
 
 variable {α : Type*} [Fintype α] [DecidableEq α]
 
-private def linkPairMultiplicity
+def linkPairMultiplicity
     (A : Family α) (x a b : α) : ℕ :=
   graphCommonMultiplicity (JSP523.Coarse.tripleLinkGraph A x) a b
 

@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessTouchingLoss
-import JSP523.Rank4.PreprocessContractionDegrees
+module
+
+public import JSP523.Rank4.PreprocessTouchingLoss
+public import JSP523.Rank4.PreprocessContractionDegrees
+
+@[expose] public section
 
 /-! # The actual finite regularization step
 

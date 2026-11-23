@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessStarLayers
-import JSP523.Rank5.ShadowAllocationDiscrete
+module
+
+public import JSP523.Rank4.PreprocessStarLayers
+public import JSP523.Rank5.ShadowAllocationDiscrete
+
+@[expose] public section
 
 /-! # Allocation for the actual separated rank-four star links -/
 

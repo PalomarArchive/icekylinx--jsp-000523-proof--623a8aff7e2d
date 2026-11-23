@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalTripartiteSymmetry
+module
+
+public import JSP523.Rank3.LocalTripartiteSymmetry
+
+@[expose] public section
 
 /-!
 # Removing a mixed node from a finite pair graph

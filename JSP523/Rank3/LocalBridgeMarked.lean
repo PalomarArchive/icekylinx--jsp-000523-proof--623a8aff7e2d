@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalDefectActual
+module
+
+public import JSP523.Rank3.LocalDefectActual
+
+@[expose] public section
 
 /-!
 # The exceptional two-page receiver supplies a marked local graph

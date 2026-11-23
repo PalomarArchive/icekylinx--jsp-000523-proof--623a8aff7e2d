@@ -1,4 +1,8 @@
-import JSP523.Counting.PrefixCollisionCount
+module
+
+public import JSP523.Counting.PrefixCollisionCount
+
+@[expose] public section
 
 /-!
 # Prefix counting for an actual chosen-prefix assignment

@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualEndToEndSelection
+module
+
+public import JSP523.Rank4.GlobalActualEndToEndSelection
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

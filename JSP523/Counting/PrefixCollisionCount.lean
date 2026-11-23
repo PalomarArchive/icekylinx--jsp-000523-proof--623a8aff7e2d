@@ -1,6 +1,10 @@
-import JSP523.Rank5.PrefixTrade
-import JSP523.Counting.PrefixCollisionActual
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank5.PrefixTrade
+public import JSP523.Counting.PrefixCollisionActual
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # The complete finite prefix double count

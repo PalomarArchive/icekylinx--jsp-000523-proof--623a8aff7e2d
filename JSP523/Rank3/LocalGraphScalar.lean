@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalPaymentLedger
+module
+
+public import JSP523.Rank3.LocalPaymentLedger
+
+@[expose] public section
 
 /-!
 # Scalar estimates for the local signed graph theorem

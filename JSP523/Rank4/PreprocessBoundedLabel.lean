@@ -1,5 +1,9 @@
-import JSP523.Rank4.LocalDirtyPairGraph
-import JSP523.Rank4.PreprocessCollisionMoment
+module
+
+public import JSP523.Rank4.LocalDirtyPairGraph
+public import JSP523.Rank4.PreprocessCollisionMoment
+
+@[expose] public section
 
 /-!
 # Fixed-center pair-node graph for bounded-label separation

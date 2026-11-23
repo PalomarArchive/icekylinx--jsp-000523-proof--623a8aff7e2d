@@ -1,5 +1,9 @@
-import JSP523.Rank5.ActualHigherBadRoot
-import JSP523.Counting.BinomialThresholdBounds
+module
+
+public import JSP523.Rank5.ActualHigherBadRoot
+public import JSP523.Counting.BinomialThresholdBounds
+
+@[expose] public section
 
 /-!
 # Explicit `q / w` bound for higher bad-root deletions

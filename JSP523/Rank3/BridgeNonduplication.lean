@@ -1,6 +1,10 @@
-import JSP523.Rank3.ReceiverExclusion
-import JSP523.Rank3.RootCommonLinkFibers
-import Mathlib.Tactic.FinCases
+module
+
+public import JSP523.Rank3.ReceiverExclusion
+public import JSP523.Rank3.RootCommonLinkFibers
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # Structural nonduplication of rank-three bridge demands

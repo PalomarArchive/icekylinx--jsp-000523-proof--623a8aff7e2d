@@ -1,6 +1,10 @@
-import JSP523.Coarse.AlignmentCoordinates
-import JSP523.Coarse.BlockContraction
-import JSP523.Coarse.TripartiteColors
+module
+
+public import JSP523.Coarse.AlignmentCoordinates
+public import JSP523.Coarse.BlockContraction
+public import JSP523.Coarse.TripartiteColors
+
+@[expose] public section
 
 /-!
 # Contracting one aligned difference fiber

@@ -1,5 +1,9 @@
-import JSP523.Rank5.ColorRigidityQuantitative
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import JSP523.Rank5.ColorRigidityQuantitative
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+
+@[expose] public section
 
 /-!
 # Finite sampling bounds for the quantitative coloring lemma

@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualExcessOverBases
+module
+
+public import JSP523.Rank4.GraphActualExcessOverBases
+
+@[expose] public section
 
 /-!
 # Global selected pair-link excess and native vertices

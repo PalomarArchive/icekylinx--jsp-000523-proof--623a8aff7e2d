@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualParameterChoice
-import JSP523.Rank4.LocalC8Actual
+module
+
+public import JSP523.Rank4.GlobalActualParameterChoice
+public import JSP523.Rank4.LocalC8Actual
+
+@[expose] public section
 
 /-! # Passing from actual outside-edge stability to the near-star threshold -/
 

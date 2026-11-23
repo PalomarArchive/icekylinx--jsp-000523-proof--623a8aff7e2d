@@ -1,4 +1,8 @@
-import JSP523.Rank5.InheritanceLowRetention
+module
+
+public import JSP523.Rank5.InheritanceLowRetention
+
+@[expose] public section
 
 /-!
 # Facet inheritance after the actual upper color cleanup

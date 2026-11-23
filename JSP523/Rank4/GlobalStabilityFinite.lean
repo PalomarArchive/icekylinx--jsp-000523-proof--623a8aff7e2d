@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalDegreeTail
+module
+
+public import JSP523.Rank4.GlobalDegreeTail
+
+@[expose] public section
 
 /-!
 # Finite stability estimate after a degree-tail cleanup

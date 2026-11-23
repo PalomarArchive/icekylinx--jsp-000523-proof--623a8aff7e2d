@@ -1,4 +1,8 @@
-import JSP523.Rank5.UpperFacetRepairColor
+module
+
+public import JSP523.Rank5.UpperFacetRepairColor
+
+@[expose] public section
 
 /-! # Unordered parent completion-pair labels -/
 

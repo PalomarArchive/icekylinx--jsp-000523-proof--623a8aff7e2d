@@ -1,6 +1,10 @@
-import JSP523.Counting.ExceptionalEqualityConstruction
-import JSP523.LowerConstruction
-import JSP523.Counting.LinearNearStar
+module
+
+public import JSP523.Counting.ExceptionalEqualityConstruction
+public import JSP523.LowerConstruction
+public import JSP523.Counting.LinearNearStar
+
+@[expose] public section
 
 /-!
 # Rank-r admissibility of the local equality constructions

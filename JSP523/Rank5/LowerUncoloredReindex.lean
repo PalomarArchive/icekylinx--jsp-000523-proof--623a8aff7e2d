@@ -1,4 +1,8 @@
-import JSP523.Rank5.LowerCoreColoring
+module
+
+public import JSP523.Rank5.LowerCoreColoring
+
+@[expose] public section
 
 /-! # Reindexing actual lower-core uncolored supports
 

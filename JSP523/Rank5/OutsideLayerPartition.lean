@@ -1,6 +1,10 @@
-import JSP523.Rank5.ActualHigherBadRoot
-import JSP523.Rank5.ExceptionalOneVertex
-import JSP523.Rank5.ExceptionalMultiVertex
+module
+
+public import JSP523.Rank5.ActualHigherBadRoot
+public import JSP523.Rank5.ExceptionalOneVertex
+public import JSP523.Rank5.ExceptionalMultiVertex
+
+@[expose] public section
 
 /-!
 # Partition of outside edges by exceptional-vertex count

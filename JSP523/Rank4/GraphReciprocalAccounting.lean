@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualDeficit
+module
+
+public import JSP523.Rank4.GraphActualDeficit
+
+@[expose] public section
 
 /-!
 # Actual reciprocal arrows at a four-edge

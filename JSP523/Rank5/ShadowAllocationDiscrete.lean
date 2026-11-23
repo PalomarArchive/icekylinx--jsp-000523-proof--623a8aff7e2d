@@ -1,6 +1,10 @@
-import JSP523.Rank5.ShadowPower
-import JSP523.Rank5.ShadowPowerGeneral
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank5.ShadowPower
+public import JSP523.Rank5.ShadowPowerGeneral
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # A near-sharp allocation bound without real-parameter interpolation

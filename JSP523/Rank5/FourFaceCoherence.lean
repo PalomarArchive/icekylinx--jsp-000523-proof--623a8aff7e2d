@@ -1,4 +1,8 @@
-import JSP523.Rank5.PartialRootExistence
+module
+
+public import JSP523.Rank5.PartialRootExistence
+
+@[expose] public section
 
 /-!
 # The five-vertex four-face coherence criterion

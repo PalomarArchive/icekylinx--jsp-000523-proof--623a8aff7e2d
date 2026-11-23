@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphCompletionData
+module
+
+public import JSP523.Rank4.GraphCompletionData
+
+@[expose] public section
 
 /-!
 # Deleting edges with distinct reciprocal witnesses

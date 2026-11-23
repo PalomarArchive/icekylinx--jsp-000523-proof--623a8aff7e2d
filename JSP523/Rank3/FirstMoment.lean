@@ -1,6 +1,10 @@
-import JSP523.Rank3.PositiveSupports
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank3.PositiveSupports
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # The two exact rank-three incidence moments

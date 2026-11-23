@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankActualCleanup
-import JSP523.Rank5.ColorQuantitativeFixedPaletteInteger
+module
+
+public import JSP523.Rank5.HigherRankActualCleanup
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteInteger
+
+@[expose] public section
 
 /-!
 # The two actual higher-rank majority cleanup costs at rounded scales

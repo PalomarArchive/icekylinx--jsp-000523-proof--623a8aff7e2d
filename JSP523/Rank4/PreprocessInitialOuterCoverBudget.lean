@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessInitialOuterCoverOwner
+module
+
+public import JSP523.Rank4.PreprocessInitialOuterCoverOwner
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

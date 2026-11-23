@@ -1,5 +1,9 @@
-import JSP523.Rank4.SharedBudget
-import JSP523.Rank4.GlobalStabilityFinite
+module
+
+public import JSP523.Rank4.SharedBudget
+public import JSP523.Rank4.GlobalStabilityFinite
+
+@[expose] public section
 
 /-!
 # Explicit leading-order and stability interfaces for PART III

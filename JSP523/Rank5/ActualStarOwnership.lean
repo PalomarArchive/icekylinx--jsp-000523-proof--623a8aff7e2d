@@ -1,5 +1,9 @@
-import JSP523.Basic
-import JSP523.Rank5.ShadowOwnership
+module
+
+public import JSP523.Basic
+public import JSP523.Rank5.ShadowOwnership
+
+@[expose] public section
 
 /-!
 # Ownership deletion for actual star links

@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessUsedParentSeparation
-import JSP523.Rank4.PreprocessActualLinkColor
+module
+
+public import JSP523.Rank4.PreprocessUsedParentSeparation
+public import JSP523.Rank4.PreprocessActualLinkColor
+
+@[expose] public section
 
 /-!
 # Cleaning the actual used parent-label pair system

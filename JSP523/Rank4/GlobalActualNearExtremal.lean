@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualNearExtremalLimit
-import JSP523.Rank4.GlobalActualEndToEndSequence
+module
+
+public import JSP523.Rank4.GlobalActualNearExtremalLimit
+public import JSP523.Rank4.GlobalActualEndToEndSequence
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

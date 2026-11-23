@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualParameterChoice
+module
+
+public import JSP523.Rank4.GlobalActualParameterChoice
+
+@[expose] public section
 
 /-! # Normalizing the actual master and its surplus -/
 

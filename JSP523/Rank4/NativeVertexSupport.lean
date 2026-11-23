@@ -1,6 +1,10 @@
-import JSP523.Rank4.NativeDegreeLedger
-import JSP523.Rank4.PreprocessSmallCells
-import JSP523.Rank4.StarLinkSampling
+module
+
+public import JSP523.Rank4.NativeDegreeLedger
+public import JSP523.Rank4.PreprocessSmallCells
+public import JSP523.Rank4.StarLinkSampling
+
+@[expose] public section
 
 /-!
 # Actual native tail graphs and their vertex support

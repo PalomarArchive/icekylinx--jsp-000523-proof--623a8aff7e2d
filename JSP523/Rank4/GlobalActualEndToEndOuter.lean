@@ -1,7 +1,11 @@
-import JSP523.Rank4.GlobalActualEndToEndError
-import JSP523.Rank4.PreprocessInitialOuterCoverBudget
-import JSP523.Rank4.PreprocessInitialOuterBudgetScale
-import JSP523.Rank4.GlobalActualOuterOverlapScale
+module
+
+public import JSP523.Rank4.GlobalActualEndToEndError
+public import JSP523.Rank4.PreprocessInitialOuterCoverBudget
+public import JSP523.Rank4.PreprocessInitialOuterBudgetScale
+public import JSP523.Rank4.GlobalActualOuterOverlapScale
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

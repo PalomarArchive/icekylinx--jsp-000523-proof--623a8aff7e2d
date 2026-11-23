@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankActualRepairScale
-import JSP523.Rank5.RootedPrefixEndpoint
+module
+
+public import JSP523.Rank5.HigherRankActualRepairScale
+public import JSP523.Rank5.RootedPrefixEndpoint
+
+@[expose] public section
 
 namespace JSP523.Rank5
 

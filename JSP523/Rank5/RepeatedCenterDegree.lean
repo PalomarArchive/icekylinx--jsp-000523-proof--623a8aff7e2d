@@ -1,5 +1,9 @@
-import JSP523.Counting.CommonPrefixTails
-import Mathlib.Tactic
+module
+
+public import JSP523.Counting.CommonPrefixTails
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Repeated-center partner degree from actual common-prefix cells

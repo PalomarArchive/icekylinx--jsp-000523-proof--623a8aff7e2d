@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualExcessReindex
+module
+
+public import JSP523.Rank4.GraphActualExcessReindex
+
+@[expose] public section
 
 /-!
 # Summing actual on-label pair-link excess

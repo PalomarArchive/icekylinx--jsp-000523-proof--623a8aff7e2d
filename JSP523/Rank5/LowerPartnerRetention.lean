@@ -1,5 +1,9 @@
-import JSP523.Rank5.LowerPairLabel
-import JSP523.Counting.PrefixAssignment
+module
+
+public import JSP523.Rank5.LowerPairLabel
+public import JSP523.Counting.PrefixAssignment
+
+@[expose] public section
 
 /-! # Retained lower-core partner bounds for rooted prefix counting -/
 

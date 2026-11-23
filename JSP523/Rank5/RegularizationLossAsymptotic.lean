@@ -1,5 +1,9 @@
-import JSP523.Rank5.InitialCodegreeCleanup
-import Mathlib.Analysis.Asymptotics.Basic
+module
+
+public import JSP523.Rank5.InitialCodegreeCleanup
+public import Mathlib.Analysis.Asymptotics.Basic
+
+@[expose] public section
 
 /-!
 # Fixed-round natural regularization loss

@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalGraphScalar
+module
+
+public import JSP523.Rank3.LocalGraphScalar
+
+@[expose] public section
 
 /-!
 # Scalar bounds behind the two-low-vertices lemma

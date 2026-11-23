@@ -1,7 +1,11 @@
-import JSP523.Rank5.ActualBadPairDeletion
-import JSP523.Rank5.BadRootPowerBounds
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank5.ActualBadPairDeletion
+public import JSP523.Rank5.BadRootPowerBounds
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Polynomial-scale error estimate for actual bad-pair edges

@@ -1,5 +1,9 @@
-import JSP523.Basic
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import JSP523.Basic
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 /-!
 # Numerical contraction in the rank-four near-star estimate

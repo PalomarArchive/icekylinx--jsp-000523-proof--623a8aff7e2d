@@ -1,5 +1,9 @@
-import JSP523.Rank3.ReceiverCapacity
-import JSP523.Rank3.LocalPaymentLedger
+module
+
+public import JSP523.Rank3.ReceiverCapacity
+public import JSP523.Rank3.LocalPaymentLedger
+
+@[expose] public section
 
 /-!
 # Global source conservation for Part II

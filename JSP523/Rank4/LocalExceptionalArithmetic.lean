@@ -1,5 +1,9 @@
-import JSP523.Rank4.LocalExceptionalSets
-import JSP523.Rank4.LocalExactConstants
+module
+
+public import JSP523.Rank4.LocalExceptionalSets
+public import JSP523.Rank4.LocalExactConstants
+
+@[expose] public section
 
 /-!
 # Exact exceptional-set bounds for the local numerical close

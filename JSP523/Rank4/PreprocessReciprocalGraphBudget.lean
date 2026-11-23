@@ -1,6 +1,10 @@
-import JSP523.Rank4.PreprocessReciprocalAssembly
-import JSP523.Rank4.PreprocessUsedParentPairDegree
-import JSP523.Rank4.PreprocessReciprocalTailCap
+module
+
+public import JSP523.Rank4.PreprocessReciprocalAssembly
+public import JSP523.Rank4.PreprocessUsedParentPairDegree
+public import JSP523.Rank4.PreprocessReciprocalTailCap
+
+@[expose] public section
 
 /-! # Finite C4 graph budget for the actual reciprocal cleanup -/
 

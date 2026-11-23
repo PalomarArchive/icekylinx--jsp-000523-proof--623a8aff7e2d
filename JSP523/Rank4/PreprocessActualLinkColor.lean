@@ -1,6 +1,10 @@
-import JSP523.Rank3.FirstMoment
-import JSP523.Rank4.PreprocessBoundedLabel
-import JSP523.Rank4.PreprocessGreedyColor
+module
+
+public import JSP523.Rank3.FirstMoment
+public import JSP523.Rank4.PreprocessBoundedLabel
+public import JSP523.Rank4.PreprocessGreedyColor
+
+@[expose] public section
 
 /-!
 # Pair-root coloring for actual fixed-center links

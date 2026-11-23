@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualUniformization
+module
+
+public import JSP523.Rank4.GlobalActualUniformization
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

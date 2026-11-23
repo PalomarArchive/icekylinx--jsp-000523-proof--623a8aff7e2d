@@ -1,4 +1,8 @@
-import JSP523.Counting.PrefixAssignment
+module
+
+public import JSP523.Counting.PrefixAssignment
+
+@[expose] public section
 
 /-!
 # The geometric prefix bound for the actual assigned subfamilies

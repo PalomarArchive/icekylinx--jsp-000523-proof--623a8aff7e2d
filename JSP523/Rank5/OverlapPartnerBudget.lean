@@ -1,5 +1,9 @@
-import JSP523.Rank5.InheritedCenterLocal
-import JSP523.Counting.AssignedPrefixGeometry
+module
+
+public import JSP523.Rank5.InheritedCenterLocal
+public import JSP523.Counting.AssignedPrefixGeometry
+
+@[expose] public section
 
 /-!
 # Actual overlapping parent-link partner budget

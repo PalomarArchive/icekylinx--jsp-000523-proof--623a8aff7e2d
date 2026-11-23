@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessInitialOuterCoverTouching
-import JSP523.Rank4.PreprocessInitialOuterPairCap
+module
+
+public import JSP523.Rank4.PreprocessInitialOuterCoverTouching
+public import JSP523.Rank4.PreprocessInitialOuterPairCap
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

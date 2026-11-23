@@ -1,6 +1,10 @@
-import JSP523.Rank5.FinalExtractionError
-import JSP523.Rank5.StructuralIntegerEndpoint
-import JSP523.Rank5.PrivateFacetAssembly
+module
+
+public import JSP523.Rank5.FinalExtractionError
+public import JSP523.Rank5.StructuralIntegerEndpoint
+public import JSP523.Rank5.PrivateFacetAssembly
+
+@[expose] public section
 
 /-!
 # The coefficient-one extraction contradiction

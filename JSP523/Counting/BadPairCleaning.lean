@@ -1,5 +1,9 @@
-import JSP523.Counting.BadSetIncidence
-import JSP523.Counting.DistancePacking
+module
+
+public import JSP523.Counting.BadSetIncidence
+public import JSP523.Counting.DistancePacking
+
+@[expose] public section
 
 /-!
 # Exact tail counts for the bad-pair deletion step

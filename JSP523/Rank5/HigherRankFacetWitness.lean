@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankUpperRepair
+module
+
+public import JSP523.Rank5.HigherRankUpperRepair
+
+@[expose] public section
 
 /-! # Arbitrary-rank shared-facet inheritance witnesses
 
@@ -465,7 +469,8 @@ noncomputable def facetInheritanceWitnesses
 noncomputable def facetUpperStrongWitnesses
     (I : Finset ((Edge α × Edge α) × α))
     (K H : Family α) (V : Edge α) (tLower tUpper : ℕ)
-    (facetCenter : Edge α → α) (tripleLabel : Edge α → α) := by
+    (facetCenter : Edge α → α) (tripleLabel : Edge α → α) :
+    Finset ((_i : (Edge α × Edge α) × α) × ((_R₁ : Edge α) × Edge α)) := by
   classical
   exact (facetInheritanceWitnesses n I K H V tLower tripleLabel).filter fun w =>
     ActualStrongPartner H V

@@ -1,4 +1,8 @@
-import JSP523.Rank5.LowerUncoloredReindex
+module
+
+public import JSP523.Rank5.LowerUncoloredReindex
+
+@[expose] public section
 
 /-! # Pinned actual lower bicolored-triangle budget
 

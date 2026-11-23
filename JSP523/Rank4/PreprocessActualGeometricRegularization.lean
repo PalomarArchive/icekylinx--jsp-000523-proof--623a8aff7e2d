@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessContractionScalar
+module
+
+public import JSP523.Rank4.PreprocessContractionScalar
+
+@[expose] public section
 
 /-! # Actual dyadic regularization with arbitrarily small edge loss -/
 

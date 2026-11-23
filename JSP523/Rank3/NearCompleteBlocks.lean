@@ -1,6 +1,10 @@
-import JSP523.Rank3.ExactSupportLedger
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank3.ExactSupportLedger
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Removing near-complete five-vertex blocks

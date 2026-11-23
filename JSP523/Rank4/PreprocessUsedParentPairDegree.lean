@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessUsedParentWedgeBudget
-import JSP523.Rank4.PreprocessParentTails
+module
+
+public import JSP523.Rank4.PreprocessUsedParentWedgeBudget
+public import JSP523.Rank4.PreprocessParentTails
+
+@[expose] public section
 
 /-! # Pair-degree of the corrected used-parent label system -/
 

@@ -1,4 +1,8 @@
-import JSP523.Counting.LinearTriple
+module
+
+public import JSP523.Counting.LinearTriple
+
+@[expose] public section
 
 /-!
 # Three disjoint tails avoid a pair

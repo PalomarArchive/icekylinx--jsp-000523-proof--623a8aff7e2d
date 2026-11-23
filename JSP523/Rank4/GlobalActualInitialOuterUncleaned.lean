@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualInitialOuterData
-import JSP523.Rank4.GlobalActualEndToEndOuter
+module
+
+public import JSP523.Rank4.GlobalActualInitialOuterData
+public import JSP523.Rank4.GlobalActualEndToEndOuter
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

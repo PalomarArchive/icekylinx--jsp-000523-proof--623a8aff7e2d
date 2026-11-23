@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalTripartitePositive
+module
+
+public import JSP523.Rank3.LocalTripartitePositive
+
+@[expose] public section
 
 /-!
 # Pure tripartite graph base case

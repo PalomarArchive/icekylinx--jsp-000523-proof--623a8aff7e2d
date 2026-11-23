@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualErrorLimits
+module
+
+public import JSP523.Rank4.GlobalActualErrorLimits
+
+@[expose] public section
 
 /-! # Explicit weak-cell threshold and center-degree parameters -/
 

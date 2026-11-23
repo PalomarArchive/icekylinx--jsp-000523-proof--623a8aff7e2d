@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualNativeIdentity
+module
+
+public import JSP523.Rank4.GraphActualNativeIdentity
+
+@[expose] public section
 
 /-!
 # Converting graph potential to unordered common pairs

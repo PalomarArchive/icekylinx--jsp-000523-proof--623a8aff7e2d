@@ -1,4 +1,8 @@
-import JSP523.Rank5.ColorRigidity
+module
+
+public import JSP523.Rank5.ColorRigidity
+
+@[expose] public section
 
 /-!
 # Clean-set consequence for quantitative color sampling

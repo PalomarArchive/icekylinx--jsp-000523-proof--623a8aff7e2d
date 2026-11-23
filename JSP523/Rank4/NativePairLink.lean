@@ -1,4 +1,8 @@
-import JSP523.Rank4.NativeFacetDoubleCount
+module
+
+public import JSP523.Rank4.NativeFacetDoubleCount
+
+@[expose] public section
 
 /-!
 # Pair-link common neighbors and native tail degrees

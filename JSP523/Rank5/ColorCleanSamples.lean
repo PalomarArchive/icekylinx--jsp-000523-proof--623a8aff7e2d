@@ -1,4 +1,8 @@
-import JSP523.Rank5.ColorMajorityPairs
+module
+
+public import JSP523.Rank5.ColorMajorityPairs
+
+@[expose] public section
 
 /-! # Monochromatic clean samples of a partial coloring
 

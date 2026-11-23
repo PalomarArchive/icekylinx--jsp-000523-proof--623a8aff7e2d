@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphAssignedNativeInheritance
+module
+
+public import JSP523.Rank4.GraphAssignedNativeInheritance
+
+@[expose] public section
 
 /-! # Constructing completion data by deleting bicolored triple facets
 

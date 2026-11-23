@@ -1,6 +1,10 @@
-import JSP523.Rank5.ExceptionalVertexIncidence
-import JSP523.Counting.StarDecomposition
-import JSP523.Coarse.GroundBound
+module
+
+public import JSP523.Rank5.ExceptionalVertexIncidence
+public import JSP523.Counting.StarDecomposition
+public import JSP523.Coarse.GroundBound
+
+@[expose] public section
 
 /-!
 # Outside edges with several exceptional vertices

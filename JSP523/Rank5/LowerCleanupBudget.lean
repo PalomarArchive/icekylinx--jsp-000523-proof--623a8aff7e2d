@@ -1,5 +1,9 @@
-import JSP523.Rank5.LowerMajorityCleanup
-import JSP523.Rank5.LowerBicoloredReindex
+module
+
+public import JSP523.Rank5.LowerMajorityCleanup
+public import JSP523.Rank5.LowerBicoloredReindex
+
+@[expose] public section
 
 /-! # Explicit actual rank-five lower cleanup cost -/
 

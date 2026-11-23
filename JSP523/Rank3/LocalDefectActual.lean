@@ -1,5 +1,9 @@
-import JSP523.Rank3.LocalTripartiteActual
-import JSP523.Rank3.LocalGraphMarkedScalar
+module
+
+public import JSP523.Rank3.LocalTripartiteActual
+public import JSP523.Rank3.LocalGraphMarkedScalar
+
+@[expose] public section
 
 /-!
 # From the tripartite graph payment to the signed defect

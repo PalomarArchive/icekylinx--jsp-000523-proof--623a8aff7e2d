@@ -1,5 +1,9 @@
-import JSP523.Rank3.PartIIClosure
-import JSP523.Rank3.PartIILowerBound
+module
+
+public import JSP523.Rank3.PartIIClosure
+public import JSP523.Rank3.PartIILowerBound
+
+@[expose] public section
 
 /-!
 # Corollary II.2: finite rank-three extremal bounds

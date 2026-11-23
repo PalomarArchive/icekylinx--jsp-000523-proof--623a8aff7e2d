@@ -1,4 +1,8 @@
-import JSP523.Counting.OverlapTrade
+module
+
+public import JSP523.Counting.OverlapTrade
+
+@[expose] public section
 
 /-!
 # The rank-four near-star overlap trade

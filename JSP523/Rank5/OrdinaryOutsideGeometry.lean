@@ -1,4 +1,8 @@
-import JSP523.Counting.BadSetIncidence
+module
+
+public import JSP523.Counting.BadSetIncidence
+
+@[expose] public section
 
 /-!
 # Ordinary outside edges cannot differ in one vertex

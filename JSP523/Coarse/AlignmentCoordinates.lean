@@ -1,6 +1,10 @@
-import JSP523.Coarse.Coloring
-import Lean.Elab.Tactic.Omega
-import Mathlib.Tactic.Abel
+module
+
+public import JSP523.Coarse.Coloring
+public import Lean.Elab.Tactic.Omega
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 /-!
 # Cyclic-coordinate alignment for Part I (§I.1 of

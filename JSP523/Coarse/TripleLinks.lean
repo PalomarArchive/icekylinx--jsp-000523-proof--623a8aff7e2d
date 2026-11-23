@@ -1,6 +1,10 @@
-import JSP523.Coarse.GraphDeletion
-import JSP523.Rank3.FirstMoment
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import JSP523.Coarse.GraphDeletion
+public import JSP523.Rank3.FirstMoment
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 /-!
 # Ordinary links of a finite triple system

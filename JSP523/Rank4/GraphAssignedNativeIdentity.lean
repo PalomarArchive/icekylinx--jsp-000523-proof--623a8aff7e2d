@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphAssignedNativeSlots
+module
+
+public import JSP523.Rank4.GraphAssignedNativeSlots
+
+@[expose] public section
 
 /-! # Native representation using the actual completion labels -/
 
@@ -82,13 +86,13 @@ theorem selected_on_label_pair_excess_eq_native_degree_excess
     rw [hLabelPair]
     exact hzw
   have haQAB : ab.1 ∉
-      ({dataRootLabel D fallback
-        ({ab.1, ab.2} : Edge α), w} : Edge α) := by
+      ({(dataRootLabel D fallback
+        ({ab.1, ab.2} : Edge α)), w} : Edge α) := by
     rw [hLabelPair]
     exact haQ
   have hbQAB : ab.2 ∉
-      ({dataRootLabel D fallback
-        ({ab.1, ab.2} : Edge α), w} : Edge α) := by
+      ({(dataRootLabel D fallback
+        ({ab.1, ab.2} : Edge α)), w} : Edge α) := by
     rw [hLabelPair]
     exact hbQ
   have hActual := actual_eligible_pair_common_excess_eq_native_excess

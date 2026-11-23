@@ -1,5 +1,9 @@
-import JSP523.Rank5.ShadowSurplus
-import JSP523.Counting.PrivateFacetLedger
+module
+
+public import JSP523.Rank5.ShadowSurplus
+public import JSP523.Counting.PrivateFacetLedger
+
+@[expose] public section
 
 /-!
 # The actual rank-five shadow bound in the real surplus ledger

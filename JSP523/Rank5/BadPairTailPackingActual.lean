@@ -1,4 +1,8 @@
-import JSP523.Rank5.LocalExactDeletion
+module
+
+public import JSP523.Rank5.LocalExactDeletion
+
+@[expose] public section
 
 /-!
 # Actual tail packing for two bad-pair roots

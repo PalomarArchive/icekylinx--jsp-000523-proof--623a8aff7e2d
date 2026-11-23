@@ -1,4 +1,8 @@
-import JSP523.Rank5.FinalParameterRoot
+module
+
+public import JSP523.Rank5.FinalParameterRoot
+
+@[expose] public section
 
 /-!
 # Feasibility of the integer Part IV parameters

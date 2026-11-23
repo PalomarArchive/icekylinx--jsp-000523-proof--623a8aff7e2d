@@ -1,5 +1,9 @@
-import JSP523.Rank3.ReceiverCapacity
-import Mathlib.Tactic.Linarith
+module
+
+public import JSP523.Rank3.ReceiverCapacity
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 set_option maxHeartbeats 500000
 set_option linter.unusedSimpArgs false

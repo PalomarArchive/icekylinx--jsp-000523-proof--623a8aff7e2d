@@ -1,5 +1,9 @@
-import JSP523.Rank3.ChargeTransfer
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+
+public import JSP523.Rank3.ChargeTransfer
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+
+@[expose] public section
 
 /-!
 # Summing actual signed weights over graph links

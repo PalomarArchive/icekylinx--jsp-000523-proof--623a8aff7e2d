@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "JSP523Palomar.rank_three_upper",
+    "JSP523Palomar.coefficient_one",
+    "JSP523Palomar.exact_rank_at_least_four"
+  ],
+  "definition_names": [
+    "JSP523Palomar.HasRepeatedDisjointUnion",
+    "JSP523Palomar.maxAvoiding",
+    "JSP523Palomar.forcingThreshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,4 +1,8 @@
-import JSP523.Rank5.OrdinaryOutsideGeometry
+module
+
+public import JSP523.Rank5.OrdinaryOutsideGeometry
+
+@[expose] public section
 
 /-!
 # Separation of outside edges with a unique bad pair

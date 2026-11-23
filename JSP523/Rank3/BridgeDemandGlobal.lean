@@ -1,7 +1,11 @@
-import JSP523.Rank3.BridgeNonduplication
-import JSP523.Rank3.ReceiverCapacity
-import JSP523.Rank3.GlobalSourceLedger
-import Mathlib.Algebra.Order.Field.Basic
+module
+
+public import JSP523.Rank3.BridgeNonduplication
+public import JSP523.Rank3.ReceiverCapacity
+public import JSP523.Rank3.GlobalSourceLedger
+public import Mathlib.Algebra.Order.Field.Basic
+
+@[expose] public section
 set_option maxHeartbeats 400000
 
 /-!

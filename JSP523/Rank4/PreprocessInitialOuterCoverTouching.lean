@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessInitialOuterCoverScale
+module
+
+public import JSP523.Rank4.PreprocessInitialOuterCoverScale
+
+@[expose] public section
 
 /-! # Connecting the actual initial outer cover to touching loss -/
 

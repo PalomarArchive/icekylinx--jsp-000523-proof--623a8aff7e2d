@@ -1,5 +1,9 @@
-import JSP523.Rank3.ActualSupports
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank3.ActualSupports
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Admissibility forces each common pair-link to be intersecting

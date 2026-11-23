@@ -1,4 +1,8 @@
-import JSP523.Rank5.ConditionalRankFive
+module
+
+public import JSP523.Rank5.ConditionalRankFive
+
+@[expose] public section
 
 /-! # Uniform degree concentration from conditional sequence exclusion
 

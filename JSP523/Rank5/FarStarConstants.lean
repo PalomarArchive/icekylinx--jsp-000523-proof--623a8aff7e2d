@@ -1,4 +1,8 @@
-import JSP523.Rank5.FarStarTail
+module
+
+public import JSP523.Rank5.FarStarTail
+
+@[expose] public section
 
 /-!
 # Integer coefficients from a positive rational degree gap

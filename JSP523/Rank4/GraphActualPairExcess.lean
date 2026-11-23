@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualExcessSum
+module
+
+public import JSP523.Rank4.GraphActualExcessSum
+
+@[expose] public section
 
 /-!
 # Pointwise support of the actual selected pair-link excess

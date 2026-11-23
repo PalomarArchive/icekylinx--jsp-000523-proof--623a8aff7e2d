@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankConditionalGlobalEndpoint
-import JSP523.Rank5.FinalNearStarBridge
+module
+
+public import JSP523.Rank5.HigherRankConditionalGlobalEndpoint
+public import JSP523.Rank5.FinalNearStarBridge
+
+@[expose] public section
 
 /-!
 # The global extremal theorem for every fixed rank at least five

@@ -1,6 +1,10 @@
-import JSP523.Rank5.HigherRankLowerWitness
-import JSP523.Rank5.HigherRankFacetRetention
-import JSP523.Rank5.HigherRankCoreRetention
+module
+
+public import JSP523.Rank5.HigherRankLowerWitness
+public import JSP523.Rank5.HigherRankFacetRetention
+public import JSP523.Rank5.HigherRankCoreRetention
+
+@[expose] public section
 
 /-! # First lower-deletion witnesses from upper-core partners -/
 namespace JSP523.Rank5.HigherRankLower

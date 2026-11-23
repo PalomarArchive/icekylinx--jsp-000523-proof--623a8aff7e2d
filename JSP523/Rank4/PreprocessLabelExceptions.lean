@@ -1,6 +1,10 @@
-import JSP523.Rank3.FirstMoment
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Tactic
+module
+
+public import JSP523.Rank3.FirstMoment
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Finite exceptional-edge bounds for bounded-label separation

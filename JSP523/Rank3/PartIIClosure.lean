@@ -1,8 +1,12 @@
-import JSP523.Rank3.PartIIAssembly
-import JSP523.Rank3.ReceiverCapacityFinal
-import JSP523.Rank3.BridgeDemandAccounting
-import JSP523.Rank3.BridgePaymentGlobal
-import JSP523.Rank3.BlockFreeBridge
+module
+
+public import JSP523.Rank3.PartIIAssembly
+public import JSP523.Rank3.ReceiverCapacityFinal
+public import JSP523.Rank3.BridgeDemandAccounting
+public import JSP523.Rank3.BridgePaymentGlobal
+public import JSP523.Rank3.BlockFreeBridge
+
+@[expose] public section
 
 /-!
 # Theorem II.1: actual rank-three support inequality

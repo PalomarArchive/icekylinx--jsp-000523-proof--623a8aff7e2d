@@ -1,6 +1,10 @@
-import JSP523.Counting.BadSetIncidence
-import JSP523.Counting.StarDecomposition
-import JSP523.Rank5.ExceptionalVertexIncidence
+module
+
+public import JSP523.Counting.BadSetIncidence
+public import JSP523.Counting.StarDecomposition
+public import JSP523.Rank5.ExceptionalVertexIncidence
+
+@[expose] public section
 
 /-!
 # The `b₁` incidence bound in (IV.2.9)

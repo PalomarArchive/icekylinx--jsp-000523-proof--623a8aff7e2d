@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualMasterStabilityEndToEnd
-import JSP523.Rank4.GlobalActualNearExtremal
+module
+
+public import JSP523.Rank4.GlobalActualMasterStabilityEndToEnd
+public import JSP523.Rank4.GlobalActualNearExtremal
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

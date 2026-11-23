@@ -1,6 +1,10 @@
-import JSP523.Rank5.BadRootPowerBounds
-import JSP523.Rank5.ExceptionalMultiVertex
-import Mathlib.Tactic.Ring
+module
+
+public import JSP523.Rank5.BadRootPowerBounds
+public import JSP523.Rank5.ExceptionalMultiVertex
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Explicit polynomial bounds for the exceptional error terms

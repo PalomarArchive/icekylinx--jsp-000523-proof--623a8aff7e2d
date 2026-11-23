@@ -1,9 +1,13 @@
-import JSP523.Rank4.LocalC7Counting
-import JSP523.Rank4.LocalExceptionalArithmetic
-import JSP523.Rank4.LocalEqualityForward
-import JSP523.Rank4.LocalEqualityConstruction
-import JSP523.Rank4.LocalC8Arithmetic
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import JSP523.Rank4.LocalC7Counting
+public import JSP523.Rank4.LocalExceptionalArithmetic
+public import JSP523.Rank4.LocalEqualityForward
+public import JSP523.Rank4.LocalEqualityConstruction
+public import JSP523.Rank4.LocalC8Arithmetic
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

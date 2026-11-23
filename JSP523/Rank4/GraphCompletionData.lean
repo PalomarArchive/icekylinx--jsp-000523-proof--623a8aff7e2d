@@ -1,8 +1,12 @@
-import JSP523.Rank4.GraphCompletionClique
-import JSP523.Rank4.CommonTripleCells
-import JSP523.Rank4.GraphVertexDeficit
-import JSP523.Rank4.GraphUniqueRecords
-import JSP523.Rank4.PreprocessSmallCells
+module
+
+public import JSP523.Rank4.GraphCompletionClique
+public import JSP523.Rank4.CommonTripleCells
+public import JSP523.Rank4.GraphVertexDeficit
+public import JSP523.Rank4.GraphUniqueRecords
+public import JSP523.Rank4.PreprocessSmallCells
+
+@[expose] public section
 
 /-!
 # Finite completion cliques and their pair records

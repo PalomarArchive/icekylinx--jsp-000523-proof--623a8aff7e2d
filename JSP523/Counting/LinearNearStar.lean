@@ -1,7 +1,11 @@
-import JSP523.Counting.PrefixCommonSystem
-import JSP523.Matching
-import Mathlib.Data.Finset.Sigma
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import JSP523.Counting.PrefixCommonSystem
+public import JSP523.Matching
+public import Mathlib.Data.Finset.Sigma
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+
+@[expose] public section
 
 /-!
 # Linear outside edges near a star

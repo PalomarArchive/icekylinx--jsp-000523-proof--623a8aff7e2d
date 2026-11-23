@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualMasterStabilityFinite
+module
+
+public import JSP523.Rank4.GlobalActualMasterStabilityFinite
+
+@[expose] public section
 
 /-! # Actual master stability with a vanishing deficit below the star -/
 namespace JSP523.Rank4

@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalTripartitePure
+module
+
+public import JSP523.Rank3.LocalTripartitePure
+
+@[expose] public section
 
 /-!
 # Symmetries of the tripartite local graph

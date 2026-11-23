@@ -1,5 +1,9 @@
-import JSP523.Rank3.BridgeExcessAccounting
-import JSP523.Rank3.LocalDefectActual
+module
+
+public import JSP523.Rank3.BridgeExcessAccounting
+public import JSP523.Rank3.LocalDefectActual
+
+@[expose] public section
 
 /-!
 # Finite bridge-demand payment ledger

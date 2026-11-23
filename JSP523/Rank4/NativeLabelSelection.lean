@@ -1,4 +1,8 @@
-import JSP523.Rank4.NativeVertexSupport
+module
+
+public import JSP523.Rank4.NativeVertexSupport
+
+@[expose] public section
 
 /-!
 # Selecting the actual labels of surviving common-root cells

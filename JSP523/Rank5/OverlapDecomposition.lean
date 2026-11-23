@@ -1,6 +1,10 @@
-import JSP523.Rank5.FacetIncidence
-import Mathlib.Tactic.Linarith
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank5.FacetIncidence
+public import Mathlib.Tactic.Linarith
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Multiple-parent four-faces and the refined rank-five surplus

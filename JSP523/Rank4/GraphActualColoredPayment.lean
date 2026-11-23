@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphActualColoredMultiplicity
-import JSP523.Rank4.GraphActualAlgebra
+module
+
+public import JSP523.Rank4.GraphActualColoredMultiplicity
+public import JSP523.Rank4.GraphActualAlgebra
+
+@[expose] public section
 
 /-!
 # Actual marked graph payment over all base pairs

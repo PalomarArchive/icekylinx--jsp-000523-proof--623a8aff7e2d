@@ -1,4 +1,8 @@
-import JSP523.Rank5.HigherRankUpperColor
+module
+
+public import JSP523.Rank5.HigherRankUpperColor
+
+@[expose] public section
 
 /-! # Unordered actual completion-pair labels at arbitrary rank -/
 namespace JSP523.Rank5.HigherRankUpper

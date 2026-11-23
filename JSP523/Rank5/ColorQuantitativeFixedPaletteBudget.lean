@@ -1,5 +1,9 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteUncoloredReindex
-import JSP523.Rank5.ColorQuantitativeFixedPaletteTriangleReindex
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteUncoloredReindex
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteTriangleReindex
+
+@[expose] public section
 
 /-! # Explicit actual cleanup costs for every fixed palette -/
 

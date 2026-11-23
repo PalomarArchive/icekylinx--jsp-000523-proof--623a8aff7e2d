@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankUpperSharp
-import JSP523.Rank5.HigherRankParameterError
+module
+
+public import JSP523.Rank5.HigherRankUpperSharp
+public import JSP523.Rank5.HigherRankParameterError
+
+@[expose] public section
 
 /-! # Actual singleton-cleanup error at the higher-rank integer scale -/
 namespace JSP523.Rank5

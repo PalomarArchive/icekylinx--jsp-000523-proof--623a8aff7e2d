@@ -1,4 +1,8 @@
-import JSP523.Rank3.SupportLedger
+module
+
+public import JSP523.Rank3.SupportLedger
+
+@[expose] public section
 
 /-!
 # Actual finite supports of a triple system

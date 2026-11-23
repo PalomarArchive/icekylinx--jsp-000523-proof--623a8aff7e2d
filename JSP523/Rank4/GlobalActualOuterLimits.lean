@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualOuterOverlap
-import JSP523.Rank4.GlobalActualErrorLimits
+module
+
+public import JSP523.Rank4.GlobalActualOuterOverlap
+public import JSP523.Rank4.GlobalActualErrorLimits
+
+@[expose] public section
 
 /-! # Cubic normalization of the actual outer overlap -/
 

@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualEdgeOccurrence
+module
+
+public import JSP523.Rank4.GraphActualEdgeOccurrence
+
+@[expose] public section
 
 /-!
 # Reindexing selected pair-link edges by four-edges

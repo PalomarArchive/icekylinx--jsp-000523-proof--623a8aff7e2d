@@ -1,6 +1,10 @@
-import JSP523.Rank3.PairGraphClassification
-import JSP523.Rank3.CellDegreeLedger
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank3.PairGraphClassification
+public import JSP523.Rank3.CellDegreeLedger
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Grounded centers and consistency between large rank-three links

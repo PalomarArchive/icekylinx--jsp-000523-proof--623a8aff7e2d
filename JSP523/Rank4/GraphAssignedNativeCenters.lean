@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualFullPayment
+module
+
+public import JSP523.Rank4.GraphActualFullPayment
+
+@[expose] public section
 
 /-! # Native centers supplied by the completion labels
 

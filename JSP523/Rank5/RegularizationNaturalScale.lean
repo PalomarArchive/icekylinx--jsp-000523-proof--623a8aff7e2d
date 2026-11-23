@@ -1,5 +1,9 @@
-import JSP523.Rank5.RegularizationScaleClose
-import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
+module
+
+public import JSP523.Rank5.RegularizationScaleClose
+public import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
+
+@[expose] public section
 
 /-!
 # Concrete natural-number scale choices for IV.4

@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualExcessGlobal
+module
+
+public import JSP523.Rank4.GraphActualExcessGlobal
+
+@[expose] public section
 
 /-!
 # Unordered common-neighbor multiplicity and degree pairs

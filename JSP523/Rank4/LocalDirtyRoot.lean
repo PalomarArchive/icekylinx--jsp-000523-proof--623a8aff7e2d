@@ -1,4 +1,8 @@
-import JSP523.Rank4.LocalExceptionalSets
+module
+
+public import JSP523.Rank4.LocalExceptionalSets
+
+@[expose] public section
 
 /-!
 # Pair-root tail restriction in the rank-four near-star argument

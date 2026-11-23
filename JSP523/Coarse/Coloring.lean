@@ -1,8 +1,12 @@
-import JSP523.Basic
-import Mathlib.Data.Fintype.CardEmbedding
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import JSP523.Basic
+public import Mathlib.Data.Fintype.CardEmbedding
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # Finite crossing-coloring count for Part I

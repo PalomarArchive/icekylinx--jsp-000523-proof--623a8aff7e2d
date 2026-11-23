@@ -1,7 +1,11 @@
-import JSP523.Rank4.GraphActualEligibleSlots
-import JSP523.Rank4.GraphPaymentScalar
-import JSP523.Rank4.GraphColoredFacetClassification
-import JSP523.Rank4.ColoredSlotPayment
+module
+
+public import JSP523.Rank4.GraphActualEligibleSlots
+public import JSP523.Rank4.GraphPaymentScalar
+public import JSP523.Rank4.GraphColoredFacetClassification
+public import JSP523.Rank4.ColoredSlotPayment
+
+@[expose] public section
 
 /-!
 # Colored records in the actual selected record ledger

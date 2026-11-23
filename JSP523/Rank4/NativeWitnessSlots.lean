@@ -1,4 +1,8 @@
-import JSP523.Rank4.NativeSelectedLedger
+module
+
+public import JSP523.Rank4.NativeSelectedLedger
+
+@[expose] public section
 
 /-!
 # Pair-label witness slots

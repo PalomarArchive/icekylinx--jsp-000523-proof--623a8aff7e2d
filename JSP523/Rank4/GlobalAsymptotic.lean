@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalLeadingInterface
+module
+
+public import JSP523.Rank4.GlobalLeadingInterface
+
+@[expose] public section
 
 /-!
 # Parameter-cleanup limits for PART III

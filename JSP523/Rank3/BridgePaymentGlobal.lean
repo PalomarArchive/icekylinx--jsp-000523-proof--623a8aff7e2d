@@ -1,5 +1,9 @@
-import JSP523.Rank3.BridgeDemandGlobal
-import JSP523.Rank3.BridgePayment
+module
+
+public import JSP523.Rank3.BridgeDemandGlobal
+public import JSP523.Rank3.BridgePayment
+
+@[expose] public section
 
 /-!
 # Global bridge-payment interface

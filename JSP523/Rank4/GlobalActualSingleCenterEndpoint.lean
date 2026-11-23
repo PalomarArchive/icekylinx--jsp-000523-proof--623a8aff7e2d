@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualSingleCenterLimit
+module
+
+public import JSP523.Rank4.GlobalActualSingleCenterLimit
+
+@[expose] public section
 
 /-! # Parameter-independent actual centers and the near-star endpoint -/
 namespace JSP523.Rank4

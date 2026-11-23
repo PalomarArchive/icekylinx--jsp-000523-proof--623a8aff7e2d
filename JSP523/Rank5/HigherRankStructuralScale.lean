@@ -1,6 +1,10 @@
-import JSP523.Rank5.HigherRankPrefixScale
-import JSP523.Rank5.HigherRankUpperParameter
-import JSP523.Rank5.HigherRankMajorityScale
+module
+
+public import JSP523.Rank5.HigherRankPrefixScale
+public import JSP523.Rank5.HigherRankUpperParameter
+public import JSP523.Rank5.HigherRankMajorityScale
+
+@[expose] public section
 
 /-! # Complete actual structural error at every rank at least six -/
 namespace JSP523.Rank5

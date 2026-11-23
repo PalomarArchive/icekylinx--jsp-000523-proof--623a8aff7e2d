@@ -1,6 +1,10 @@
-import JSP523.Rank5.HeavyRootPacking
-import JSP523.Counting.CommonPrefixTails
-import Mathlib.Data.Finset.Max
+module
+
+public import JSP523.Rank5.HeavyRootPacking
+public import JSP523.Counting.CommonPrefixTails
+public import Mathlib.Data.Finset.Max
+
+@[expose] public section
 
 /-!
 # Finite heavy-root matching and vertex cover

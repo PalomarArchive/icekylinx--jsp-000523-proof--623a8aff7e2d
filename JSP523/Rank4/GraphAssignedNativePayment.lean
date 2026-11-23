@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphAssignedNativeIdentity
-import JSP523.Rank4.PreprocessReciprocalAssembly
+module
+
+public import JSP523.Rank4.GraphAssignedNativeIdentity
+public import JSP523.Rank4.PreprocessReciprocalAssembly
+
+@[expose] public section
 
 /-! # Rank-four deficit using the retained completion labels -/
 

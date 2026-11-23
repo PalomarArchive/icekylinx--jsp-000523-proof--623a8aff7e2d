@@ -1,7 +1,11 @@
-import JSP523.Rank4.CommonTripleCells
-import JSP523.Rank4.GraphVertexDeficit
-import JSP523.Rank4.PreprocessStarLayers
-import JSP523.Coarse.TripleLinks
+module
+
+public import JSP523.Rank4.CommonTripleCells
+public import JSP523.Rank4.GraphVertexDeficit
+public import JSP523.Rank4.PreprocessStarLayers
+public import JSP523.Coarse.TripleLinks
+
+@[expose] public section
 
 /-!
 # Shared star and native budgets at rank four

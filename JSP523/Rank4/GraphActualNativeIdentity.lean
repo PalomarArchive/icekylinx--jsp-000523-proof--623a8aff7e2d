@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualUnorderedExcess
+module
+
+public import JSP523.Rank4.GraphActualUnorderedExcess
+
+@[expose] public section
 
 /-!
 # The actual native representation (III.B.8)

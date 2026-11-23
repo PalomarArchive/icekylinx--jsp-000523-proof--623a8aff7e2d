@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessRawCenterGraphBudget
+module
+
+public import JSP523.Rank4.PreprocessRawCenterGraphBudget
+
+@[expose] public section
 
 /-! # Retaining the actual weak-cell threshold in the cleanup output -/
 

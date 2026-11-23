@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualNearExtremalMaster
+module
+
+public import JSP523.Rank4.GlobalActualNearExtremalMaster
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

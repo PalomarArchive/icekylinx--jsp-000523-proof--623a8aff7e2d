@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphCanonicalK4Actual
+module
+
+public import JSP523.Rank4.GraphCanonicalK4Actual
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

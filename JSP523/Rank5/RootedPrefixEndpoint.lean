@@ -1,5 +1,9 @@
-import JSP523.Rank5.RootedPrefixBound
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import JSP523.Rank5.RootedPrefixBound
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 /-! # Rank-five surplus from the actual cleanup and prefix count
 

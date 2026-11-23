@@ -1,4 +1,8 @@
-import JSP523.Rank5.ColorCleanSamples
+module
+
+public import JSP523.Rank5.ColorCleanSamples
+
+@[expose] public section
 
 /-! # Orienting a bicolored support at its repeated-color vertex -/
 

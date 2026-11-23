@@ -1,7 +1,11 @@
-import JSP523.Rank4.PreprocessReciprocalDeletion
-import JSP523.Rank4.PreprocessLabelExceptions
-import JSP523.Rank4.LocalDirtyPairGraph
-import JSP523.Rank3.PairGraphClassification
+module
+
+public import JSP523.Rank4.PreprocessReciprocalDeletion
+public import JSP523.Rank4.PreprocessLabelExceptions
+public import JSP523.Rank4.LocalDirtyPairGraph
+public import JSP523.Rank3.PairGraphClassification
+
+@[expose] public section
 
 /-! # Distinct-witness reciprocal tail fibers from admissibility -/
 

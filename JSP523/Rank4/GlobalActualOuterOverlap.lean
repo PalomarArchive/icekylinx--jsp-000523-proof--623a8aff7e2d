@@ -1,6 +1,10 @@
-import JSP523.Rank4.GlobalMasterBudget
-import JSP523.Rank4.PreprocessFixedDecomposition
-import JSP523.Counting.IntersectingTripleCenter
+module
+
+public import JSP523.Rank4.GlobalMasterBudget
+public import JSP523.Rank4.PreprocessFixedDecomposition
+public import JSP523.Counting.IntersectingTripleCenter
+
+@[expose] public section
 
 /-! # The actual star and core shadow overlap in §III.A.3 -/
 

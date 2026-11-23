@@ -1,9 +1,13 @@
-import JSP523.Rank3.GlobalSourceLedger
-import JSP523.Rank3.ReceiverCapacityExtended
-import JSP523.Rank3.ReciprocalSumLedger
-import Mathlib.Tactic.Linarith
-import Mathlib.Algebra.Order.Field.Basic
-import Mathlib.Data.Finset.SymmDiff
+module
+
+public import JSP523.Rank3.GlobalSourceLedger
+public import JSP523.Rank3.ReceiverCapacityExtended
+public import JSP523.Rank3.ReciprocalSumLedger
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Algebra.Order.Field.Basic
+public import Mathlib.Data.Finset.SymmDiff
+
+@[expose] public section
 
 open scoped symmDiff
 

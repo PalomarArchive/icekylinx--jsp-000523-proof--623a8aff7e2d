@@ -1,4 +1,8 @@
-import JSP523.Counting.LinearNearStar
+module
+
+public import JSP523.Counting.LinearNearStar
+
+@[expose] public section
 
 /-!
 # Overlap trades and missing star facets at arbitrary rank

@@ -1,471 +1,473 @@
-import JSP523.Basic
-import JSP523.ExtremalScope
-import JSP523.Matching
-import JSP523.LowerConstruction
-import JSP523.ExtremalBounds
-import JSP523.Coarse.AllRank
-import JSP523.Coarse.AlignmentCoordinates
-import JSP523.Coarse.AlignmentTriples
-import JSP523.Coarse.BlockContraction
-import JSP523.Coarse.Coloring
-import JSP523.Coarse.GraphDeletion
-import JSP523.Coarse.GroundBound
-import JSP523.Coarse.TripartiteColors
-import JSP523.Coarse.TripleCommon
-import JSP523.Coarse.TripleLinks
-import JSP523.Counting.PrefixCollisionAlgebra
-import JSP523.Counting.IntersectingCovers
-import JSP523.Counting.CommonPrefixTails
-import JSP523.Counting.BadSetIncidence
-import JSP523.Counting.DistancePacking
-import JSP523.Counting.LinearNearStar
-import JSP523.Counting.StarDecomposition
-import JSP523.Counting.LocalLinearity
-import JSP523.Counting.OverlapTrade
-import JSP523.Counting.PrivateFacetLedger
-import JSP523.Counting.LinearTriple
-import JSP523.Counting.PrefixCommonSystem
-import JSP523.Counting.IntersectingTripleCenter
-import JSP523.Counting.ThreeDisjointTails
-import JSP523.Counting.LinearAdmissible
-import JSP523.Counting.ExceptionalEqualityConstruction
-import JSP523.Counting.AssignedPrefixGeometry
-import JSP523.Counting.BadPairCleaning
-import JSP523.Counting.BinomialThresholdBounds
-import JSP523.Counting.LocalErrorAbsorption
-import JSP523.Counting.LocalExactGap
-import JSP523.Counting.PrefixAssignment
-import JSP523.Counting.PrefixCollisionActual
-import JSP523.Counting.PrefixCollisionCount
-import JSP523.Rank3.SupportLedger
-import JSP523.Rank3.ActualSupports
-import JSP523.Rank3.CommonLinkIntersecting
-import JSP523.Rank3.IncidenceDoubleCount
-import JSP523.Rank3.PairGraphClassification
-import JSP523.Rank3.PositiveSupports
-import JSP523.Rank3.FirstMoment
-import JSP523.Rank3.CellDegreeLedger
-import JSP523.Rank3.LargeLinkCenters
-import JSP523.Rank3.ExactSupportLedger
-import JSP523.Rank3.NearCompleteBlocks
-import JSP523.Rank3.PartIIAssembly
-import JSP523.Rank3.GlobalSourceLedger
-import JSP523.Rank3.ReceiverCapacityExtended
-import JSP523.Rank3.ReciprocalSumLedger
-import JSP523.Rank3.BridgeNonduplication
-import JSP523.Rank3.BlockFreeBridge
-import JSP523.Rank3.BridgePayment
-import JSP523.Rank3.BridgeDemandGlobal
-import JSP523.Rank3.BridgeExcessAccounting
-import JSP523.Rank3.BridgeDemandAccounting
-import JSP523.Rank3.PartIIAsymptotic
-import JSP523.Rank3.ForcingThreshold
-import JSP523.Rank3.LinkFiberBound
-import JSP523.Rank3.SignedWeightAlgebra
-import JSP523.Rank3.RootedSignedWeights
-import JSP523.Rank3.ReceiverExclusion
-import JSP523.Rank3.RootCommonLinkFibers
-import JSP523.Rank3.ChargeTransfer
-import JSP523.Rank3.ReciprocalCapacityScalar
-import JSP523.Rank3.RootedWeightSum
-import JSP523.Rank3.LocalPaymentLedger
-import JSP523.Rank3.LocalGraphScalar
-import JSP523.Rank3.LocalGraphTwoLowScalar
-import JSP523.Rank3.LocalGraphTwoLow
-import JSP523.Rank3.LocalTripartitePositive
-import JSP523.Rank3.LocalTripartitePure
-import JSP523.Rank3.LocalTripartiteSymmetry
-import JSP523.Rank3.LocalGraphMixedStep
-import JSP523.Rank3.LocalTripartiteComplete
-import JSP523.Rank3.LocalTripartiteActual
-import JSP523.Rank3.LocalGraphMarkedScalar
-import JSP523.Rank3.LocalDefectActual
-import JSP523.Rank3.LocalBridgeMarked
-import JSP523.Rank3.BridgePaymentGlobal
-import JSP523.Rank3.PartIIClosure
-import JSP523.Rank3.PartIICorollary
-import JSP523.Rank3.PartIILowerBound
-import JSP523.Rank3.ReceiverCapacity
-import JSP523.Rank3.ReceiverCapacityFinal
-import JSP523.Rank3.ReceiverGlobalCapacity
-import JSP523.Rank3.ReceiverOrdinaryCapacity
-import JSP523.Rank3.ReceiverOrdinaryGlobal
-import JSP523.Rank3.ReciprocalUsedCell
-import JSP523.Rank4.CommonTripleCells
-import JSP523.Rank4.LocalExactTrade
-import JSP523.Rank4.LocalExactLinear
-import JSP523.Rank4.LocalExactConstants
-import JSP523.Rank4.GraphPaymentScalar
-import JSP523.Rank4.GraphVertexDeficit
-import JSP523.Rank4.GraphPairAccounting
-import JSP523.Rank4.GraphEdgeAccounting
-import JSP523.Rank4.GraphMarkedCapacity
-import JSP523.Rank4.ColoredSlotPayment
-import JSP523.Rank4.GraphCompletionClique
-import JSP523.Rank4.GraphCompletionData
-import JSP523.Rank4.GraphFacetLabelUniformity
-import JSP523.Rank4.GraphUniqueRecords
-import JSP523.Rank4.GraphCommonExcessLedger
-import JSP523.Rank4.GraphActualEligibleSlots
-import JSP523.Rank4.GraphActualExcessSupport
-import JSP523.Rank4.GraphActualExcessReindex
-import JSP523.Rank4.GraphActualExcessSum
-import JSP523.Rank4.GraphActualPairExcess
-import JSP523.Rank4.GraphActualExcessOverBases
-import JSP523.Rank4.GraphActualExcessGlobal
-import JSP523.Rank4.GraphUnorderedCommonLedger
-import JSP523.Rank4.GraphUnorderedExcessLedger
-import JSP523.Rank4.GraphActualUnorderedExcess
-import JSP523.Rank4.GraphActualNativeIdentity
-import JSP523.Rank4.GraphPotentialUnordered
-import JSP523.Rank4.GraphActualAlgebra
-import JSP523.Rank4.GraphActualDeficit
-import JSP523.Rank4.GraphReciprocalAccounting
-import JSP523.Rank4.GraphColoredFacetClassification
-import JSP523.Rank4.GraphColoredActualRecords
-import JSP523.Rank4.GraphCanonicalTriangleFamily
-import JSP523.Rank4.GraphCanonicalK4Actual
-import JSP523.Rank4.GraphCanonicalK4Family
-import JSP523.Rank4.LocalC4Bound
-import JSP523.Rank4.LocalDirtyPairGraph
-import JSP523.Rank4.LocalDirtyRoot
-import JSP523.Rank4.LocalDirtyCount
-import JSP523.Rank4.LocalExceptionalSets
-import JSP523.Rank4.LocalExceptionalArithmetic
-import JSP523.Rank4.LocalC8Arithmetic
-import JSP523.Rank4.LocalC7Counting
-import JSP523.Rank4.LocalEqualityForward
-import JSP523.Rank4.LocalEqualityConstruction
-import JSP523.Rank4.LocalC8Actual
-import JSP523.Rank4.NativeDegreeLedger
-import JSP523.Rank4.NativeVertexSupport
-import JSP523.Rank4.NativeLabelSelection
-import JSP523.Rank4.NativeFacetDoubleCount
-import JSP523.Rank4.NativePairLink
-import JSP523.Rank4.NativeSelectedLedger
-import JSP523.Rank4.NativeWitnessSlots
-import JSP523.Rank4.NativeOnLabelSum
-import JSP523.Rank4.PreprocessStarLayers
-import JSP523.Rank4.PreprocessCrossMoment
-import JSP523.Rank4.PreprocessFixedDecomposition
-import JSP523.Rank4.PreprocessHighCodegree
-import JSP523.Rank4.PreprocessCellMoment
-import JSP523.Rank4.PreprocessCollisionMoment
-import JSP523.Rank4.PreprocessIteration
-import JSP523.Rank4.PreprocessGeometricIteration
-import JSP523.Rank4.PreprocessHeavyPairCover
-import JSP523.Rank4.PreprocessHeavyPairMoment
-import JSP523.Rank4.PreprocessSmallCells
-import JSP523.Rank4.PreprocessParentTails
-import JSP523.Rank4.PreprocessActualRootInheritance
-import JSP523.Rank4.PreprocessGreedyColor
-import JSP523.Rank4.PreprocessBoundedLabel
-import JSP523.Rank4.PreprocessLabelExceptions
-import JSP523.Rank4.PreprocessActualLinkColor
-import JSP523.Rank4.PreprocessReciprocalDeletion
-import JSP523.Rank4.PreprocessReciprocalTriangle
-import JSP523.Rank4.SharedBudget
-import JSP523.Rank4.StarLinkPairRoots
-import JSP523.Rank4.StarLinkSampling
-import JSP523.Rank4.StarLinkNativeBudget
-import JSP523.Rank4.StarLinkScale
-import JSP523.Rank4.StarLinkActualBudget
-import JSP523.Rank4.GraphSamplingBudget
-import JSP523.Rank4.GlobalMasterBudget
-import JSP523.Rank4.GlobalActualMaster
-import JSP523.Rank4.GlobalDegreeTail
-import JSP523.Rank4.GlobalStabilityFinite
-import JSP523.Rank4.GlobalLeadingInterface
-import JSP523.Rank4.GlobalAsymptotic
-import JSP523.Rank5.PrivateFacetInjection
-import JSP523.Rank5.PartialRoots
-import JSP523.Rank5.PartialRootExistence
-import JSP523.Rank5.FourFaceCoherence
-import JSP523.Rank5.SharedFaceCenters
-import JSP523.Rank5.PrivateFacetExistence
-import JSP523.Rank5.PrivateFacetAssembly
-import JSP523.Rank5.ShadowSurplus
-import JSP523.Rank5.RealShadowSurplus
-import JSP523.Rank5.RootedPartition
-import JSP523.Rank5.RootedFacetCenters
-import JSP523.Rank5.FacetIncidence
-import JSP523.Rank5.OverlapDecomposition
-import JSP523.Rank5.CoherenceDefect
-import JSP523.Rank5.HereditaryCenterExtension
-import JSP523.Rank5.HereditaryCenterTower
-import JSP523.Rank5.LocalEqualityExact
-import JSP523.Rank5.LocalEqualityConstruction
-import JSP523.Rank5.ShadowPowerExact
-import JSP523.Rank5.ShadowBinomialBracket
-import JSP523.Rank5.ShadowPowerGeneral
-import JSP523.Rank5.FarStarTail
-import JSP523.Rank5.ShadowAllocation
-import JSP523.Rank5.ShadowOwnership
-import JSP523.Rank5.RegularizationAssembly
-import JSP523.Rank5.RegularizationRound
-import JSP523.Rank5.RegularizationNumerics
-import JSP523.Rank5.RegularizationScaleClose
-import JSP523.Rank5.RegularizationNaturalScale
-import JSP523.Rank5.InitialCodegreeCleanup
-import JSP523.Rank5.MultiHitCodegree
-import JSP523.Rank5.HeavyRootActual
-import JSP523.Rank5.HeavyRootAllRanks
-import JSP523.Rank5.ActualStarOwnership
-import JSP523.Rank5.StarLayerCollision
-import JSP523.Rank5.StarLayerCollisionCount
-import JSP523.Rank5.RepeatedCenterDegree
-import JSP523.Rank5.RepeatedCenterActual
-import JSP523.Rank5.ExtractionSurplus
-import JSP523.Rank5.ColorRigidity
-import JSP523.Rank5.ColorRigidityQuantitative
-import JSP523.Rank5.ColorRigiditySampling
-import JSP523.Rank5.StarLayerCollisionReindex
-import JSP523.Rank5.StarLayerCollisionGlobal
-import JSP523.Rank5.StarLayerCollisionScales
-import JSP523.Rank5.Continuation
-import JSP523.Rank5.LocalExactTheorem
-import JSP523.Rank5.InheritedCenterLocal
-import JSP523.Rank5.InheritanceWitness
-import JSP523.Rank5.OverlapPartnerBudget
-import JSP523.Rank5.LinearOutsideErrorPower
-import JSP523.Rank5.MultilevelCleanup
-import JSP523.Rank5.ActualBadPairDeletion
-import JSP523.Rank5.ActualHigherBadRoot
-import JSP523.Rank5.BadPairErrorPower
-import JSP523.Rank5.BadPairTailPackingActual
-import JSP523.Rank5.BadRootPowerBounds
-import JSP523.Rank5.DeltaErrorPower
-import JSP523.Rank5.DirtyOutsideErrorPower
-import JSP523.Rank5.ExceptionalErrorPowerBounds
-import JSP523.Rank5.ExceptionalMultiVertex
-import JSP523.Rank5.ExceptionalOneVertex
-import JSP523.Rank5.ExceptionalOneVertexBudget
-import JSP523.Rank5.ExceptionalOutsideContraction
-import JSP523.Rank5.ExceptionalVertexIncidence
-import JSP523.Rank5.FacetEnergy
-import JSP523.Rank5.HeavyRootPacking
-import JSP523.Rank5.HigherBadRootErrorPower
-import JSP523.Rank5.LocalEqualityForward
-import JSP523.Rank5.LocalExactDeletion
-import JSP523.Rank5.LocalExactPowerClose
-import JSP523.Rank5.MinimalBadRootGeometry
-import JSP523.Rank5.OrdinaryOutsideGeometry
-import JSP523.Rank5.OutsideLayerPartition
-import JSP523.Rank5.OutsideTotalErrorPower
-import JSP523.Rank5.PrefixTrade
-import JSP523.Rank5.RegularizationFinite
-import JSP523.Rank5.RegularizationNatural
-import JSP523.Rank5.ShadowAllocationDiscrete
-import JSP523.Rank5.ShadowExtraction
-import JSP523.Rank5.ShadowPower
-import JSP523.Rank5.StarLayerAllocation
-import JSP523.Rank5.StarLayerLoss
-import JSP523.Rank5.UniqueBadPairDeletionBudget
-import JSP523.Rank5.UniqueBadPairGeometry
-import JSP523.Rank5.UniqueBadPairTailPacking
-import JSP523.Rank4.GraphActualColoredMultiplicity
-import JSP523.Rank4.GraphActualPaymentBridge
-import JSP523.Rank4.GraphReciprocalDegreeTwo
-import JSP523.Rank4.PreprocessReciprocalAssembly
-import JSP523.Rank4.PreprocessReciprocalWrongWitness
-import JSP523.Rank4.PreprocessUsedParentCleanup
-import JSP523.Rank4.PreprocessUsedParentLabel
-import JSP523.Rank4.PreprocessUsedParentSeparation
-import JSP523.Rank5.FarStarAsymptotic
-import JSP523.Rank5.InheritanceLowRetention
-import JSP523.Rank4.GlobalReciprocalAsymptotic
-import JSP523.Rank4.GraphActualColoredFamilyPayment
-import JSP523.Rank4.GraphActualColoredMarks
-import JSP523.Rank4.GraphActualColoredPayment
-import JSP523.Rank4.GraphActualMixedColoredRecords
-import JSP523.Rank4.GraphActualUniquePairLedger
-import JSP523.Rank4.GraphCanonicalActualUniqueFamily
-import JSP523.Rank4.PreprocessReciprocalC4Asymptotic
-import JSP523.Rank4.PreprocessReciprocalC4Scale
-import JSP523.Rank4.PreprocessReciprocalGraphBudget
-import JSP523.Rank4.PreprocessReciprocalTailCap
-import JSP523.Rank4.PreprocessUsedParentPairDegree
-import JSP523.Rank4.PreprocessUsedParentWedgeBudget
-import JSP523.Rank5.FarStarConstants
-import JSP523.Rank5.InitialPolynomialScale
-import JSP523.Rank5.RegularizationLossAsymptotic
+module
 
-import JSP523.ExtremalExactTransfer
-import JSP523.FinalDensity
-import JSP523.MainTheorem
-import JSP523.Rank4.GlobalActualEndToEndData
-import JSP523.Rank4.GlobalActualEndToEndError
-import JSP523.Rank4.GlobalActualEndToEndLimits
-import JSP523.Rank4.GlobalActualEndToEndOuter
-import JSP523.Rank4.GlobalActualEndToEndParameters
-import JSP523.Rank4.GlobalActualEndToEndSelection
-import JSP523.Rank4.GlobalActualEndToEndSequence
-import JSP523.Rank4.GlobalActualEndToEndSucc
-import JSP523.Rank4.GlobalActualEqualityConverse
-import JSP523.Rank4.GlobalActualErrorLimits
-import JSP523.Rank4.GlobalActualInitialOuterData
-import JSP523.Rank4.GlobalActualInitialOuterUncleaned
-import JSP523.Rank4.GlobalActualLeadingLimit
-import JSP523.Rank4.GlobalActualMasterNormalization
-import JSP523.Rank4.GlobalActualMasterStabilityEndToEnd
-import JSP523.Rank4.GlobalActualMasterStabilityFinite
-import JSP523.Rank4.GlobalActualMasterStabilityLimit
-import JSP523.Rank4.GlobalActualMasterStabilityShift
-import JSP523.Rank4.GlobalActualNearExtremal
-import JSP523.Rank4.GlobalActualNearExtremalLimit
-import JSP523.Rank4.GlobalActualNearExtremalMaster
-import JSP523.Rank4.GlobalActualOuterLimits
-import JSP523.Rank4.GlobalActualOuterOverlap
-import JSP523.Rank4.GlobalActualOuterOverlapScale
-import JSP523.Rank4.GlobalActualParameterChoice
-import JSP523.Rank4.GlobalActualParentStability
-import JSP523.Rank4.GlobalActualSelectedStability
-import JSP523.Rank4.GlobalActualSequenceUniformization
-import JSP523.Rank4.GlobalActualSingleCenterEndpoint
-import JSP523.Rank4.GlobalActualSingleCenterFinite
-import JSP523.Rank4.GlobalActualSingleCenterLimit
-import JSP523.Rank4.GlobalActualSingleCenterMaster
-import JSP523.Rank4.GlobalActualSingleCenterNearExtremal
-import JSP523.Rank4.GlobalActualUnconditional
-import JSP523.Rank4.GlobalActualUniformization
-import JSP523.Rank4.GlobalNearStarThreshold
-import JSP523.Rank4.GlobalReciprocalCenterGraph
-import JSP523.Rank4.GraphActualColoredSlackBridge
-import JSP523.Rank4.GraphActualEdgeBalance
-import JSP523.Rank4.GraphActualEdgeOccurrence
-import JSP523.Rank4.GraphActualEdgeReindex
-import JSP523.Rank4.GraphActualEdgeSlack
-import JSP523.Rank4.GraphActualFacetBracket
-import JSP523.Rank4.GraphActualFacetSlotReindex
-import JSP523.Rank4.GraphActualFullPayment
-import JSP523.Rank4.GraphActualMasterClosed
-import JSP523.Rank4.GraphActualReciprocalCharge
-import JSP523.Rank4.GraphActualSignedPayment
-import JSP523.Rank4.GraphAssignedNativeCenters
-import JSP523.Rank4.GraphAssignedNativeIdentity
-import JSP523.Rank4.GraphAssignedNativeInheritance
-import JSP523.Rank4.GraphAssignedNativeMaster
-import JSP523.Rank4.GraphAssignedNativePayment
-import JSP523.Rank4.GraphAssignedNativeSlots
-import JSP523.Rank4.PreprocessActualCompletionAssembly
-import JSP523.Rank4.PreprocessActualContractionStep
-import JSP523.Rank4.PreprocessActualDegreeTailChoice
-import JSP523.Rank4.PreprocessActualGeometricRegularization
-import JSP523.Rank4.PreprocessBicoloredCompletionData
-import JSP523.Rank4.PreprocessBicoloredWedgeBudget
-import JSP523.Rank4.PreprocessCappedCrossMoment
-import JSP523.Rank4.PreprocessCenterGraphDegree
-import JSP523.Rank4.PreprocessCompletionDegreeCaps
-import JSP523.Rank4.PreprocessContractionDegrees
-import JSP523.Rank4.PreprocessContractionScalar
-import JSP523.Rank4.PreprocessEndToEndMaster
-import JSP523.Rank4.PreprocessInitialOuterBudgetScale
-import JSP523.Rank4.PreprocessInitialOuterCover
-import JSP523.Rank4.PreprocessInitialOuterCoverBudget
-import JSP523.Rank4.PreprocessInitialOuterCoverDecomposition
-import JSP523.Rank4.PreprocessInitialOuterCoverOwner
-import JSP523.Rank4.PreprocessInitialOuterCoverRegularization
-import JSP523.Rank4.PreprocessInitialOuterCoverScale
-import JSP523.Rank4.PreprocessInitialOuterCoverTouching
-import JSP523.Rank4.PreprocessInitialOuterCoverTriples
-import JSP523.Rank4.PreprocessInitialOuterPairCap
-import JSP523.Rank4.PreprocessQuantitativePairCover
-import JSP523.Rank4.PreprocessRawCenterGraphBudget
-import JSP523.Rank4.PreprocessRegularizedCompletionAssembly
-import JSP523.Rank4.PreprocessStarAllocation
-import JSP523.Rank4.PreprocessTouchingLoss
-import JSP523.Rank4.PreprocessWeakCellThresholdData
-import JSP523.Rank5.BicoloredOrientation
-import JSP523.Rank5.CleanupFiniteCost
-import JSP523.Rank5.ColorCleanSamples
-import JSP523.Rank5.ColorMajorityPairs
-import JSP523.Rank5.ColorQuantitativeFixedPalette
-import JSP523.Rank5.ColorQuantitativeFixedPaletteBudget
-import JSP523.Rank5.ColorQuantitativeFixedPaletteCleanup
-import JSP523.Rank5.ColorQuantitativeFixedPaletteCore
-import JSP523.Rank5.ColorQuantitativeFixedPaletteDegree
-import JSP523.Rank5.ColorQuantitativeFixedPaletteInteger
-import JSP523.Rank5.ColorQuantitativeFixedPaletteOverlap
-import JSP523.Rank5.ColorQuantitativeFixedPaletteScale
-import JSP523.Rank5.ColorQuantitativeFixedPaletteTriangleReindex
-import JSP523.Rank5.ColorQuantitativeFixedPaletteTriangles
-import JSP523.Rank5.ColorQuantitativeFixedPaletteUncolored
-import JSP523.Rank5.ColorQuantitativeFixedPaletteUncoloredReindex
-import JSP523.Rank5.ColorQuantitativeRankThree
-import JSP523.Rank5.ColorQuantitativeSamples
-import JSP523.Rank5.ConditionalExtraction
-import JSP523.Rank5.ConditionalFarStar
-import JSP523.Rank5.ConditionalRankFive
-import JSP523.Rank5.FinalAllRanksGlobal
-import JSP523.Rank5.FinalExtractionContradiction
-import JSP523.Rank5.FinalExtractionError
-import JSP523.Rank5.FinalMaxThreshold
-import JSP523.Rank5.FinalNearStarBridge
-import JSP523.Rank5.FinalParameterError
-import JSP523.Rank5.FinalParameterFeasibility
-import JSP523.Rank5.FinalParameterRoot
-import JSP523.Rank5.FinalRankFiveGlobal
-import JSP523.Rank5.HigherRankActualCleanup
-import JSP523.Rank5.HigherRankActualPrefix
-import JSP523.Rank5.HigherRankActualRepairScale
-import JSP523.Rank5.HigherRankCleanup
-import JSP523.Rank5.HigherRankConditionalGlobal
-import JSP523.Rank5.HigherRankConditionalGlobalEndpoint
-import JSP523.Rank5.HigherRankConditionalGlobalScalar
-import JSP523.Rank5.HigherRankConditionalGlobalScale
-import JSP523.Rank5.HigherRankCoreRetention
-import JSP523.Rank5.HigherRankFacetActual
-import JSP523.Rank5.HigherRankFacetBudget
-import JSP523.Rank5.HigherRankFacetPrefix
-import JSP523.Rank5.HigherRankFacetRetention
-import JSP523.Rank5.HigherRankFacetWitness
-import JSP523.Rank5.HigherRankInheritance
-import JSP523.Rank5.HigherRankLowerActual
-import JSP523.Rank5.HigherRankLowerBudget
-import JSP523.Rank5.HigherRankLowerFirstWitness
-import JSP523.Rank5.HigherRankLowerRetention
-import JSP523.Rank5.HigherRankLowerWeighted
-import JSP523.Rank5.HigherRankLowerWitness
-import JSP523.Rank5.HigherRankMajorityScale
-import JSP523.Rank5.HigherRankParameterError
-import JSP523.Rank5.HigherRankParameterFeasibility
-import JSP523.Rank5.HigherRankPartnerLabel
-import JSP523.Rank5.HigherRankPartnerRetention
-import JSP523.Rank5.HigherRankPrefixBound
-import JSP523.Rank5.HigherRankPrefixScale
-import JSP523.Rank5.HigherRankRepairedLoss
-import JSP523.Rank5.HigherRankRepairedPrefix
-import JSP523.Rank5.HigherRankStructuralScale
-import JSP523.Rank5.HigherRankUpperBudget
-import JSP523.Rank5.HigherRankUpperColor
-import JSP523.Rank5.HigherRankUpperLabel
-import JSP523.Rank5.HigherRankUpperParameter
-import JSP523.Rank5.HigherRankUpperRepair
-import JSP523.Rank5.HigherRankUpperSharp
-import JSP523.Rank5.InitialPolynomialExtraction
-import JSP523.Rank5.LowerBicoloredBudget
-import JSP523.Rank5.LowerBicoloredReindex
-import JSP523.Rank5.LowerCleanupBudget
-import JSP523.Rank5.LowerCoreColoring
-import JSP523.Rank5.LowerCoreExceptionDegree
-import JSP523.Rank5.LowerMajorityCleanup
-import JSP523.Rank5.LowerPairLabel
-import JSP523.Rank5.LowerPartnerRetention
-import JSP523.Rank5.LowerUncoloredBudget
-import JSP523.Rank5.LowerUncoloredReindex
-import JSP523.Rank5.OccurringCenterTower
-import JSP523.Rank5.RootedPrefixBound
-import JSP523.Rank5.RootedPrefixEndpoint
-import JSP523.Rank5.RootedPrefixPairLabel
-import JSP523.Rank5.RootedPrefixSelection
-import JSP523.Rank5.StructuralFinite
-import JSP523.Rank5.StructuralIntegerEndpoint
-import JSP523.Rank5.UniformDegreeGap
-import JSP523.Rank5.UpperFacetEndpoint
-import JSP523.Rank5.UpperFacetInheritance
-import JSP523.Rank5.UpperFacetPairLabel
-import JSP523.Rank5.UpperFacetRepairColor
-import JSP523.Rank5.UpperFacetSharp
+public import JSP523.Basic
+public import JSP523.ExtremalScope
+public import JSP523.Matching
+public import JSP523.LowerConstruction
+public import JSP523.ExtremalBounds
+public import JSP523.Coarse.AllRank
+public import JSP523.Coarse.AlignmentCoordinates
+public import JSP523.Coarse.AlignmentTriples
+public import JSP523.Coarse.BlockContraction
+public import JSP523.Coarse.Coloring
+public import JSP523.Coarse.GraphDeletion
+public import JSP523.Coarse.GroundBound
+public import JSP523.Coarse.TripartiteColors
+public import JSP523.Coarse.TripleCommon
+public import JSP523.Coarse.TripleLinks
+public import JSP523.Counting.PrefixCollisionAlgebra
+public import JSP523.Counting.IntersectingCovers
+public import JSP523.Counting.CommonPrefixTails
+public import JSP523.Counting.BadSetIncidence
+public import JSP523.Counting.DistancePacking
+public import JSP523.Counting.LinearNearStar
+public import JSP523.Counting.StarDecomposition
+public import JSP523.Counting.LocalLinearity
+public import JSP523.Counting.OverlapTrade
+public import JSP523.Counting.PrivateFacetLedger
+public import JSP523.Counting.LinearTriple
+public import JSP523.Counting.PrefixCommonSystem
+public import JSP523.Counting.IntersectingTripleCenter
+public import JSP523.Counting.ThreeDisjointTails
+public import JSP523.Counting.LinearAdmissible
+public import JSP523.Counting.ExceptionalEqualityConstruction
+public import JSP523.Counting.AssignedPrefixGeometry
+public import JSP523.Counting.BadPairCleaning
+public import JSP523.Counting.BinomialThresholdBounds
+public import JSP523.Counting.LocalErrorAbsorption
+public import JSP523.Counting.LocalExactGap
+public import JSP523.Counting.PrefixAssignment
+public import JSP523.Counting.PrefixCollisionActual
+public import JSP523.Counting.PrefixCollisionCount
+public import JSP523.Rank3.SupportLedger
+public import JSP523.Rank3.ActualSupports
+public import JSP523.Rank3.CommonLinkIntersecting
+public import JSP523.Rank3.IncidenceDoubleCount
+public import JSP523.Rank3.PairGraphClassification
+public import JSP523.Rank3.PositiveSupports
+public import JSP523.Rank3.FirstMoment
+public import JSP523.Rank3.CellDegreeLedger
+public import JSP523.Rank3.LargeLinkCenters
+public import JSP523.Rank3.ExactSupportLedger
+public import JSP523.Rank3.NearCompleteBlocks
+public import JSP523.Rank3.PartIIAssembly
+public import JSP523.Rank3.GlobalSourceLedger
+public import JSP523.Rank3.ReceiverCapacityExtended
+public import JSP523.Rank3.ReciprocalSumLedger
+public import JSP523.Rank3.BridgeNonduplication
+public import JSP523.Rank3.BlockFreeBridge
+public import JSP523.Rank3.BridgePayment
+public import JSP523.Rank3.BridgeDemandGlobal
+public import JSP523.Rank3.BridgeExcessAccounting
+public import JSP523.Rank3.BridgeDemandAccounting
+public import JSP523.Rank3.PartIIAsymptotic
+public import JSP523.Rank3.ForcingThreshold
+public import JSP523.Rank3.LinkFiberBound
+public import JSP523.Rank3.SignedWeightAlgebra
+public import JSP523.Rank3.RootedSignedWeights
+public import JSP523.Rank3.ReceiverExclusion
+public import JSP523.Rank3.RootCommonLinkFibers
+public import JSP523.Rank3.ChargeTransfer
+public import JSP523.Rank3.ReciprocalCapacityScalar
+public import JSP523.Rank3.RootedWeightSum
+public import JSP523.Rank3.LocalPaymentLedger
+public import JSP523.Rank3.LocalGraphScalar
+public import JSP523.Rank3.LocalGraphTwoLowScalar
+public import JSP523.Rank3.LocalGraphTwoLow
+public import JSP523.Rank3.LocalTripartitePositive
+public import JSP523.Rank3.LocalTripartitePure
+public import JSP523.Rank3.LocalTripartiteSymmetry
+public import JSP523.Rank3.LocalGraphMixedStep
+public import JSP523.Rank3.LocalTripartiteComplete
+public import JSP523.Rank3.LocalTripartiteActual
+public import JSP523.Rank3.LocalGraphMarkedScalar
+public import JSP523.Rank3.LocalDefectActual
+public import JSP523.Rank3.LocalBridgeMarked
+public import JSP523.Rank3.BridgePaymentGlobal
+public import JSP523.Rank3.PartIIClosure
+public import JSP523.Rank3.PartIICorollary
+public import JSP523.Rank3.PartIILowerBound
+public import JSP523.Rank3.ReceiverCapacity
+public import JSP523.Rank3.ReceiverCapacityFinal
+public import JSP523.Rank3.ReceiverGlobalCapacity
+public import JSP523.Rank3.ReceiverOrdinaryCapacity
+public import JSP523.Rank3.ReceiverOrdinaryGlobal
+public import JSP523.Rank3.ReciprocalUsedCell
+public import JSP523.Rank4.CommonTripleCells
+public import JSP523.Rank4.LocalExactTrade
+public import JSP523.Rank4.LocalExactLinear
+public import JSP523.Rank4.LocalExactConstants
+public import JSP523.Rank4.GraphPaymentScalar
+public import JSP523.Rank4.GraphVertexDeficit
+public import JSP523.Rank4.GraphPairAccounting
+public import JSP523.Rank4.GraphEdgeAccounting
+public import JSP523.Rank4.GraphMarkedCapacity
+public import JSP523.Rank4.ColoredSlotPayment
+public import JSP523.Rank4.GraphCompletionClique
+public import JSP523.Rank4.GraphCompletionData
+public import JSP523.Rank4.GraphFacetLabelUniformity
+public import JSP523.Rank4.GraphUniqueRecords
+public import JSP523.Rank4.GraphCommonExcessLedger
+public import JSP523.Rank4.GraphActualEligibleSlots
+public import JSP523.Rank4.GraphActualExcessSupport
+public import JSP523.Rank4.GraphActualExcessReindex
+public import JSP523.Rank4.GraphActualExcessSum
+public import JSP523.Rank4.GraphActualPairExcess
+public import JSP523.Rank4.GraphActualExcessOverBases
+public import JSP523.Rank4.GraphActualExcessGlobal
+public import JSP523.Rank4.GraphUnorderedCommonLedger
+public import JSP523.Rank4.GraphUnorderedExcessLedger
+public import JSP523.Rank4.GraphActualUnorderedExcess
+public import JSP523.Rank4.GraphActualNativeIdentity
+public import JSP523.Rank4.GraphPotentialUnordered
+public import JSP523.Rank4.GraphActualAlgebra
+public import JSP523.Rank4.GraphActualDeficit
+public import JSP523.Rank4.GraphReciprocalAccounting
+public import JSP523.Rank4.GraphColoredFacetClassification
+public import JSP523.Rank4.GraphColoredActualRecords
+public import JSP523.Rank4.GraphCanonicalTriangleFamily
+public import JSP523.Rank4.GraphCanonicalK4Actual
+public import JSP523.Rank4.GraphCanonicalK4Family
+public import JSP523.Rank4.LocalC4Bound
+public import JSP523.Rank4.LocalDirtyPairGraph
+public import JSP523.Rank4.LocalDirtyRoot
+public import JSP523.Rank4.LocalDirtyCount
+public import JSP523.Rank4.LocalExceptionalSets
+public import JSP523.Rank4.LocalExceptionalArithmetic
+public import JSP523.Rank4.LocalC8Arithmetic
+public import JSP523.Rank4.LocalC7Counting
+public import JSP523.Rank4.LocalEqualityForward
+public import JSP523.Rank4.LocalEqualityConstruction
+public import JSP523.Rank4.LocalC8Actual
+public import JSP523.Rank4.NativeDegreeLedger
+public import JSP523.Rank4.NativeVertexSupport
+public import JSP523.Rank4.NativeLabelSelection
+public import JSP523.Rank4.NativeFacetDoubleCount
+public import JSP523.Rank4.NativePairLink
+public import JSP523.Rank4.NativeSelectedLedger
+public import JSP523.Rank4.NativeWitnessSlots
+public import JSP523.Rank4.NativeOnLabelSum
+public import JSP523.Rank4.PreprocessStarLayers
+public import JSP523.Rank4.PreprocessCrossMoment
+public import JSP523.Rank4.PreprocessFixedDecomposition
+public import JSP523.Rank4.PreprocessHighCodegree
+public import JSP523.Rank4.PreprocessCellMoment
+public import JSP523.Rank4.PreprocessCollisionMoment
+public import JSP523.Rank4.PreprocessIteration
+public import JSP523.Rank4.PreprocessGeometricIteration
+public import JSP523.Rank4.PreprocessHeavyPairCover
+public import JSP523.Rank4.PreprocessHeavyPairMoment
+public import JSP523.Rank4.PreprocessSmallCells
+public import JSP523.Rank4.PreprocessParentTails
+public import JSP523.Rank4.PreprocessActualRootInheritance
+public import JSP523.Rank4.PreprocessGreedyColor
+public import JSP523.Rank4.PreprocessBoundedLabel
+public import JSP523.Rank4.PreprocessLabelExceptions
+public import JSP523.Rank4.PreprocessActualLinkColor
+public import JSP523.Rank4.PreprocessReciprocalDeletion
+public import JSP523.Rank4.PreprocessReciprocalTriangle
+public import JSP523.Rank4.SharedBudget
+public import JSP523.Rank4.StarLinkPairRoots
+public import JSP523.Rank4.StarLinkSampling
+public import JSP523.Rank4.StarLinkNativeBudget
+public import JSP523.Rank4.StarLinkScale
+public import JSP523.Rank4.StarLinkActualBudget
+public import JSP523.Rank4.GraphSamplingBudget
+public import JSP523.Rank4.GlobalMasterBudget
+public import JSP523.Rank4.GlobalActualMaster
+public import JSP523.Rank4.GlobalDegreeTail
+public import JSP523.Rank4.GlobalStabilityFinite
+public import JSP523.Rank4.GlobalLeadingInterface
+public import JSP523.Rank4.GlobalAsymptotic
+public import JSP523.Rank5.PrivateFacetInjection
+public import JSP523.Rank5.PartialRoots
+public import JSP523.Rank5.PartialRootExistence
+public import JSP523.Rank5.FourFaceCoherence
+public import JSP523.Rank5.SharedFaceCenters
+public import JSP523.Rank5.PrivateFacetExistence
+public import JSP523.Rank5.PrivateFacetAssembly
+public import JSP523.Rank5.ShadowSurplus
+public import JSP523.Rank5.RealShadowSurplus
+public import JSP523.Rank5.RootedPartition
+public import JSP523.Rank5.RootedFacetCenters
+public import JSP523.Rank5.FacetIncidence
+public import JSP523.Rank5.OverlapDecomposition
+public import JSP523.Rank5.CoherenceDefect
+public import JSP523.Rank5.HereditaryCenterExtension
+public import JSP523.Rank5.HereditaryCenterTower
+public import JSP523.Rank5.LocalEqualityExact
+public import JSP523.Rank5.LocalEqualityConstruction
+public import JSP523.Rank5.ShadowPowerExact
+public import JSP523.Rank5.ShadowBinomialBracket
+public import JSP523.Rank5.ShadowPowerGeneral
+public import JSP523.Rank5.FarStarTail
+public import JSP523.Rank5.ShadowAllocation
+public import JSP523.Rank5.ShadowOwnership
+public import JSP523.Rank5.RegularizationAssembly
+public import JSP523.Rank5.RegularizationRound
+public import JSP523.Rank5.RegularizationNumerics
+public import JSP523.Rank5.RegularizationScaleClose
+public import JSP523.Rank5.RegularizationNaturalScale
+public import JSP523.Rank5.InitialCodegreeCleanup
+public import JSP523.Rank5.MultiHitCodegree
+public import JSP523.Rank5.HeavyRootActual
+public import JSP523.Rank5.HeavyRootAllRanks
+public import JSP523.Rank5.ActualStarOwnership
+public import JSP523.Rank5.StarLayerCollision
+public import JSP523.Rank5.StarLayerCollisionCount
+public import JSP523.Rank5.RepeatedCenterDegree
+public import JSP523.Rank5.RepeatedCenterActual
+public import JSP523.Rank5.ExtractionSurplus
+public import JSP523.Rank5.ColorRigidity
+public import JSP523.Rank5.ColorRigidityQuantitative
+public import JSP523.Rank5.ColorRigiditySampling
+public import JSP523.Rank5.StarLayerCollisionReindex
+public import JSP523.Rank5.StarLayerCollisionGlobal
+public import JSP523.Rank5.StarLayerCollisionScales
+public import JSP523.Rank5.Continuation
+public import JSP523.Rank5.LocalExactTheorem
+public import JSP523.Rank5.InheritedCenterLocal
+public import JSP523.Rank5.InheritanceWitness
+public import JSP523.Rank5.OverlapPartnerBudget
+public import JSP523.Rank5.LinearOutsideErrorPower
+public import JSP523.Rank5.MultilevelCleanup
+public import JSP523.Rank5.ActualBadPairDeletion
+public import JSP523.Rank5.ActualHigherBadRoot
+public import JSP523.Rank5.BadPairErrorPower
+public import JSP523.Rank5.BadPairTailPackingActual
+public import JSP523.Rank5.BadRootPowerBounds
+public import JSP523.Rank5.DeltaErrorPower
+public import JSP523.Rank5.DirtyOutsideErrorPower
+public import JSP523.Rank5.ExceptionalErrorPowerBounds
+public import JSP523.Rank5.ExceptionalMultiVertex
+public import JSP523.Rank5.ExceptionalOneVertex
+public import JSP523.Rank5.ExceptionalOneVertexBudget
+public import JSP523.Rank5.ExceptionalOutsideContraction
+public import JSP523.Rank5.ExceptionalVertexIncidence
+public import JSP523.Rank5.FacetEnergy
+public import JSP523.Rank5.HeavyRootPacking
+public import JSP523.Rank5.HigherBadRootErrorPower
+public import JSP523.Rank5.LocalEqualityForward
+public import JSP523.Rank5.LocalExactDeletion
+public import JSP523.Rank5.LocalExactPowerClose
+public import JSP523.Rank5.MinimalBadRootGeometry
+public import JSP523.Rank5.OrdinaryOutsideGeometry
+public import JSP523.Rank5.OutsideLayerPartition
+public import JSP523.Rank5.OutsideTotalErrorPower
+public import JSP523.Rank5.PrefixTrade
+public import JSP523.Rank5.RegularizationFinite
+public import JSP523.Rank5.RegularizationNatural
+public import JSP523.Rank5.ShadowAllocationDiscrete
+public import JSP523.Rank5.ShadowExtraction
+public import JSP523.Rank5.ShadowPower
+public import JSP523.Rank5.StarLayerAllocation
+public import JSP523.Rank5.StarLayerLoss
+public import JSP523.Rank5.UniqueBadPairDeletionBudget
+public import JSP523.Rank5.UniqueBadPairGeometry
+public import JSP523.Rank5.UniqueBadPairTailPacking
+public import JSP523.Rank4.GraphActualColoredMultiplicity
+public import JSP523.Rank4.GraphActualPaymentBridge
+public import JSP523.Rank4.GraphReciprocalDegreeTwo
+public import JSP523.Rank4.PreprocessReciprocalAssembly
+public import JSP523.Rank4.PreprocessReciprocalWrongWitness
+public import JSP523.Rank4.PreprocessUsedParentCleanup
+public import JSP523.Rank4.PreprocessUsedParentLabel
+public import JSP523.Rank4.PreprocessUsedParentSeparation
+public import JSP523.Rank5.FarStarAsymptotic
+public import JSP523.Rank5.InheritanceLowRetention
+public import JSP523.Rank4.GlobalReciprocalAsymptotic
+public import JSP523.Rank4.GraphActualColoredFamilyPayment
+public import JSP523.Rank4.GraphActualColoredMarks
+public import JSP523.Rank4.GraphActualColoredPayment
+public import JSP523.Rank4.GraphActualMixedColoredRecords
+public import JSP523.Rank4.GraphActualUniquePairLedger
+public import JSP523.Rank4.GraphCanonicalActualUniqueFamily
+public import JSP523.Rank4.PreprocessReciprocalC4Asymptotic
+public import JSP523.Rank4.PreprocessReciprocalC4Scale
+public import JSP523.Rank4.PreprocessReciprocalGraphBudget
+public import JSP523.Rank4.PreprocessReciprocalTailCap
+public import JSP523.Rank4.PreprocessUsedParentPairDegree
+public import JSP523.Rank4.PreprocessUsedParentWedgeBudget
+public import JSP523.Rank5.FarStarConstants
+public import JSP523.Rank5.InitialPolynomialScale
+public import JSP523.Rank5.RegularizationLossAsymptotic
+
+public import JSP523.ExtremalExactTransfer
+public import JSP523.FinalDensity
+public import JSP523.MainTheorem
+public import JSP523.Rank4.GlobalActualEndToEndData
+public import JSP523.Rank4.GlobalActualEndToEndError
+public import JSP523.Rank4.GlobalActualEndToEndLimits
+public import JSP523.Rank4.GlobalActualEndToEndOuter
+public import JSP523.Rank4.GlobalActualEndToEndParameters
+public import JSP523.Rank4.GlobalActualEndToEndSelection
+public import JSP523.Rank4.GlobalActualEndToEndSequence
+public import JSP523.Rank4.GlobalActualEndToEndSucc
+public import JSP523.Rank4.GlobalActualEqualityConverse
+public import JSP523.Rank4.GlobalActualErrorLimits
+public import JSP523.Rank4.GlobalActualInitialOuterData
+public import JSP523.Rank4.GlobalActualInitialOuterUncleaned
+public import JSP523.Rank4.GlobalActualLeadingLimit
+public import JSP523.Rank4.GlobalActualMasterNormalization
+public import JSP523.Rank4.GlobalActualMasterStabilityEndToEnd
+public import JSP523.Rank4.GlobalActualMasterStabilityFinite
+public import JSP523.Rank4.GlobalActualMasterStabilityLimit
+public import JSP523.Rank4.GlobalActualMasterStabilityShift
+public import JSP523.Rank4.GlobalActualNearExtremal
+public import JSP523.Rank4.GlobalActualNearExtremalLimit
+public import JSP523.Rank4.GlobalActualNearExtremalMaster
+public import JSP523.Rank4.GlobalActualOuterLimits
+public import JSP523.Rank4.GlobalActualOuterOverlap
+public import JSP523.Rank4.GlobalActualOuterOverlapScale
+public import JSP523.Rank4.GlobalActualParameterChoice
+public import JSP523.Rank4.GlobalActualParentStability
+public import JSP523.Rank4.GlobalActualSelectedStability
+public import JSP523.Rank4.GlobalActualSequenceUniformization
+public import JSP523.Rank4.GlobalActualSingleCenterEndpoint
+public import JSP523.Rank4.GlobalActualSingleCenterFinite
+public import JSP523.Rank4.GlobalActualSingleCenterLimit
+public import JSP523.Rank4.GlobalActualSingleCenterMaster
+public import JSP523.Rank4.GlobalActualSingleCenterNearExtremal
+public import JSP523.Rank4.GlobalActualUnconditional
+public import JSP523.Rank4.GlobalActualUniformization
+public import JSP523.Rank4.GlobalNearStarThreshold
+public import JSP523.Rank4.GlobalReciprocalCenterGraph
+public import JSP523.Rank4.GraphActualColoredSlackBridge
+public import JSP523.Rank4.GraphActualEdgeBalance
+public import JSP523.Rank4.GraphActualEdgeOccurrence
+public import JSP523.Rank4.GraphActualEdgeReindex
+public import JSP523.Rank4.GraphActualEdgeSlack
+public import JSP523.Rank4.GraphActualFacetBracket
+public import JSP523.Rank4.GraphActualFacetSlotReindex
+public import JSP523.Rank4.GraphActualFullPayment
+public import JSP523.Rank4.GraphActualMasterClosed
+public import JSP523.Rank4.GraphActualReciprocalCharge
+public import JSP523.Rank4.GraphActualSignedPayment
+public import JSP523.Rank4.GraphAssignedNativeCenters
+public import JSP523.Rank4.GraphAssignedNativeIdentity
+public import JSP523.Rank4.GraphAssignedNativeInheritance
+public import JSP523.Rank4.GraphAssignedNativeMaster
+public import JSP523.Rank4.GraphAssignedNativePayment
+public import JSP523.Rank4.GraphAssignedNativeSlots
+public import JSP523.Rank4.PreprocessActualCompletionAssembly
+public import JSP523.Rank4.PreprocessActualContractionStep
+public import JSP523.Rank4.PreprocessActualDegreeTailChoice
+public import JSP523.Rank4.PreprocessActualGeometricRegularization
+public import JSP523.Rank4.PreprocessBicoloredCompletionData
+public import JSP523.Rank4.PreprocessBicoloredWedgeBudget
+public import JSP523.Rank4.PreprocessCappedCrossMoment
+public import JSP523.Rank4.PreprocessCenterGraphDegree
+public import JSP523.Rank4.PreprocessCompletionDegreeCaps
+public import JSP523.Rank4.PreprocessContractionDegrees
+public import JSP523.Rank4.PreprocessContractionScalar
+public import JSP523.Rank4.PreprocessEndToEndMaster
+public import JSP523.Rank4.PreprocessInitialOuterBudgetScale
+public import JSP523.Rank4.PreprocessInitialOuterCover
+public import JSP523.Rank4.PreprocessInitialOuterCoverBudget
+public import JSP523.Rank4.PreprocessInitialOuterCoverDecomposition
+public import JSP523.Rank4.PreprocessInitialOuterCoverOwner
+public import JSP523.Rank4.PreprocessInitialOuterCoverRegularization
+public import JSP523.Rank4.PreprocessInitialOuterCoverScale
+public import JSP523.Rank4.PreprocessInitialOuterCoverTouching
+public import JSP523.Rank4.PreprocessInitialOuterCoverTriples
+public import JSP523.Rank4.PreprocessInitialOuterPairCap
+public import JSP523.Rank4.PreprocessQuantitativePairCover
+public import JSP523.Rank4.PreprocessRawCenterGraphBudget
+public import JSP523.Rank4.PreprocessRegularizedCompletionAssembly
+public import JSP523.Rank4.PreprocessStarAllocation
+public import JSP523.Rank4.PreprocessTouchingLoss
+public import JSP523.Rank4.PreprocessWeakCellThresholdData
+public import JSP523.Rank5.BicoloredOrientation
+public import JSP523.Rank5.CleanupFiniteCost
+public import JSP523.Rank5.ColorCleanSamples
+public import JSP523.Rank5.ColorMajorityPairs
+public import JSP523.Rank5.ColorQuantitativeFixedPalette
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteBudget
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteCleanup
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteCore
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteDegree
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteInteger
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteOverlap
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteScale
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteTriangleReindex
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteTriangles
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteUncolored
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteUncoloredReindex
+public import JSP523.Rank5.ColorQuantitativeRankThree
+public import JSP523.Rank5.ColorQuantitativeSamples
+public import JSP523.Rank5.ConditionalExtraction
+public import JSP523.Rank5.ConditionalFarStar
+public import JSP523.Rank5.ConditionalRankFive
+public import JSP523.Rank5.FinalAllRanksGlobal
+public import JSP523.Rank5.FinalExtractionContradiction
+public import JSP523.Rank5.FinalExtractionError
+public import JSP523.Rank5.FinalMaxThreshold
+public import JSP523.Rank5.FinalNearStarBridge
+public import JSP523.Rank5.FinalParameterError
+public import JSP523.Rank5.FinalParameterFeasibility
+public import JSP523.Rank5.FinalParameterRoot
+public import JSP523.Rank5.FinalRankFiveGlobal
+public import JSP523.Rank5.HigherRankActualCleanup
+public import JSP523.Rank5.HigherRankActualPrefix
+public import JSP523.Rank5.HigherRankActualRepairScale
+public import JSP523.Rank5.HigherRankCleanup
+public import JSP523.Rank5.HigherRankConditionalGlobal
+public import JSP523.Rank5.HigherRankConditionalGlobalEndpoint
+public import JSP523.Rank5.HigherRankConditionalGlobalScalar
+public import JSP523.Rank5.HigherRankConditionalGlobalScale
+public import JSP523.Rank5.HigherRankCoreRetention
+public import JSP523.Rank5.HigherRankFacetActual
+public import JSP523.Rank5.HigherRankFacetBudget
+public import JSP523.Rank5.HigherRankFacetPrefix
+public import JSP523.Rank5.HigherRankFacetRetention
+public import JSP523.Rank5.HigherRankFacetWitness
+public import JSP523.Rank5.HigherRankInheritance
+public import JSP523.Rank5.HigherRankLowerActual
+public import JSP523.Rank5.HigherRankLowerBudget
+public import JSP523.Rank5.HigherRankLowerFirstWitness
+public import JSP523.Rank5.HigherRankLowerRetention
+public import JSP523.Rank5.HigherRankLowerWeighted
+public import JSP523.Rank5.HigherRankLowerWitness
+public import JSP523.Rank5.HigherRankMajorityScale
+public import JSP523.Rank5.HigherRankParameterError
+public import JSP523.Rank5.HigherRankParameterFeasibility
+public import JSP523.Rank5.HigherRankPartnerLabel
+public import JSP523.Rank5.HigherRankPartnerRetention
+public import JSP523.Rank5.HigherRankPrefixBound
+public import JSP523.Rank5.HigherRankPrefixScale
+public import JSP523.Rank5.HigherRankRepairedLoss
+public import JSP523.Rank5.HigherRankRepairedPrefix
+public import JSP523.Rank5.HigherRankStructuralScale
+public import JSP523.Rank5.HigherRankUpperBudget
+public import JSP523.Rank5.HigherRankUpperColor
+public import JSP523.Rank5.HigherRankUpperLabel
+public import JSP523.Rank5.HigherRankUpperParameter
+public import JSP523.Rank5.HigherRankUpperRepair
+public import JSP523.Rank5.HigherRankUpperSharp
+public import JSP523.Rank5.InitialPolynomialExtraction
+public import JSP523.Rank5.LowerBicoloredBudget
+public import JSP523.Rank5.LowerBicoloredReindex
+public import JSP523.Rank5.LowerCleanupBudget
+public import JSP523.Rank5.LowerCoreColoring
+public import JSP523.Rank5.LowerCoreExceptionDegree
+public import JSP523.Rank5.LowerMajorityCleanup
+public import JSP523.Rank5.LowerPairLabel
+public import JSP523.Rank5.LowerPartnerRetention
+public import JSP523.Rank5.LowerUncoloredBudget
+public import JSP523.Rank5.LowerUncoloredReindex
+public import JSP523.Rank5.OccurringCenterTower
+public import JSP523.Rank5.RootedPrefixBound
+public import JSP523.Rank5.RootedPrefixEndpoint
+public import JSP523.Rank5.RootedPrefixPairLabel
+public import JSP523.Rank5.RootedPrefixSelection
+public import JSP523.Rank5.StructuralFinite
+public import JSP523.Rank5.StructuralIntegerEndpoint
+public import JSP523.Rank5.UniformDegreeGap
+public import JSP523.Rank5.UpperFacetEndpoint
+public import JSP523.Rank5.UpperFacetInheritance
+public import JSP523.Rank5.UpperFacetPairLabel
+public import JSP523.Rank5.UpperFacetRepairColor
+public import JSP523.Rank5.UpperFacetSharp
 
 /-!
 # JSP-000523 Lean proof

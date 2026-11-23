@@ -1,4 +1,8 @@
-import JSP523.Rank5.ColorRigiditySampling
+module
+
+public import JSP523.Rank5.ColorRigiditySampling
+
+@[expose] public section
 
 /-! # Most frequent color from discordant ordered pairs
 

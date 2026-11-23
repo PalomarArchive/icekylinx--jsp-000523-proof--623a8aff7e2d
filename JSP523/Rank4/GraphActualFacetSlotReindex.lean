@@ -1,7 +1,11 @@
-import JSP523.Rank4.GraphActualFacetBracket
-import JSP523.Rank4.GraphActualAlgebra
-import JSP523.Rank4.GraphActualDeficit
-import JSP523.Rank4.GraphColoredFacetClassification
+module
+
+public import JSP523.Rank4.GraphActualFacetBracket
+public import JSP523.Rank4.GraphActualAlgebra
+public import JSP523.Rank4.GraphActualDeficit
+public import JSP523.Rank4.GraphColoredFacetClassification
+
+@[expose] public section
 
 /-!
 # Reindexing actual selected links by triple-facet slots

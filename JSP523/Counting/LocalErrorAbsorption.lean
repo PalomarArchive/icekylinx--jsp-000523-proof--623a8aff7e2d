@@ -1,5 +1,9 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Basic.Real.Basic
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Basic.Real.Basic
+
+@[expose] public section
 
 /-!
 # Clearing denominators in the local error absorption

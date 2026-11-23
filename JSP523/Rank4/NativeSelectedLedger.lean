@@ -1,4 +1,8 @@
-import JSP523.Rank4.NativePairLink
+module
+
+public import JSP523.Rank4.NativePairLink
+
+@[expose] public section
 
 /-!
 # Selected pair links and native degree excess

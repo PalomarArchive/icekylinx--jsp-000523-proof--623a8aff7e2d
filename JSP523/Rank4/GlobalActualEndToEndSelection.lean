@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualEndToEndError
+module
+
+public import JSP523.Rank4.GlobalActualEndToEndError
+
+@[expose] public section
 
 /-! # Selecting eventual actual data and its concrete vanishing error -/
 

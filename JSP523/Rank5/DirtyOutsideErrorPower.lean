@@ -1,5 +1,9 @@
-import JSP523.Rank5.BadPairErrorPower
-import JSP523.Rank5.HigherBadRootErrorPower
+module
+
+public import JSP523.Rank5.BadPairErrorPower
+public import JSP523.Rank5.HigherBadRootErrorPower
+
+@[expose] public section
 
 /-!
 # Polynomial-scale error estimate for all actual dirty outside edges

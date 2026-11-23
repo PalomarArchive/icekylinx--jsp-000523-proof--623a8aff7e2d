@@ -1,5 +1,9 @@
-import JSP523.Rank5.FinalParameterError
-import JSP523.Rank5.FinalParameterFeasibility
+module
+
+public import JSP523.Rank5.FinalParameterError
+public import JSP523.Rank5.FinalParameterFeasibility
+
+@[expose] public section
 
 set_option maxHeartbeats 800000
 

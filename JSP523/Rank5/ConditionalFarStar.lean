@@ -1,4 +1,8 @@
-import JSP523.Rank5.FarStarAsymptotic
+module
+
+public import JSP523.Rank5.FarStarAsymptotic
+
+@[expose] public section
 
 namespace JSP523.Rank5
 

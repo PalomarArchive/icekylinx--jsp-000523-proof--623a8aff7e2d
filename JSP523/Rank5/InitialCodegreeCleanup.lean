@@ -1,8 +1,12 @@
-import JSP523.Rank5.FarStarTail
-import JSP523.Rank5.HeavyRootActual
-import JSP523.Rank5.RegularizationFinite
-import JSP523.Rank5.RegularizationNatural
-import Mathlib.Order.Interval.Finset.Nat
+module
+
+public import JSP523.Rank5.FarStarTail
+public import JSP523.Rank5.HeavyRootActual
+public import JSP523.Rank5.RegularizationFinite
+public import JSP523.Rank5.RegularizationNatural
+public import Mathlib.Order.Interval.Finset.Nat
+
+@[expose] public section
 
 set_option linter.style.haveILetI false
 

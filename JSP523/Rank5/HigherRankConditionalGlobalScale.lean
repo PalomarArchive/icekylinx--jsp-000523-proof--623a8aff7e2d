@@ -1,5 +1,9 @@
-import JSP523.Rank5.FinalParameterRoot
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import JSP523.Rank5.FinalParameterRoot
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 namespace JSP523.Rank5
 

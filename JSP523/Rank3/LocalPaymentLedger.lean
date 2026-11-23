@@ -1,5 +1,9 @@
-import JSP523.Rank3.RootedWeightSum
-import JSP523.Rank3.FirstMoment
+module
+
+public import JSP523.Rank3.RootedWeightSum
+public import JSP523.Rank3.FirstMoment
+
+@[expose] public section
 
 /-!
 # Pair-budget part of the local payment ledger

@@ -1,5 +1,9 @@
-import JSP523.Rank5.ColorQuantitativeFixedPaletteUncolored
-import JSP523.Rank5.ColorQuantitativeFixedPaletteOverlap
+module
+
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteUncolored
+public import JSP523.Rank5.ColorQuantitativeFixedPaletteOverlap
+
+@[expose] public section
 
 /-! # Reindexing actual lower-core uncolored supports
 

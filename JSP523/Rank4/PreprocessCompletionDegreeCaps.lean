@@ -1,4 +1,8 @@
-import JSP523.Rank4.PreprocessWeakCellThresholdData
+module
+
+public import JSP523.Rank4.PreprocessWeakCellThresholdData
+
+@[expose] public section
 
 /-! # Actual completion data with the quantitative coloring budget -/
 

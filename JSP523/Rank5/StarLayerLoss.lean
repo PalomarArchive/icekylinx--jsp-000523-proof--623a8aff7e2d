@@ -1,5 +1,9 @@
-import JSP523.Rank5.StarLayerAllocation
-import JSP523.Rank5.RegularizationAssembly
+module
+
+public import JSP523.Rank5.StarLayerAllocation
+public import JSP523.Rank5.RegularizationAssembly
+
+@[expose] public section
 
 /-!
 # An actual removed-layer bound from codegrees and scalar budgets

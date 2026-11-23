@@ -1,7 +1,11 @@
-import JSP523.Basic
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Tactic.Linarith
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Basic
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Tactic.Linarith
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # The finite rank-three support ledger

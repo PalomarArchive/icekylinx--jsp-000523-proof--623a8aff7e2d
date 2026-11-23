@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphActualEdgeBalance
+module
+
+public import JSP523.Rank4.GraphActualEdgeBalance
+
+@[expose] public section
 
 /-! # The rank-four finite deficit after full reciprocal cleanup -/
 

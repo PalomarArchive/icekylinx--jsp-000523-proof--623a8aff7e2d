@@ -1,5 +1,9 @@
-import JSP523.Rank5.FacetEnergy
-import JSP523.Rank5.MultiHitCodegree
+module
+
+public import JSP523.Rank5.FacetEnergy
+public import JSP523.Rank5.MultiHitCodegree
+
+@[expose] public section
 
 /-!
 # Finite assembly of one regularization round

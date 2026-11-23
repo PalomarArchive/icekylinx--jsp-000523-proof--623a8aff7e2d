@@ -1,5 +1,9 @@
-import JSP523.Rank5.PartialRootExistence
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank5.PartialRootExistence
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Completing a center from hereditary codimension-one centers

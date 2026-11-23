@@ -1,4 +1,8 @@
-import JSP523.Rank5.RegularizationNumerics
+module
+
+public import JSP523.Rank5.RegularizationNumerics
+
+@[expose] public section
 
 /-!
 # Rounded natural-scale arithmetic for IV.4

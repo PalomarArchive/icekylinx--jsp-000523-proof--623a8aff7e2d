@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalMasterBudget
+module
+
+public import JSP523.Rank4.GlobalMasterBudget
+
+@[expose] public section
 
 /-!
 # The actual facet-degree tail

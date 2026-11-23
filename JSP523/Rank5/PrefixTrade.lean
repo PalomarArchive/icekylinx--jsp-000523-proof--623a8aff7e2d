@@ -1,6 +1,11 @@
-import JSP523.Counting.PrefixCommonSystem
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Data.Finset.Powerset
+module
+
+public import JSP523.Counting.PrefixCommonSystem
+import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

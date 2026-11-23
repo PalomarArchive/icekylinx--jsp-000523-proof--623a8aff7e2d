@@ -1,4 +1,8 @@
-import JSP523.Rank4.GlobalActualMasterNormalization
+module
+
+public import JSP523.Rank4.GlobalActualMasterNormalization
+
+@[expose] public section
 
 /-! # Leading limit from concrete finite masters
 

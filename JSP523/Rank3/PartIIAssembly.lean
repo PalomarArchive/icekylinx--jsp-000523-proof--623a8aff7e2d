@@ -1,8 +1,12 @@
-import JSP523.Rank3.NearCompleteBlocks
-import JSP523.Rank3.LocalPaymentLedger
-import JSP523.Rank3.LocalDefectActual
-import JSP523.Rank3.GlobalSourceLedger
-import Mathlib.Tactic.Linarith
+module
+
+public import JSP523.Rank3.NearCompleteBlocks
+public import JSP523.Rank3.LocalPaymentLedger
+public import JSP523.Rank3.LocalDefectActual
+public import JSP523.Rank3.GlobalSourceLedger
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # The Part II ledger interface

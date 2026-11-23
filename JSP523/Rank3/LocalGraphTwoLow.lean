@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalGraphTwoLowScalar
+module
+
+public import JSP523.Rank3.LocalGraphTwoLowScalar
+
+@[expose] public section
 
 /-!
 # The two-low-vertices bipartite lemma

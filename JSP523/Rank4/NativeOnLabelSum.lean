@@ -1,5 +1,9 @@
-import JSP523.Rank4.GraphActualEligibleSlots
-import JSP523.Rank4.NativeFacetDoubleCount
+module
+
+public import JSP523.Rank4.GraphActualEligibleSlots
+public import JSP523.Rank4.NativeFacetDoubleCount
+
+@[expose] public section
 
 /-!
 # Summing selected on-label pair-link excess
@@ -90,13 +94,13 @@ theorem selected_on_label_pair_excess_eq_native_degree_excess
     rw [hLabelPair]
     exact hzw
   have haQAB : ab.1 ∉
-      ({chosenCommonRootLabel D.K D.ground fallback hCenters
-        ({ab.1, ab.2} : Edge α), w} : Edge α) := by
+      ({(chosenCommonRootLabel D.K D.ground fallback hCenters
+        ({ab.1, ab.2} : Edge α)), w} : Edge α) := by
     rw [hLabelPair]
     exact haQ
   have hbQAB : ab.2 ∉
-      ({chosenCommonRootLabel D.K D.ground fallback hCenters
-        ({ab.1, ab.2} : Edge α), w} : Edge α) := by
+      ({(chosenCommonRootLabel D.K D.ground fallback hCenters
+        ({ab.1, ab.2} : Edge α)), w} : Edge α) := by
     rw [hLabelPair]
     exact hbQ
   have hActual := actual_eligible_pair_common_excess_eq_native_excess

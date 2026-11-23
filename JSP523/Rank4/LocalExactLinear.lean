@@ -1,9 +1,13 @@
-import JSP523.Rank4.CommonTripleCells
-import JSP523.Rank4.LocalExactTrade
-import JSP523.Counting.LinearNearStar
-import JSP523.Counting.StarDecomposition
-import JSP523.Counting.LocalLinearity
-import JSP523.Matching
+module
+
+public import JSP523.Rank4.CommonTripleCells
+public import JSP523.Rank4.LocalExactTrade
+public import JSP523.Counting.LinearNearStar
+public import JSP523.Counting.StarDecomposition
+public import JSP523.Counting.LocalLinearity
+public import JSP523.Matching
+
+@[expose] public section
 
 /-!
 # Linear outside families near a star

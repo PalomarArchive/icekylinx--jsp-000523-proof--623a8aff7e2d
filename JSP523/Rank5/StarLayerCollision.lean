@@ -1,6 +1,10 @@
-import JSP523.Counting.CommonPrefixTails
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import JSP523.Counting.CommonPrefixTails
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+
+@[expose] public section
 
 /-!
 # Actual common-prefix cells for distinct star completions

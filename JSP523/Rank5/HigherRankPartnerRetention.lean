@@ -1,6 +1,10 @@
-import JSP523.Rank5.HigherRankPartnerLabel
-import JSP523.Rank5.InheritanceLowRetention
-import JSP523.Counting.AssignedPrefixGeometry
+module
+
+public import JSP523.Rank5.HigherRankPartnerLabel
+public import JSP523.Rank5.InheritanceLowRetention
+public import JSP523.Counting.AssignedPrefixGeometry
+
+@[expose] public section
 
 /-! # Parent partner guarantees at arbitrary rank -/
 namespace JSP523.Rank5

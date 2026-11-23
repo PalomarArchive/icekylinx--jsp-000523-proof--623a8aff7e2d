@@ -1,5 +1,9 @@
-import Mathlib.Combinatorics.SimpleGraph.Finite
-import Mathlib.Tactic
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Finite
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # A nonnegative local deficit on an actual finite graph

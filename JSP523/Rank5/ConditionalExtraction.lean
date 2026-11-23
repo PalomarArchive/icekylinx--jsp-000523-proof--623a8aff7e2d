@@ -1,5 +1,9 @@
-import JSP523.Rank5.ConditionalFarStar
-import JSP523.Rank5.InitialPolynomialExtraction
+module
+
+public import JSP523.Rank5.ConditionalFarStar
+public import JSP523.Rank5.InitialPolynomialExtraction
+
+@[expose] public section
 
 namespace JSP523.Rank5
 

@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphMarkedCapacity
+module
+
+public import JSP523.Rank4.GraphMarkedCapacity
+
+@[expose] public section
 
 /-!
 # Summed payment for colored rank-four facets

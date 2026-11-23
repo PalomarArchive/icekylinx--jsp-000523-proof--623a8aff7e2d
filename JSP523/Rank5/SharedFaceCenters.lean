@@ -1,5 +1,9 @@
-import JSP523.Rank5.FourFaceCoherence
-import Lean.Elab.Tactic.Omega
+module
+
+public import JSP523.Rank5.FourFaceCoherence
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 /-!
 # Uniqueness of coherent four-face centers

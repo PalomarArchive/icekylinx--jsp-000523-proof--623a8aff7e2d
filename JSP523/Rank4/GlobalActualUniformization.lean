@@ -1,5 +1,9 @@
-import JSP523.Rank4.GlobalActualSequenceUniformization
-import JSP523.Rank4.GlobalActualSingleCenterEndpoint
+module
+
+public import JSP523.Rank4.GlobalActualSequenceUniformization
+public import JSP523.Rank4.GlobalActualSingleCenterEndpoint
+
+@[expose] public section
 
 /-! # Uniform rank-four exactness from sequence stability -/
 

@@ -1,4 +1,8 @@
-import JSP523.Rank5.FinalParameterFeasibility
+module
+
+public import JSP523.Rank5.FinalParameterFeasibility
+
+@[expose] public section
 
 /-! # Rounded higher-rank thresholds with rho=U⁻³ -/
 namespace JSP523.Rank5

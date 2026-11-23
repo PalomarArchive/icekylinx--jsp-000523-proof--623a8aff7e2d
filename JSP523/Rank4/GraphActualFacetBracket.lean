@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphPaymentScalar
+module
+
+public import JSP523.Rank4.GraphPaymentScalar
+
+@[expose] public section
 
 /-!
 # The exact facet-slot bracket in (III.B.9)

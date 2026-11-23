@@ -1,5 +1,9 @@
-import JSP523.Counting.BadSetIncidence
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import JSP523.Counting.BadSetIncidence
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # Exceptional-vertex incidences near a star

@@ -1,5 +1,9 @@
-import JSP523.Rank5.LocalEqualityExact
-import JSP523.LowerConstruction
+module
+
+public import JSP523.Rank5.LocalEqualityExact
+public import JSP523.LowerConstruction
+
+@[expose] public section
 
 /-!
 # From a high-degree vertex to the local exact theorem

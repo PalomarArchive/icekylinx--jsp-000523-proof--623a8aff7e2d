@@ -1,4 +1,8 @@
-import JSP523.Rank4.GraphColoredActualRecords
+module
+
+public import JSP523.Rank4.GraphColoredActualRecords
+
+@[expose] public section
 
 namespace JSP523.Rank4
 

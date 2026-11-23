@@ -1,5 +1,9 @@
-import JSP523.Rank5.OccurringCenterTower
-import JSP523.Counting.PrefixAssignment
+module
+
+public import JSP523.Rank5.OccurringCenterTower
+public import JSP523.Counting.PrefixAssignment
+
+@[expose] public section
 
 /-!
 # Assigned prefixes from inherited higher-rank centers

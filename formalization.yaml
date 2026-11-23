@@ -1,0 +1,122 @@
+version: "v0.4"
+project:
+  name: "Erdős Problem #643: Extremal Disjoint-Union Hypergraphs"
+  description: >-
+    Yilin Liu's mathematical proof and Lean formalization establish an upper
+    bound of n choose 2 for every n in rank three, an asymptotic forcing
+    threshold of n choose (r - 1) at each fixed rank r at least three (Erdős
+    #643(ii)), and the eventual exact avoiding maximum (n - 1) choose (r - 1)
+    plus floor((n - 1)/r) at each fixed rank r at least four. This repository
+    contains the substantive Lean development ported from Liu's September
+    2026 submission.
+  authors: ["Yilin Liu"]
+  # Add project.license and the matching root file after the owner's choice.
+  responsible_maintainers: ["Yilin Liu"]
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C65"]
+
+sources:
+  - title: "Extremal Uniform Hypergraphs with Distinct Unions of Disjoint Edges"
+    authors: ["Yilin Liu"]
+    type: "manuscript"
+    location: "https://github.com/icekylinx/jsp-000523-proof/blob/264a53c8375af72b34a14d808593b07a9830287e/paper/proof.pdf"
+    relationship: "formalizes"
+    author_endorsement: "participated"
+    note: >-
+      Theorem 1 of Liu's manuscript dated 27 September 2026. The September
+      proof revision 264a53c8375af72b34a14d808593b07a9830287e passed CI run
+      36519175547. Awards PR #4609 opened on 29 September 2026 at 04:08:50 UTC,
+      10 hours 48 minutes 17 seconds before the arXiv v1 submission by
+      Huang, Ma, and Yang, and before Zhang's arXiv v1 submission.
+  - title: "Erdős Problem #643, part (ii) and the exact higher-rank variant"
+    contributors:
+      - name: "Paul Erdős"
+        role: "problem proposer"
+    type: "problem statement"
+    location: "https://www.erdosproblems.com/643"
+    relationship: "background"
+    note: "See the pinned Formal Conjectures statement referenced in alignment."
+  - title: "Extremal hypergraphs without generalized 4-cycles"
+    authors: ["Hao Huang", "Jie Ma", "Tianchi Yang"]
+    type: "preprint"
+    id: "arXiv:2609.37744v1"
+    location: "https://arxiv.org/abs/2609.37744v1"
+    relationship: "background"
+    note: "Later related work. Theorem 1.2 gives the same eventual exact maximum and classifies the extremizers."
+  - title: "Extremal 3-uniform hypergraphs without generalized 4-cycles"
+    authors: ["Leilei Zhang"]
+    type: "preprint"
+    id: "arXiv:2610.34038v1"
+    location: "https://arxiv.org/abs/2610.34038v1"
+    relationship: "background"
+    note: "Later related work. Theorem 1.4 gives the same all-n rank-three upper bound and sharpness in specified congruence classes."
+
+related_formalizations:
+  - id: "https://github.com/icekylinx/jsp-000523-proof/tree/264a53c8375af72b34a14d808593b07a9830287e"
+    relationship: "builds-on"
+    note: "Liu's original Lean development. The port retains its mathematical proof. Historical CI is https://github.com/icekylinx/jsp-000523-proof/actions/runs/36519175547 and the public award PR is https://github.com/TheJustinSunPrize/awards/pull/4609."
+
+status:
+  scope: >-
+    The compared declarations cover the all-n rank-three upper bound,
+    Erdős #643(ii), and the eventual exact maximum at every fixed rank at
+    least four. The compared scope is limited to these three claims and
+    their three supporting definitions.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "manual"
+      tool_setup: "Yilin Liu authored and reviewed the original manuscript and is responsible for the formalization."
+    - method: "agent"
+      models: []
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Codex assisted with proof development, reconstruction of preliminary
+        lemmas, critical review, manuscript preparation, and Lean development
+        in the original submission. Codex also assisted in adapting the sources
+        to the module system and preparing the Palomar verification.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "not tracked"
+  spend_usd: "not tracked"
+  notes: "The public award PR and CONTRIBUTIONS.md preserve the original disclosure."
+
+fidelity:
+  divergences: >-
+    The interface expresses the original four-edge predicate as a conjunction
+    of memberships, inequalities, disjointness and equal union. The avoided
+    family maximum is the same finite supremum, and the original proof checks
+    that adding one gives the least forcing threshold. The ratio limit for
+    this threshold is expressed as asymptotic equivalence in real numbers.
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Liu reviewed the original mathematical arguments. The September GitHub Actions run passed at the pinned revision. The correspondence is documented in docs/PROVENANCE.md."
+
+alignment:
+  namespace: "JSP523Palomar"
+  statements:
+    - source: "Liu, Theorem 1, finite rank-three upper bound"
+      lean: "JSP523Palomar.rank_three_upper"
+      module: "Solution"
+      status: "proved"
+      note: "Every natural n."
+    - source: "Liu, Theorem 1 and Formal Conjectures #643(ii)"
+      lean: "JSP523Palomar.coefficient_one"
+      module: "Solution"
+      status: "proved"
+      note: "Fixed rank r at least three. The asymptotic variable is n; the function is the least forcing threshold."
+    - source: "Liu, Theorem 1 and Formal Conjectures #643 exact higher-rank variant"
+      lean: "JSP523Palomar.exact_rank_at_least_four"
+      module: "Solution"
+      status: "proved"
+      note: "Fixed rank r at least four. The eventual cutoff can depend on r."
+
+acknowledgements: "Lean, Mathlib, and OpenAI Codex assistance as disclosed in the original submission."

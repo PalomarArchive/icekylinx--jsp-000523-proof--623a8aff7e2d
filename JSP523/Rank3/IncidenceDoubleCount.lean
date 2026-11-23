@@ -1,6 +1,10 @@
-import JSP523.Rank3.CommonLinkIntersecting
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import JSP523.Rank3.CommonLinkIntersecting
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+
+@[expose] public section
 
 /-!
 # The actual rank-three common-link incidence count

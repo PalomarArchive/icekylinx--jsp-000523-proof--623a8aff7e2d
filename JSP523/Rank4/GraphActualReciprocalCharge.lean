@@ -1,6 +1,10 @@
-import JSP523.Rank4.GraphActualEdgeOccurrence
-import JSP523.Rank4.GraphActualSignedPayment
-import JSP523.Rank4.GraphReciprocalDegreeTwo
+module
+
+public import JSP523.Rank4.GraphActualEdgeOccurrence
+public import JSP523.Rank4.GraphActualSignedPayment
+public import JSP523.Rank4.GraphReciprocalDegreeTwo
+
+@[expose] public section
 
 /-!
 # Charging true double exclusions to nonprivate facets

@@ -1,5 +1,9 @@
-import JSP523.Rank4.PreprocessReciprocalC4Scale
-import Mathlib.Analysis.SpecialFunctions.Choose
+module
+
+public import JSP523.Rank4.PreprocessReciprocalC4Scale
+public import Mathlib.Analysis.SpecialFunctions.Choose
+
+@[expose] public section
 
 /-! # Vanishing normalized fixed-center C4 budget -/
 

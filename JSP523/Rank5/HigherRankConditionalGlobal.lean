@@ -1,5 +1,9 @@
-import JSP523.Rank5.HigherRankConditionalGlobalScalar
-import JSP523.Rank5.UniformDegreeGap
+module
+
+public import JSP523.Rank5.HigherRankConditionalGlobalScalar
+public import JSP523.Rank5.UniformDegreeGap
+
+@[expose] public section
 
 /-! # Conditional extraction and uniform high-rank closing
 

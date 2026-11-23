@@ -1,8 +1,12 @@
-import JSP523.Rank5.FinalMaxThreshold
-import JSP523.Rank4.GlobalActualUnconditional
-import JSP523.Rank4.GlobalActualNearExtremal
-import JSP523.Rank3.ForcingThreshold
-import JSP523.FinalDensity
+module
+
+public import JSP523.Rank5.FinalMaxThreshold
+public import JSP523.Rank4.GlobalActualUnconditional
+public import JSP523.Rank4.GlobalActualNearExtremal
+public import JSP523.Rank3.ForcingThreshold
+public import JSP523.FinalDensity
+
+@[expose] public section
 
 /-! # The extremal and forcing conclusions of Theorem 1 -/
 

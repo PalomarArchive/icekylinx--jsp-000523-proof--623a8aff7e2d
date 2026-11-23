@@ -1,4 +1,8 @@
-import JSP523.Rank4.NativeLabelSelection
+module
+
+public import JSP523.Rank4.NativeLabelSelection
+
+@[expose] public section
 
 /-!
 # Native edges and actual facet completion pairs

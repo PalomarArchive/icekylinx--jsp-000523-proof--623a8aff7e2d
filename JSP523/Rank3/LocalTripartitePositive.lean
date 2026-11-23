@@ -1,4 +1,8 @@
-import JSP523.Rank3.LocalGraphTwoLow
+module
+
+public import JSP523.Rank3.LocalGraphTwoLow
+
+@[expose] public section
 
 /-!
 # Positive pair types in the signed tripartite graph

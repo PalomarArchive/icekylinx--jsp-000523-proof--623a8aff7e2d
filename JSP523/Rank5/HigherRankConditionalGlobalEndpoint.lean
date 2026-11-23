@@ -1,6 +1,10 @@
-import JSP523.Rank5.HigherRankConditionalGlobal
-import JSP523.Rank5.HigherRankConditionalGlobalScale
-import JSP523.Rank5.HigherRankStructuralScale
+module
+
+public import JSP523.Rank5.HigherRankConditionalGlobal
+public import JSP523.Rank5.HigherRankConditionalGlobalScale
+public import JSP523.Rank5.HigherRankStructuralScale
+
+@[expose] public section
 
 /-! # Closed higher-rank structural endpoint and uniform concentration -/
 

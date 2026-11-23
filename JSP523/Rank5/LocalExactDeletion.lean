@@ -1,6 +1,10 @@
-import JSP523.Counting.BadSetIncidence
-import JSP523.Counting.DistancePacking
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import JSP523.Counting.BadSetIncidence
+public import JSP523.Counting.DistancePacking
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 /-!
 # Finite deletion accounting for the local exact theorem

@@ -1,6 +1,10 @@
-import JSP523.Rank5.ColorQuantitativeSamples
-import Mathlib.Data.Nat.Choose.Cast
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import JSP523.Rank5.ColorQuantitativeSamples
+public import Mathlib.Data.Nat.Choose.Cast
+public import Mathlib.Data.Nat.Choose.Bounds
+
+@[expose] public section
 
 /-! # Quantitative majority coloring for every fixed palette
 
